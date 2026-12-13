@@ -1,0 +1,97 @@
+# HELP snmp_pdu_breaker_current_amperes Breaker current in amperes.
+# TYPE snmp_pdu_breaker_current_amperes gauge
+snmp_pdu_breaker_current_amperes{id="1",pdu_id="1"} 2.33
+snmp_pdu_breaker_current_amperes{id="2",pdu_id="1"} 2.98
+snmp_pdu_breaker_current_amperes{id="3",pdu_id="1"} 4.55
+snmp_pdu_breaker_current_amperes{id="4",pdu_id="1"} 4.36
+snmp_pdu_breaker_current_amperes{id="5",pdu_id="1"} 6.08
+snmp_pdu_breaker_current_amperes{id="6",pdu_id="1"} 5.83
+# HELP snmp_pdu_breaker_power_apparent_va Breaker apparent power in volt-amps.
+# TYPE snmp_pdu_breaker_power_apparent_va gauge
+snmp_pdu_breaker_power_apparent_va{id="1",pdu_id="1"} 532
+snmp_pdu_breaker_power_apparent_va{id="2",pdu_id="1"} 683
+snmp_pdu_breaker_power_apparent_va{id="3",pdu_id="1"} 1047
+snmp_pdu_breaker_power_apparent_va{id="4",pdu_id="1"} 995
+snmp_pdu_breaker_power_apparent_va{id="5",pdu_id="1"} 1396
+snmp_pdu_breaker_power_apparent_va{id="6",pdu_id="1"} 1373
+# HELP snmp_pdu_breaker_power_watts Breaker active power in watts.
+# TYPE snmp_pdu_breaker_power_watts gauge
+snmp_pdu_breaker_power_watts{id="1",pdu_id="1"} 513
+snmp_pdu_breaker_power_watts{id="2",pdu_id="1"} 665
+snmp_pdu_breaker_power_watts{id="3",pdu_id="1"} 1036
+snmp_pdu_breaker_power_watts{id="4",pdu_id="1"} 982
+# HELP snmp_pdu_breaker_state_info Breaker contact state. status is closed, open, or unknown. Info metric (value always 1).
+# TYPE snmp_pdu_breaker_state_info gauge
+snmp_pdu_breaker_state_info{id="1",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="2",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="3",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="4",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="5",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="6",pdu_id="1",status="closed"} 1
+# HELP snmp_pdu_breaker_voltage_volts Breaker voltage in volts.
+# TYPE snmp_pdu_breaker_voltage_volts gauge
+snmp_pdu_breaker_voltage_volts{id="1",pdu_id="1"} 228.4
+snmp_pdu_breaker_voltage_volts{id="2",pdu_id="1"} 229.60000000000002
+snmp_pdu_breaker_voltage_volts{id="3",pdu_id="1"} 230
+snmp_pdu_breaker_voltage_volts{id="4",pdu_id="1"} 228.4
+snmp_pdu_breaker_voltage_volts{id="5",pdu_id="1"} 229.4
+snmp_pdu_breaker_voltage_volts{id="6",pdu_id="1"} 228.70000000000002
+# HELP snmp_pdu_inlet_current_amperes Inlet current in amperes.
+# TYPE snmp_pdu_inlet_current_amperes gauge
+snmp_pdu_inlet_current_amperes{id="1",pdu_id="1"} 25.830000000000002
+# HELP snmp_pdu_inlet_energy_kwh Resettable inlet energy in kilowatt-hours.
+# TYPE snmp_pdu_inlet_energy_kwh counter
+snmp_pdu_inlet_energy_kwh{id="1",pdu_id="1"} 117830.414
+# HELP snmp_pdu_inlet_frequency_hertz Inlet frequency in hertz.
+# TYPE snmp_pdu_inlet_frequency_hertz gauge
+snmp_pdu_inlet_frequency_hertz{id="1",pdu_id="1"} 50
+# HELP snmp_pdu_inlet_lifetime_energy_kwh Lifetime inlet energy in kilowatt-hours. Panduit only.
+# TYPE snmp_pdu_inlet_lifetime_energy_kwh counter
+snmp_pdu_inlet_lifetime_energy_kwh{id="1",pdu_id="1"} 117830
+# HELP snmp_pdu_inlet_power_apparent_va Inlet apparent power in volt-amps.
+# TYPE snmp_pdu_inlet_power_apparent_va gauge
+snmp_pdu_inlet_power_apparent_va{id="1",pdu_id="1"} 5947
+# HELP snmp_pdu_inlet_power_factor Inlet power factor, 0 to 1.
+# TYPE snmp_pdu_inlet_power_factor gauge
+snmp_pdu_inlet_power_factor{id="1",pdu_id="1"} 0.99
+# HELP snmp_pdu_inlet_power_reactive_var Inlet reactive power in vars.
+# TYPE snmp_pdu_inlet_power_reactive_var gauge
+snmp_pdu_inlet_power_reactive_var{id="1",pdu_id="1"} 591
+# HELP snmp_pdu_inlet_power_watts Inlet active power in watts.
+# TYPE snmp_pdu_inlet_power_watts gauge
+snmp_pdu_inlet_power_watts{id="1",pdu_id="1"} 5918
+# HELP snmp_pdu_phase_current_amperes Phase current in amperes.
+# TYPE snmp_pdu_phase_current_amperes gauge
+snmp_pdu_phase_current_amperes{id="1",inlet_id="1",pdu_id="1"} 6.6000000000000005
+snmp_pdu_phase_current_amperes{id="2",inlet_id="1",pdu_id="1"} 8.85
+snmp_pdu_phase_current_amperes{id="3",inlet_id="1",pdu_id="1"} 10.38
+# HELP snmp_pdu_phase_energy_kwh Resettable phase energy in kilowatt-hours.
+# TYPE snmp_pdu_phase_energy_kwh counter
+snmp_pdu_phase_energy_kwh{id="1",inlet_id="1",pdu_id="1"} 48853.949
+snmp_pdu_phase_energy_kwh{id="2",inlet_id="1",pdu_id="1"} 21591.266
+snmp_pdu_phase_energy_kwh{id="3",inlet_id="1",pdu_id="1"} 665.2810000000001
+# HELP snmp_pdu_phase_power_apparent_va Phase apparent power in volt-amps.
+# TYPE snmp_pdu_phase_power_apparent_va gauge
+snmp_pdu_phase_power_apparent_va{id="1",inlet_id="1",pdu_id="1"} 2145
+snmp_pdu_phase_power_apparent_va{id="2",inlet_id="1",pdu_id="1"} 2217
+snmp_pdu_phase_power_apparent_va{id="3",inlet_id="1",pdu_id="1"} 2493
+# HELP snmp_pdu_phase_power_factor Phase power factor, 0 to 1.
+# TYPE snmp_pdu_phase_power_factor gauge
+snmp_pdu_phase_power_factor{id="1",inlet_id="1",pdu_id="1"} 0.99
+snmp_pdu_phase_power_factor{id="2",inlet_id="1",pdu_id="1"} 0.99
+snmp_pdu_phase_power_factor{id="3",inlet_id="1",pdu_id="1"} 0.99
+# HELP snmp_pdu_phase_power_reactive_var Phase reactive power in vars.
+# TYPE snmp_pdu_phase_power_reactive_var gauge
+snmp_pdu_phase_power_reactive_var{id="1",inlet_id="1",pdu_id="1"} 280
+snmp_pdu_phase_power_reactive_var{id="2",inlet_id="1",pdu_id="1"} 136
+snmp_pdu_phase_power_reactive_var{id="3",inlet_id="1",pdu_id="1"} 231
+# HELP snmp_pdu_phase_power_watts Phase active power in watts.
+# TYPE snmp_pdu_phase_power_watts gauge
+snmp_pdu_phase_power_watts{id="1",inlet_id="1",pdu_id="1"} 2127
+snmp_pdu_phase_power_watts{id="2",inlet_id="1",pdu_id="1"} 2213
+snmp_pdu_phase_power_watts{id="3",inlet_id="1",pdu_id="1"} 2474
+# HELP snmp_pdu_phase_voltage_volts Phase voltage in volts.
+# TYPE snmp_pdu_phase_voltage_volts gauge
+snmp_pdu_phase_voltage_volts{id="1",inlet_id="1",pdu_id="1"} 228.5
+snmp_pdu_phase_voltage_volts{id="2",inlet_id="1",pdu_id="1"} 229.60000000000002
+snmp_pdu_phase_voltage_volts{id="3",inlet_id="1",pdu_id="1"} 230

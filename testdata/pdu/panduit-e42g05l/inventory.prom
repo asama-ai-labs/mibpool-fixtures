@@ -1,0 +1,63 @@
+# HELP snmp_pdu_breaker_info Branch breaker (Panduit group or Raritan overcurrent protector). pole_type is single, double, triple, virtual, or fuse. Info metric (value always 1).
+# TYPE snmp_pdu_breaker_info gauge
+snmp_pdu_breaker_info{id="1",name="B1",outlet_count="6",pdu_id="1",phase_id="1",pole_type="single",rated_amps="20"} 1
+snmp_pdu_breaker_info{id="2",name="B2",outlet_count="6",pdu_id="1",phase_id="2",pole_type="single",rated_amps="20"} 1
+snmp_pdu_breaker_info{id="3",name="B3",outlet_count="6",pdu_id="1",phase_id="3",pole_type="single",rated_amps="20"} 1
+snmp_pdu_breaker_info{id="4",name="B4",outlet_count="8",pdu_id="1",phase_id="1",pole_type="single",rated_amps="20"} 1
+snmp_pdu_breaker_info{id="5",name="B5",outlet_count="8",pdu_id="1",phase_id="2",pole_type="single",rated_amps="20"} 1
+snmp_pdu_breaker_info{id="6",name="B6",outlet_count="8",pdu_id="1",phase_id="3",pole_type="single",rated_amps="20"} 1
+# HELP snmp_pdu_inlet_info Inlet / feed identity. input_type is single_phase, split, delta, or wye. Info metric (value always 1).
+# TYPE snmp_pdu_inlet_info gauge
+snmp_pdu_inlet_info{id="1",input_type="wye",pdu_id="1",rated_va="17300",voltage_type="line_to_neutral"} 1
+# HELP snmp_pdu_outlet_info Outlet identity. receptacle is c13, c19, c13_c15, c13_c15_c19, nema_5_15r, nema_5_20r, or other. switchable is true or false. Info metric (value always 1).
+# TYPE snmp_pdu_outlet_info gauge
+snmp_pdu_outlet_info{breaker_id="1",id="1",name="OUTLET 1",pdu_id="1",phase_id="1",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="1",id="2",name="OUTLET 2",pdu_id="1",phase_id="1",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="1",id="3",name="OUTLET 3",pdu_id="1",phase_id="1",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="1",id="4",name="OUTLET 4",pdu_id="1",phase_id="1",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="1",id="5",name="OUTLET 5",pdu_id="1",phase_id="1",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="1",id="6",name="OUTLET 6",pdu_id="1",phase_id="1",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="2",id="10",name="OUTLET 10",pdu_id="1",phase_id="2",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="2",id="11",name="OUTLET 11",pdu_id="1",phase_id="2",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="2",id="12",name="OUTLET 12",pdu_id="1",phase_id="2",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="2",id="7",name="OUTLET 7",pdu_id="1",phase_id="2",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="2",id="8",name="OUTLET 8",pdu_id="1",phase_id="2",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="2",id="9",name="OUTLET 9",pdu_id="1",phase_id="2",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="3",id="13",name="OUTLET 13",pdu_id="1",phase_id="3",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="3",id="14",name="OUTLET 14",pdu_id="1",phase_id="3",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="3",id="15",name="OUTLET 15",pdu_id="1",phase_id="3",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="3",id="16",name="OUTLET 16",pdu_id="1",phase_id="3",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="3",id="17",name="OUTLET 17",pdu_id="1",phase_id="3",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="3",id="18",name="OUTLET 18",pdu_id="1",phase_id="3",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="19",name="OUTLET 19",pdu_id="1",phase_id="1",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="20",name="OUTLET 20",pdu_id="1",phase_id="1",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="21",name="OUTLET 21",pdu_id="1",phase_id="1",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="22",name="OUTLET 22",pdu_id="1",phase_id="1",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="31",name="OUTLET 31",pdu_id="1",phase_id="1",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="32",name="OUTLET 32",pdu_id="1",phase_id="1",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="33",name="OUTLET 33",pdu_id="1",phase_id="1",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="4",id="34",name="OUTLET 34",pdu_id="1",phase_id="1",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="23",name="OUTLET 23",pdu_id="1",phase_id="2",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="24",name="OUTLET 24",pdu_id="1",phase_id="2",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="25",name="OUTLET 25",pdu_id="1",phase_id="2",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="26",name="OUTLET 26",pdu_id="1",phase_id="2",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="35",name="OUTLET 35",pdu_id="1",phase_id="2",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="36",name="OUTLET 36",pdu_id="1",phase_id="2",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="37",name="OUTLET 37",pdu_id="1",phase_id="2",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="5",id="38",name="OUTLET 38",pdu_id="1",phase_id="2",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="27",name="OUTLET 27",pdu_id="1",phase_id="3",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="28",name="OUTLET 28",pdu_id="1",phase_id="3",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="29",name="OUTLET 29",pdu_id="1",phase_id="3",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="30",name="OUTLET 30",pdu_id="1",phase_id="3",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="39",name="OUTLET 39",pdu_id="1",phase_id="3",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="40",name="OUTLET 40",pdu_id="1",phase_id="3",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="41",name="OUTLET 41",pdu_id="1",phase_id="3",rated_amps="10",receptacle="c13_c15",switchable="true"} 1
+snmp_pdu_outlet_info{breaker_id="6",id="42",name="OUTLET 42",pdu_id="1",phase_id="3",rated_amps="16",receptacle="c13_c15_c19",switchable="true"} 1
+# HELP snmp_pdu_phase_info Line or line-to-neutral identity. rated_amps is a plain number of amps. Info metric (value always 1).
+# TYPE snmp_pdu_phase_info gauge
+snmp_pdu_phase_info{id="1",inlet_id="1",name="Phase L1-N",pdu_id="1",rated_amps="24"} 1
+snmp_pdu_phase_info{id="2",inlet_id="1",name="Phase L2-N",pdu_id="1",rated_amps="24"} 1
+snmp_pdu_phase_info{id="3",inlet_id="1",name="Phase L3-N",pdu_id="1",rated_amps="24"} 1
+# HELP snmp_pdu_system_info PDU identity. manufacturer is the vendor name (Panduit, Raritan, Vertiv, APC, Eaton). model is the orderable model (E42G05L, P36E09M, PX3-5730-V2). rating is the long electrical sentence when that is separate from model. rated_amps is a plain number of amps. rated_voltage_min and rated_voltage_max are volts. rated_va_min and rated_va_max are VA. hostname is sysName. Info metric (value always 1).
+# TYPE snmp_pdu_system_info gauge
+snmp_pdu_system_info{firmware_version="v1.2.8",hw_rev="1.0.12",manufacturer="Panduit",model="E42G05L",part_number="E42G05L",pdu_id="1",rated_amps="24",rated_va_max="17300",rated_va_min="17300",rated_voltage_max="416",rated_voltage_min="416",serial_number="DUMMY-SN-0002"} 1

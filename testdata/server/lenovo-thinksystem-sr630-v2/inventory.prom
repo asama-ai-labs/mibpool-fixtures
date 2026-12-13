@@ -1,0 +1,49 @@
+# HELP snmp_server_bios_info System BIOS/UEFI firmware inventory. Info metric (value always 1). Labels version, release_date, and manufacturer describe the installed BIOS image.
+# TYPE snmp_server_bios_info gauge
+snmp_server_bios_info{release_date="2023-02-07",version="AFE122G 1.50"} 1
+# HELP snmp_server_component_fru_info Field-replaceable unit (FRU) inventory for BMC-listed components. Info metric (value always 1). Labels id/name identify the FRU; fru_number, serial_number, and manufacturer when the vendor table provides them.
+# TYPE snmp_server_component_fru_info gauge
+snmp_server_component_fru_info{fru_number="01PE604",id="37",manufacturer="LENOVO",name="M2 Card",serial_number="DUMMY-SN-0136"} 1
+snmp_server_component_fru_info{fru_number="02YE080",id="40",manufacturer="LNVO",name="HDD BP 1",serial_number="DUMMY-SN-0137"} 1
+snmp_server_component_fru_info{fru_number="02YE107",id="38",manufacturer="LNVO",name="PCIe Riser 1",serial_number="DUMMY-SN-0138"} 1
+snmp_server_component_fru_info{fru_number="02YE108",id="39",manufacturer="LNVO",name="PCIe Riser 2",serial_number="DUMMY-SN-0139"} 1
+snmp_server_component_fru_info{fru_number="03GY115",id="45",manufacturer="LNVO",name="System Board",serial_number="DUMMY-SN-0140"} 1
+snmp_server_component_fru_info{id="1",manufacturer="Intel(R) Corporation",name="CPU 1"} 1
+snmp_server_component_fru_info{id="21",manufacturer="SK Hynix",name="DIMM_19",serial_number="DUMMY-SN-0141"} 1
+snmp_server_component_fru_info{id="2",manufacturer="Intel(R) Corporation",name="CPU 2"} 1
+snmp_server_component_fru_info{id="5",manufacturer="SK Hynix",name="DIMM_3",serial_number="DUMMY-SN-0142"} 1
+# HELP snmp_server_drive_info Physical storage drive inventory (HDD/SSD/NVMe as exposed by the BMC). Info metric (value always 1). Labels id/name/fqdd identify the drive; capacity_bytes is size as a label string; media_type distinguishes media class when available.
+# TYPE snmp_server_drive_info gauge
+snmp_server_drive_info{id="0",name="Drive 0"} 1
+snmp_server_drive_info{id="14",name="M2 Drive 0"} 1
+snmp_server_drive_info{id="15",name="M2 Drive 1"} 1
+snmp_server_drive_info{id="1",name="Drive 1"} 1
+snmp_server_drive_info{id="2",name="Drive 2"} 1
+snmp_server_drive_info{id="3",name="Drive 3"} 1
+# HELP snmp_server_firmware_info Installed firmware inventory for BMC-managed components (BIOS, NIC, storage, CPLD, etc.). Info metric (value always 1). Label component names the firmware target; firmware_version is the version string.
+# TYPE snmp_server_firmware_info gauge
+snmp_server_firmware_info{component="BMC(Active)",firmware_version="AFBT30P 2.93"} 1
+snmp_server_firmware_info{component="BMC(Backup)",firmware_version="AFBT24X 2.24"} 1
+snmp_server_firmware_info{component="BMC(Primary)",firmware_version="AFBT30P 2.93"} 1
+snmp_server_firmware_info{component="LXPM Linux Drivers",firmware_version="XWL216D 3.19"} 1
+snmp_server_firmware_info{component="LXPM Windows Drivers",firmware_version="XWL316C 3.19"} 1
+snmp_server_firmware_info{component="LXPM",firmware_version="XWL116G 3.19"} 1
+snmp_server_firmware_info{component="UEFI",firmware_version="AFE122G 1.50"} 1
+# HELP snmp_server_memory_info Installed DIMM/memory-module inventory. Info metric (value always 1). Labels id/slot locate the module; capacity_mib is size in mebibytes (label string); manufacturer, part_number, serial_number, speed_mhz, and max_speed_mhz when present.
+# TYPE snmp_server_memory_info gauge
+snmp_server_memory_info{capacity_mib="65536",id="1",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN    ",serial_number="DUMMY-SN-0142",slot="DIMM_3",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="2",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN    ",serial_number="DUMMY-SN-0141",slot="DIMM_19",speed_mhz="3200"} 1
+# HELP snmp_server_powersupply_info Power supply unit (PSU) inventory. Info metric (value always 1). Labels id/name/fqdd identify the PSU; capacity_watts is rated capacity; firmware_version and serial_number when present; input_voltage may be a descriptive string (e.g. AC range); part_number and fru_number when the BMC exposes FRU identity.
+# TYPE snmp_server_powersupply_info gauge
+snmp_server_powersupply_info{fru_number="03KK305",id="1",name="PSU 1",part_number="SP57B07048",serial_number="DUMMY-SN-0143"} 1
+snmp_server_powersupply_info{fru_number="03KK305",id="2",name="PSU 2",part_number="SP57B07048",serial_number="DUMMY-SN-0144"} 1
+# HELP snmp_server_powersupply_power_capacity_watts Rated or available power capacity in watts (per-PSU rated output/input capacity, or chassis available power budget). Redfish parity with redfish_powersupply_power_capacity_watts. Labels name/id identify the supply or meter; chassis_id when present.
+# TYPE snmp_server_powersupply_power_capacity_watts gauge
+snmp_server_powersupply_power_capacity_watts 2160
+# HELP snmp_server_processor_info Installed CPU/processor inventory. Info metric (value always 1). Labels id/socket identify the CPU; model, total_cores, total_threads, and speed_mhz describe capacity. Numeric capacity fields are encoded as label strings.
+# TYPE snmp_server_processor_info gauge
+snmp_server_processor_info{id="1",model="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",socket="CPU 1",speed_mhz="3500",total_cores="36",total_threads="72"} 1
+snmp_server_processor_info{id="2",model="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",socket="CPU 2",speed_mhz="3500",total_cores="36",total_threads="72"} 1
+# HELP snmp_server_system_info Server system identity from BMC inventory (one series per managed system). Info metric (value always 1). Labels carry manufacturer, model, serial_number, sku, hostname, and uuid when the vendor MIB exposes them. Primary key for joining other snmp_server_* inventory to a host.
+# TYPE snmp_server_system_info gauge
+snmp_server_system_info{manufacturer="Lenovo",model="ThinkSystem SR630 V2",serial_number="DUMMY-SN-0145",sku="7Z71",uuid="00000000000040008000000000000004"} 1

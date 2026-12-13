@@ -1,0 +1,514 @@
+cpqDaPhyDrvAuthenticationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvAuthenticationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+cpqDaPhyDrvBadTargetErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvBadTargetErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvCntlrIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvCntlrIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvCondition{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvCondition{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+cpqDaPhyDrvConfigurationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvConfigurationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+cpqDaPhyDrvCurrentTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvCurrentTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+cpqDaPhyDrvEncryptionStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 3
+cpqDaPhyDrvEncryptionStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 3
+cpqDaPhyDrvFactReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFactReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvFailureCode{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFailureCode{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvFormatErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFormatErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvHSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvHardReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHardReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvHardWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHardWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvHardwareErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHardwareErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 3
+cpqDaPhyDrvMaximumTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvMaximumTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+cpqDaPhyDrvMediaErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvMediaErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvNotReadyErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvNotReadyErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvPostErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvPostErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvPowerOnHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2.411597e+06
+cpqDaPhyDrvPowerOnHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2.411597e+06
+cpqDaPhyDrvPreFailMonitoring{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvPreFailMonitoring{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+cpqDaPhyDrvReallocAborts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvReallocAborts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvRecvReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvRecvReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvRecvWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvRecvWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvRefHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvRefHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvSSDEstTimeRemainingHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 4.292555699e+09
+cpqDaPhyDrvSSDEstTimeRemainingHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 4.292555699e+09
+cpqDaPhyDrvSSDPercntEndrnceUsed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 4.294967295e+09
+cpqDaPhyDrvSSDPercntEndrnceUsed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 4.294967295e+09
+cpqDaPhyDrvSSDWearStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvSSDWearStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+cpqDaPhyDrvSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvSmartStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvSmartStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+cpqDaPhyDrvSpinUpErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvSpinUpErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+cpqDaPhyDrvTemperatureThreshold{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvTemperatureThreshold{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+cpqDaPhyDrvThreshPassed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvThreshPassed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqDaPhyDrvUsedReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvUsedReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+cpqHeFltTolFanChassis{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 0
+cpqHeFltTolFanChassis{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 0
+cpqHeFltTolFanChassis{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 0
+cpqHeFltTolFanChassis{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 0
+cpqHeFltTolFanChassis{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 0
+cpqHeFltTolFanChassis{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 0
+cpqHeFltTolFanCondition_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanCondition="ok",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 1
+cpqHeFltTolFanCondition_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanCondition="ok",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 1
+cpqHeFltTolFanCondition_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanCondition="ok",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 1
+cpqHeFltTolFanCondition_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanCondition="ok",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 1
+cpqHeFltTolFanCondition_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanCondition="ok",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 1
+cpqHeFltTolFanCondition_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanCondition="ok",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 1
+cpqHeFltTolFanHotPlug{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 3
+cpqHeFltTolFanHotPlug{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 3
+cpqHeFltTolFanHotPlug{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 3
+cpqHeFltTolFanHotPlug{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 3
+cpqHeFltTolFanHotPlug{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 3
+cpqHeFltTolFanHotPlug{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 3
+cpqHeFltTolFanIndex{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 1
+cpqHeFltTolFanIndex{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 2
+cpqHeFltTolFanIndex{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 3
+cpqHeFltTolFanIndex{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 4
+cpqHeFltTolFanIndex{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 5
+cpqHeFltTolFanIndex{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 6
+cpqHeFltTolFanLocale_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1",cpqHeFltTolFanLocale="system"} 1
+cpqHeFltTolFanLocale_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2",cpqHeFltTolFanLocale="system"} 1
+cpqHeFltTolFanLocale_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3",cpqHeFltTolFanLocale="system"} 1
+cpqHeFltTolFanLocale_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4",cpqHeFltTolFanLocale="system"} 1
+cpqHeFltTolFanLocale_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5",cpqHeFltTolFanLocale="system"} 1
+cpqHeFltTolFanLocale_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6",cpqHeFltTolFanLocale="system"} 1
+cpqHeFltTolFanPresent_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1",cpqHeFltTolFanPresent="present"} 1
+cpqHeFltTolFanPresent_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2",cpqHeFltTolFanPresent="present"} 1
+cpqHeFltTolFanPresent_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3",cpqHeFltTolFanPresent="present"} 1
+cpqHeFltTolFanPresent_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4",cpqHeFltTolFanPresent="present"} 1
+cpqHeFltTolFanPresent_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5",cpqHeFltTolFanPresent="present"} 1
+cpqHeFltTolFanPresent_info{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6",cpqHeFltTolFanPresent="present"} 1
+cpqHeFltTolFanRedundant{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 3
+cpqHeFltTolFanRedundant{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 3
+cpqHeFltTolFanRedundant{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 3
+cpqHeFltTolFanRedundant{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 3
+cpqHeFltTolFanRedundant{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 3
+cpqHeFltTolFanRedundant{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 3
+cpqHeFltTolFanRedundantPartner{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 2
+cpqHeFltTolFanRedundantPartner{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 3
+cpqHeFltTolFanRedundantPartner{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 4
+cpqHeFltTolFanRedundantPartner{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 5
+cpqHeFltTolFanRedundantPartner{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 6
+cpqHeFltTolFanRedundantPartner{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 1
+cpqHeFltTolFanSpeed{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 36
+cpqHeFltTolFanSpeed{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 36
+cpqHeFltTolFanSpeed{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 36
+cpqHeFltTolFanSpeed{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 36
+cpqHeFltTolFanSpeed{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 36
+cpqHeFltTolFanSpeed{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 36
+cpqHeFltTolFanType{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="1"} 3
+cpqHeFltTolFanType{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="2"} 3
+cpqHeFltTolFanType{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="3"} 3
+cpqHeFltTolFanType{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="4"} 3
+cpqHeFltTolFanType{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="5"} 3
+cpqHeFltTolFanType{cpqHeFltTolFanChassis="0",cpqHeFltTolFanHwLocation="",cpqHeFltTolFanIndex="6"} 3
+cpqHeFltTolPowerSupplyAutoRev{cpqHeFltTolPowerSupplyAutoRev="0x00000000",cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyAutoRev{cpqHeFltTolPowerSupplyAutoRev="0x00000000",cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplyBay{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyBay{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 2
+cpqHeFltTolPowerSupplyCapacityMaximum{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 800
+cpqHeFltTolPowerSupplyCapacityMaximum{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 800
+cpqHeFltTolPowerSupplyCapacityUsed{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 139
+cpqHeFltTolPowerSupplyCapacityUsed{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 150
+cpqHeFltTolPowerSupplyChassis{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 0
+cpqHeFltTolPowerSupplyChassis{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 0
+cpqHeFltTolPowerSupplyCondition_info{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyCondition="ok",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyCondition_info{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyCondition="ok",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplyErrorCondition{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyErrorCondition{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplyFirmwareRev{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyFirmwareRev="1.01",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyFirmwareRev{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyFirmwareRev="1.01",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplyHotPlug{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 3
+cpqHeFltTolPowerSupplyHotPlug{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 3
+cpqHeFltTolPowerSupplyHwLocation{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyHwLocation="",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyHwLocation{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyHwLocation="",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplyMainVoltage{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 230
+cpqHeFltTolPowerSupplyMainVoltage{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 230
+cpqHeFltTolPowerSupplyModel{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyModel="865414-B21",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyModel{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyModel="865414-B21",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplyPresent_info{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyPresent="present",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyPresent_info{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyPresent="present",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplyRedundant{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 3
+cpqHeFltTolPowerSupplyRedundant{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 3
+cpqHeFltTolPowerSupplyRedundantPartner{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 0
+cpqHeFltTolPowerSupplyRedundantPartner{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 0
+cpqHeFltTolPowerSupplySerialNumber{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplySerialNumber{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPowerSupplySparePartNum{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109",cpqHeFltTolPowerSupplySparePartNum="866730-001"} 1
+cpqHeFltTolPowerSupplySparePartNum{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110",cpqHeFltTolPowerSupplySparePartNum="866730-001"} 1
+cpqHeFltTolPowerSupplyStatus{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyStatus{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+cpqHeFltTolPwrSupplyCondition 2
+cpqHeFltTolPwrSupplyStatus 1
+cpqHeMibCondition_info{cpqHeMibCondition="failed"} 1
+cpqHeMibRevMajor 1
+cpqHeMibRevMinor 61
+cpqHePowerMeterCurrReading 289
+cpqHePowerMeterPrevReading 287
+cpqHePowerMeterStatus 2
+cpqHePowerMeterSupport 2
+cpqHeResMem2Module{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 0
+cpqHeResMem2Module{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1
+cpqHeResMem2Module{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 10
+cpqHeResMem2Module{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 11
+cpqHeResMem2Module{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 12
+cpqHeResMem2Module{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 13
+cpqHeResMem2Module{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 14
+cpqHeResMem2Module{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 15
+cpqHeResMem2Module{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 16
+cpqHeResMem2Module{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 17
+cpqHeResMem2Module{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 18
+cpqHeResMem2Module{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 19
+cpqHeResMem2Module{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 2
+cpqHeResMem2Module{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 20
+cpqHeResMem2Module{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 21
+cpqHeResMem2Module{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 22
+cpqHeResMem2Module{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 23
+cpqHeResMem2Module{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 3
+cpqHeResMem2Module{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 4
+cpqHeResMem2Module{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 5
+cpqHeResMem2Module{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 6
+cpqHeResMem2Module{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 7
+cpqHeResMem2Module{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 8
+cpqHeResMem2Module{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 9
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="1"} 23
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="10"} 30
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="12"} 35
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="14"} 24
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="15"} 26
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="16"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="17"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="18"} 29
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="19"} 30
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="2"} 40
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="20"} 29
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="21"} 30
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="22"} 38
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="23"} 63
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="24"} 33
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="25"} 47
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="26"} 29
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="29"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="3"} 40
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="31"} 30
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="33"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="35"} 32
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="37"} 29
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="39"} 29
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="4"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="41"} 30
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="53"} 30
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="54"} 27
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="55"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="56"} 40
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="57"} 40
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="58"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="59"} 24
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="6"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="8"} 31
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="96"} 36
+cpqHeTemperatureCelsius{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="97"} 39
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="1"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="10"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="12"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="14"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="15"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="16"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="17"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="18"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="19"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="2"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="20"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="21"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="22"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="23"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="24"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="25"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="26"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="29"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="3"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="31"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="33"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="35"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="37"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="39"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="4"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="41"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="53"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="54"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="55"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="56"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="57"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="58"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="59"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="6"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="8"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="96"} 0
+cpqHeTemperatureChassis{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="97"} 0
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="1"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="10"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="12"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="14"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="15"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="16"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="17"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="18"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="19"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="2"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="20"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="21"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="22"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="23"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="24"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="25"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="26"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="29"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="3"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="31"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="33"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="35"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="37"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="39"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="4"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="41"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="53"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="54"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="55"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="56"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="57"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="58"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="59"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="6"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="8"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="96"} 1
+cpqHeTemperatureCondition_info{cpqHeTemperatureChassis="0",cpqHeTemperatureCondition="ok",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="97"} 1
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="1"} 1
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="10"} 10
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="12"} 12
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="14"} 14
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="15"} 15
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="16"} 16
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="17"} 17
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="18"} 18
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="19"} 19
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="2"} 2
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="20"} 20
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="21"} 21
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="22"} 22
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="23"} 23
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="24"} 24
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="25"} 25
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="26"} 26
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="29"} 29
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="3"} 3
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="31"} 31
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="33"} 33
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="35"} 35
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="37"} 37
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="39"} 39
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="4"} 4
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="41"} 41
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="53"} 53
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="54"} 54
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="55"} 55
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="56"} 56
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="57"} 57
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="58"} 58
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="59"} 59
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="6"} 6
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="8"} 8
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="96"} 96
+cpqHeTemperatureIndex{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="97"} 97
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="1",cpqHeTemperatureLocale="ambient"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="10",cpqHeTemperatureLocale="memory"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="12",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="14",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="15",cpqHeTemperatureLocale="ambient"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="16",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="17",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="18",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="19",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="2",cpqHeTemperatureLocale="cpu"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="20",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="21",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="22",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="23",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="24",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="25",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="26",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="29",cpqHeTemperatureLocale="ioBoard"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="3",cpqHeTemperatureLocale="cpu"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="31",cpqHeTemperatureLocale="ioBoard"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="33",cpqHeTemperatureLocale="ioBoard"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="35",cpqHeTemperatureLocale="ioBoard"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="37",cpqHeTemperatureLocale="ioBoard"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="39",cpqHeTemperatureLocale="ioBoard"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="4",cpqHeTemperatureLocale="memory"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="41",cpqHeTemperatureLocale="ioBoard"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="53",cpqHeTemperatureLocale="system"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="54",cpqHeTemperatureLocale="powerSupply"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="55",cpqHeTemperatureLocale="powerSupply"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="56",cpqHeTemperatureLocale="powerSupply"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="57",cpqHeTemperatureLocale="powerSupply"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="58",cpqHeTemperatureLocale="powerSupply"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="59",cpqHeTemperatureLocale="powerSupply"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="6",cpqHeTemperatureLocale="memory"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="8",cpqHeTemperatureLocale="memory"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="96",cpqHeTemperatureLocale="cpu"} 1
+cpqHeTemperatureLocale_info{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="97",cpqHeTemperatureLocale="cpu"} 1
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="1"} 42
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="10"} 90
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="12"} 60
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="14"} 60
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="15"} 70
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="16"} 115
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="17"} 115
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="18"} 115
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="19"} 115
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="2"} 70
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="20"} 115
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="21"} 115
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="22"} 100
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="23"} 110
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="24"} 90
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="25"} 100
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="26"} 85
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="29"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="3"} 70
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="31"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="33"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="35"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="37"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="39"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="4"} 90
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="41"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="53"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="54"} 0
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="55"} 0
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="56"} 0
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="57"} 0
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="58"} 75
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="59"} 100
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="6"} 90
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="8"} 90
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="96"} 0
+cpqHeTemperatureThreshold{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="97"} 0
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="1"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="10"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="12"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="14"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="15"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="16"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="17"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="18"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="19"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="2"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="20"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="21"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="22"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="23"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="24"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="25"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="26"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="29"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="3"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="31"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="33"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="35"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="37"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="39"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="4"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="41"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="53"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="54"} 0
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="55"} 0
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="56"} 0
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="57"} 0
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="58"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="59"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="6"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="8"} 9
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="96"} 0
+cpqHeTemperatureThresholdType{cpqHeTemperatureChassis="0",cpqHeTemperatureHwLocation="",cpqHeTemperatureIndex="97"} 0
+cpqSeCpuName{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuName{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+cpqSeCpuSocketNumber{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuSocketNumber{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 2
+cpqSeCpuStatus_info{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuStatus="ok",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuStatus_info{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuStatus="ok",cpqSeCpuUnitIndex="1"} 1
+cpqSeCpuUnitIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 0
+cpqSeCpuUnitIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1

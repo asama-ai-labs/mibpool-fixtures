@@ -1,0 +1,22 @@
+sysDescr{sysDescr=""} 1
+sysObjectID{sysObjectID="1.3.6.1.4.1.21239.42.1.53"} 1
+sysUpTime 259409
+sysContact{sysContact=""} 1
+sysName{sysName="DUMMY-HOST-0001"} 1
+sysLocation{sysLocation=""} 1
+sysServices 72
+productSerialNumber{productSerialNumber="DUMMY-SN-0001"} 1
+productManufacturer{productManufacturer="Vertiv"} 1
+productVersion{productVersion="6.3.0"} 1
+productModelNumber{productModelNumber="MUU3EGZ0-06L137-1C14A9A00-S-SALES"} 1
+productPartNumber{productPartNumber="UU30007L"} 1
+pduMainName{pduMainIndex="1",pduMainName="Vertiv Upgradeable rPDU"} 1
+pduMeterType{pduMainIndex="1"} 0
+pduTotalName{pduMainIndex="1",pduTotalName="Total"} 1
+pduPhaseName{pduPhaseIndex="1",pduPhaseName="Phase A"} 1
+pduOutletMeterName{pduOutletMeterIndex="1",pduOutletMeterName="Outlet 1"} 1
+pduOutletMeterName{pduOutletMeterIndex="2",pduOutletMeterName="Outlet 2"} 1
+pduOutletMeterName{pduOutletMeterIndex="3",pduOutletMeterName="Outlet 3"} 1
+pduOutletMeterName{pduOutletMeterIndex="4",pduOutletMeterName="Outlet 4"} 1
+pduOutletMeterName{pduOutletMeterIndex="5",pduOutletMeterName="Outlet 5"} 1
+pduOutletMeterName{pduOutletMeterIndex="6",pduOutletMeterName="Outlet 6"} 1

@@ -1,0 +1,17 @@
+# HELP snmp_pdu_inlet_info Inlet / feed identity. input_type is single_phase, split, delta, or wye. Info metric (value always 1).
+# TYPE snmp_pdu_inlet_info gauge
+snmp_pdu_inlet_info{id="1",input_type="wye",name="Total",pdu_id="1"} 1
+# HELP snmp_pdu_outlet_info Outlet identity. receptacle is c13, c19, c13_c15, c13_c15_c19, nema_5_15r, nema_5_20r, or other. switchable is true or false. Info metric (value always 1).
+# TYPE snmp_pdu_outlet_info gauge
+snmp_pdu_outlet_info{id="1",name="Outlet 1",pdu_id="1"} 1
+snmp_pdu_outlet_info{id="2",name="Outlet 2",pdu_id="1"} 1
+snmp_pdu_outlet_info{id="3",name="Outlet 3",pdu_id="1"} 1
+snmp_pdu_outlet_info{id="4",name="Outlet 4",pdu_id="1"} 1
+snmp_pdu_outlet_info{id="5",name="Outlet 5",pdu_id="1"} 1
+snmp_pdu_outlet_info{id="6",name="Outlet 6",pdu_id="1"} 1
+# HELP snmp_pdu_phase_info Line or line-to-neutral identity. rated_amps is a plain number of amps. Info metric (value always 1).
+# TYPE snmp_pdu_phase_info gauge
+snmp_pdu_phase_info{id="1",inlet_id="1",name="Phase A",pdu_id="1"} 1
+# HELP snmp_pdu_system_info PDU identity. manufacturer is the vendor name (Panduit, Raritan, Vertiv, APC, Eaton). model is the orderable model (E42G05L, P36E09M, PX3-5730-V2). rating is the long electrical sentence when that is separate from model. rated_amps is a plain number of amps. rated_voltage_min and rated_voltage_max are volts. rated_va_min and rated_va_max are VA. hostname is sysName. Info metric (value always 1).
+# TYPE snmp_pdu_system_info gauge
+snmp_pdu_system_info{firmware_version="6.3.0",hostname="DUMMY-HOST-0001",manufacturer="Vertiv",model="MUU3EGZ0-06L137-1C14A9A00-S-SALES",part_number="UU30007L",pdu_id="1",serial_number="DUMMY-SN-0001"} 1

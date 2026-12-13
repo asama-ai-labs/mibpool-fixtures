@@ -1,0 +1,748 @@
+amperageProbeIndex{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 1
+amperageProbeIndex{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 2
+amperageProbeIndex{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 3
+amperageProbeLocationName{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 1
+amperageProbeLocationName{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 1
+amperageProbeLocationName{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 1
+amperageProbeProbeCapabilities{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 0
+amperageProbeProbeCapabilities{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 0
+amperageProbeProbeCapabilities{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 5
+amperageProbeReading{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 4
+amperageProbeReading{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 4
+amperageProbeReading{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 192
+amperageProbeStateCapabilities{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 0
+amperageProbeStateCapabilities{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 0
+amperageProbeStateCapabilities{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 0
+amperageProbeStateSettings{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 2
+amperageProbeStateSettings{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 2
+amperageProbeStateSettings{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 2
+amperageProbeStatus_info{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbeStatus="ok",amperageProbechassisIndex="1"} 1
+amperageProbeStatus_info{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbeStatus="ok",amperageProbechassisIndex="1"} 1
+amperageProbeStatus_info{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbeStatus="ok",amperageProbechassisIndex="1"} 1
+amperageProbeType{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 23
+amperageProbeType{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 23
+amperageProbeType{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 26
+amperageProbeUpperCriticalThreshold{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 1920
+amperageProbeUpperNonCriticalThreshold{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 1752
+amperageProbechassisIndex{amperageProbeIndex="1",amperageProbeLocationName="PS1 Current 1",amperageProbechassisIndex="1"} 1
+amperageProbechassisIndex{amperageProbeIndex="2",amperageProbeLocationName="PS2 Current 2",amperageProbechassisIndex="1"} 1
+amperageProbechassisIndex{amperageProbeIndex="3",amperageProbeLocationName="System Board Pwr Consumption",amperageProbechassisIndex="1"} 1
+coolingDeviceFQDD{coolingDeviceFQDD="Fan.Embedded.1",coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 1
+coolingDeviceFQDD{coolingDeviceFQDD="Fan.Embedded.2",coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 1
+coolingDeviceFQDD{coolingDeviceFQDD="Fan.Embedded.3",coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 1
+coolingDeviceFQDD{coolingDeviceFQDD="Fan.Embedded.4",coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 1
+coolingDeviceFQDD{coolingDeviceFQDD="Fan.Embedded.5",coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 1
+coolingDeviceFQDD{coolingDeviceFQDD="Fan.Embedded.6",coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 1
+coolingDeviceIndex{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 1
+coolingDeviceIndex{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 2
+coolingDeviceIndex{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 3
+coolingDeviceIndex{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 4
+coolingDeviceIndex{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 5
+coolingDeviceIndex{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 6
+coolingDeviceLocationName{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 1
+coolingDeviceLocationName{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 1
+coolingDeviceLocationName{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 1
+coolingDeviceLocationName{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 1
+coolingDeviceLocationName{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 1
+coolingDeviceLocationName{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 1
+coolingDeviceLowerCriticalThreshold{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 480
+coolingDeviceLowerCriticalThreshold{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 480
+coolingDeviceLowerCriticalThreshold{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 480
+coolingDeviceLowerCriticalThreshold{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 480
+coolingDeviceLowerCriticalThreshold{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 480
+coolingDeviceLowerCriticalThreshold{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 480
+coolingDeviceLowerNonCriticalThreshold{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 840
+coolingDeviceLowerNonCriticalThreshold{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 840
+coolingDeviceLowerNonCriticalThreshold{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 840
+coolingDeviceLowerNonCriticalThreshold{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 840
+coolingDeviceLowerNonCriticalThreshold{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 840
+coolingDeviceLowerNonCriticalThreshold{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 840
+coolingDeviceProbeCapabilities{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 0
+coolingDeviceProbeCapabilities{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 0
+coolingDeviceProbeCapabilities{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 0
+coolingDeviceProbeCapabilities{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 0
+coolingDeviceProbeCapabilities{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 0
+coolingDeviceProbeCapabilities{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 0
+coolingDeviceReading{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 7920
+coolingDeviceReading{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 7920
+coolingDeviceReading{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 7920
+coolingDeviceReading{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 7800
+coolingDeviceReading{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 7920
+coolingDeviceReading{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 7800
+coolingDeviceStateCapabilities{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 0
+coolingDeviceStateCapabilities{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 0
+coolingDeviceStateCapabilities{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 0
+coolingDeviceStateCapabilities{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 0
+coolingDeviceStateCapabilities{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 0
+coolingDeviceStateCapabilities{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 0
+coolingDeviceStateSettings{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 2
+coolingDeviceStateSettings{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 2
+coolingDeviceStateSettings{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 2
+coolingDeviceStateSettings{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 2
+coolingDeviceStateSettings{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 2
+coolingDeviceStateSettings{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 2
+coolingDeviceStatus_info{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDeviceStatus="ok",coolingDevicechassisIndex="1"} 1
+coolingDeviceStatus_info{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDeviceStatus="ok",coolingDevicechassisIndex="1"} 1
+coolingDeviceStatus_info{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDeviceStatus="ok",coolingDevicechassisIndex="1"} 1
+coolingDeviceStatus_info{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDeviceStatus="ok",coolingDevicechassisIndex="1"} 1
+coolingDeviceStatus_info{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDeviceStatus="ok",coolingDevicechassisIndex="1"} 1
+coolingDeviceStatus_info{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDeviceStatus="ok",coolingDevicechassisIndex="1"} 1
+coolingDeviceSubType{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 5
+coolingDeviceSubType{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 5
+coolingDeviceSubType{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 5
+coolingDeviceSubType{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 5
+coolingDeviceSubType{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 5
+coolingDeviceSubType{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 5
+coolingDeviceType{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 3
+coolingDeviceType{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 3
+coolingDeviceType{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 3
+coolingDeviceType{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 3
+coolingDeviceType{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 3
+coolingDeviceType{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 3
+coolingDevicechassisIndex{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 1
+coolingDevicechassisIndex{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 1
+coolingDevicechassisIndex{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 1
+coolingDevicechassisIndex{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 1
+coolingDevicechassisIndex{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 1
+coolingDevicechassisIndex{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 1
+coolingDevicecoolingUnitIndexReference{coolingDeviceIndex="1",coolingDeviceLocationName="System Board Fan1",coolingDevicechassisIndex="1"} 1
+coolingDevicecoolingUnitIndexReference{coolingDeviceIndex="2",coolingDeviceLocationName="System Board Fan2",coolingDevicechassisIndex="1"} 1
+coolingDevicecoolingUnitIndexReference{coolingDeviceIndex="3",coolingDeviceLocationName="System Board Fan3",coolingDevicechassisIndex="1"} 1
+coolingDevicecoolingUnitIndexReference{coolingDeviceIndex="4",coolingDeviceLocationName="System Board Fan4",coolingDevicechassisIndex="1"} 1
+coolingDevicecoolingUnitIndexReference{coolingDeviceIndex="5",coolingDeviceLocationName="System Board Fan5",coolingDevicechassisIndex="1"} 1
+coolingDevicecoolingUnitIndexReference{coolingDeviceIndex="6",coolingDeviceLocationName="System Board Fan6",coolingDevicechassisIndex="1"} 1
+globalStorageStatus_info{globalStorageStatus="ok"} 1
+globalSystemStatus_info{globalSystemStatus="ok"} 1
+intrusionIndex{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 1
+intrusionLocationName{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 1
+intrusionReading{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 1
+intrusionStateCapabilities{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 0
+intrusionStateSettings{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 2
+intrusionStatus{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 3
+intrusionType{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 1
+intrusionchassisIndex{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 1
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 1
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 7
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 6
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 2
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 5
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 3
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 4
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 8
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+powerSupplyCurrentInputVoltage{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 232
+powerSupplyCurrentInputVoltage{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 232
+powerSupplyFQDD{powerSupplyFQDD="PSU.Slot.1",powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyFQDD{powerSupplyFQDD="PSU.Slot.2",powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+powerSupplyIndex{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyIndex{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 2
+powerSupplyLocationName{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyLocationName{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+powerSupplyMaximumInputVoltage{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 264
+powerSupplyMaximumInputVoltage{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 264
+powerSupplyOutputWatts{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 16000
+powerSupplyOutputWatts{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 16000
+powerSupplyPowerMonitorCapable{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyPowerMonitorCapable{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+powerSupplyRatedInputWattage{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 19200
+powerSupplyRatedInputWattage{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 19200
+powerSupplySensorState{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplySensorState{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+powerSupplyStateCapabilitiesUnique{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 0
+powerSupplyStateCapabilitiesUnique{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 0
+powerSupplyStateSettingsUnique{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 242
+powerSupplyStateSettingsUnique{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 242
+powerSupplyStatus_info{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplyStatus="ok",powerSupplychassisIndex="1"} 1
+powerSupplyStatus_info{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplyStatus="ok",powerSupplychassisIndex="1"} 1
+powerSupplyType{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 9
+powerSupplyType{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 9
+powerSupplychassisIndex{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplychassisIndex{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+powerSupplypowerUnitIndexReference{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplypowerUnitIndexReference{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+processorDeviceFQDD{processorDeviceFQDD="CPU.Socket.1",processorDeviceIndex="2",processorDevicechassisIndex="1"} 1
+processorDeviceFQDD{processorDeviceFQDD="CPU.Socket.2",processorDeviceIndex="1",processorDevicechassisIndex="1"} 1
+processorDeviceIndex{processorDeviceFQDD="CPU.Socket.1",processorDeviceIndex="2",processorDevicechassisIndex="1"} 2
+processorDeviceIndex{processorDeviceFQDD="CPU.Socket.2",processorDeviceIndex="1",processorDevicechassisIndex="1"} 1
+processorDeviceStatus_info{processorDeviceFQDD="CPU.Socket.1",processorDeviceIndex="2",processorDeviceStatus="ok",processorDevicechassisIndex="1"} 1
+processorDeviceStatus_info{processorDeviceFQDD="CPU.Socket.2",processorDeviceIndex="1",processorDeviceStatus="ok",processorDevicechassisIndex="1"} 1
+systemLCDStatus_info{systemLCDStatus="ok"} 1
+systemPowerState_info{systemPowerState="on"} 1
+systemPowerUpTime 2.503996e+06
+temperatureProbeIndex{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbeIndex{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 2
+temperatureProbeIndex{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 3
+temperatureProbeIndex{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 4
+temperatureProbeLocationName{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbeLocationName{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbeLocationName{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbeLocationName{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbeLowerCriticalThreshold{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 30
+temperatureProbeLowerCriticalThreshold{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 30
+temperatureProbeLowerCriticalThreshold{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} -70
+temperatureProbeLowerCriticalThreshold{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 30
+temperatureProbeLowerNonCriticalThreshold{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 30
+temperatureProbeLowerNonCriticalThreshold{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 80
+temperatureProbeProbeCapabilities{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 0
+temperatureProbeProbeCapabilities{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 0
+temperatureProbeProbeCapabilities{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 15
+temperatureProbeProbeCapabilities{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 0
+temperatureProbeReading{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 360
+temperatureProbeReading{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 390
+temperatureProbeReading{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 240
+temperatureProbeReading{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 280
+temperatureProbeStateCapabilities{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 0
+temperatureProbeStateCapabilities{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 0
+temperatureProbeStateCapabilities{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 0
+temperatureProbeStateCapabilities{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 0
+temperatureProbeStateSettings{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 2
+temperatureProbeStateSettings{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 2
+temperatureProbeStateSettings{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 2
+temperatureProbeStateSettings{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 2
+temperatureProbeStatus_info{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbeStatus="ok",temperatureProbechassisIndex="1"} 1
+temperatureProbeStatus_info{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbeStatus="ok",temperatureProbechassisIndex="1"} 1
+temperatureProbeStatus_info{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbeStatus="ok",temperatureProbechassisIndex="1"} 1
+temperatureProbeStatus_info{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbeStatus="ok",temperatureProbechassisIndex="1"} 1
+temperatureProbeType{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 3
+temperatureProbeType{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 3
+temperatureProbeType{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 3
+temperatureProbeType{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 3
+temperatureProbeUpperCriticalThreshold{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 900
+temperatureProbeUpperCriticalThreshold{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 900
+temperatureProbeUpperCriticalThreshold{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 420
+temperatureProbeUpperCriticalThreshold{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 800
+temperatureProbeUpperNonCriticalThreshold{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 380
+temperatureProbeUpperNonCriticalThreshold{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 750
+temperatureProbechassisIndex{temperatureProbeIndex="1",temperatureProbeLocationName="CPU1 Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbechassisIndex{temperatureProbeIndex="2",temperatureProbeLocationName="CPU2 Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbechassisIndex{temperatureProbeIndex="3",temperatureProbeLocationName="System Board Inlet Temp",temperatureProbechassisIndex="1"} 1
+temperatureProbechassisIndex{temperatureProbeIndex="4",temperatureProbeLocationName="System Board Exhaust Temp",temperatureProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeDiscreteReading{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeIndex{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 1
+voltageProbeIndex{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 10
+voltageProbeIndex{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 11
+voltageProbeIndex{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 12
+voltageProbeIndex{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 13
+voltageProbeIndex{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 14
+voltageProbeIndex{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 15
+voltageProbeIndex{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 16
+voltageProbeIndex{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 17
+voltageProbeIndex{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 18
+voltageProbeIndex{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 19
+voltageProbeIndex{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 2
+voltageProbeIndex{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 20
+voltageProbeIndex{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 21
+voltageProbeIndex{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 22
+voltageProbeIndex{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 23
+voltageProbeIndex{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 24
+voltageProbeIndex{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 25
+voltageProbeIndex{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 26
+voltageProbeIndex{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 27
+voltageProbeIndex{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 28
+voltageProbeIndex{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 29
+voltageProbeIndex{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 3
+voltageProbeIndex{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 30
+voltageProbeIndex{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 31
+voltageProbeIndex{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 32
+voltageProbeIndex{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 33
+voltageProbeIndex{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 34
+voltageProbeIndex{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 35
+voltageProbeIndex{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 36
+voltageProbeIndex{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 37
+voltageProbeIndex{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 38
+voltageProbeIndex{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 39
+voltageProbeIndex{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 4
+voltageProbeIndex{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 40
+voltageProbeIndex{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 41
+voltageProbeIndex{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 42
+voltageProbeIndex{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 5
+voltageProbeIndex{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 6
+voltageProbeIndex{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 7
+voltageProbeIndex{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 8
+voltageProbeIndex{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 9
+voltageProbeLocationName{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeLocationName{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbeProbeCapabilities{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeProbeCapabilities{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeReading{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 232000
+voltageProbeReading{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 232000
+voltageProbeReading{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 1790
+voltageProbeReading{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 1780
+voltageProbeReading{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 1220
+voltageProbeReading{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 1220
+voltageProbeReading{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 1220
+voltageProbeReading{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 1220
+voltageProbeStateCapabilities{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateCapabilities{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 0
+voltageProbeStateSettings{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 2
+voltageProbeStateSettings{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 2
+voltageProbeStatus_info{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeStatus_info{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbeStatus="ok",voltageProbechassisIndex="1"} 1
+voltageProbeType{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 18
+voltageProbeType{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 16
+voltageProbeType{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 16
+voltageProbechassisIndex{voltageProbeIndex="1",voltageProbeLocationName="System Board DIMM PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="10",voltageProbeLocationName="System Board 5V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="11",voltageProbeLocationName="System Board PVNN SW PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="12",voltageProbeLocationName="System Board VSB11 SW PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="13",voltageProbeLocationName="System Board VSBM SW PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="14",voltageProbeLocationName="System Board 3.3V B PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="15",voltageProbeLocationName="CPU1 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="16",voltageProbeLocationName="CPU1 MEM012 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="17",voltageProbeLocationName="CPU1 MEM012 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="18",voltageProbeLocationName="CPU1 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="19",voltageProbeLocationName="CPU1 MEM345 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="2",voltageProbeLocationName="System Board NDC PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="20",voltageProbeLocationName="CPU1 MEM345 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="21",voltageProbeLocationName="CPU1 VCCIO PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="22",voltageProbeLocationName="CPU1 VCORE PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="23",voltageProbeLocationName="CPU1 FIVR PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="24",voltageProbeLocationName="CPU2 MEM012 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="25",voltageProbeLocationName="CPU2 MEM012 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="26",voltageProbeLocationName="CPU2 MEM012 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="27",voltageProbeLocationName="CPU2 MEM345 VDDQ PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="28",voltageProbeLocationName="CPU2 MEM345 VPP PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="29",voltageProbeLocationName="CPU2 MEM345 VTT PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="3",voltageProbeLocationName="System Board PS1 PG FAIL",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="30",voltageProbeLocationName="CPU2 VCCIO PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="31",voltageProbeLocationName="CPU2 VCORE PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="32",voltageProbeLocationName="CPU2 FIVR PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="33",voltageProbeLocationName="PS1 Voltage 1",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="34",voltageProbeLocationName="PS2 Voltage 2",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="35",voltageProbeLocationName="CPU1 VSA PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="36",voltageProbeLocationName="CPU2 VSA PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="37",voltageProbeLocationName="CPU1 VCORE VR",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="38",voltageProbeLocationName="CPU2 VCORE VR",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="39",voltageProbeLocationName="CPU1 MEM012 VR",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="4",voltageProbeLocationName="System Board PS2 PG FAIL",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="40",voltageProbeLocationName="CPU1 MEM345 VR",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="41",voltageProbeLocationName="CPU2 MEM012 VR",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="42",voltageProbeLocationName="CPU2 MEM345 VR",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="5",voltageProbeLocationName="System Board BP0 PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="6",voltageProbeLocationName="System Board BP1 PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="7",voltageProbeLocationName="System Board BP2 PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="8",voltageProbeLocationName="System Board 1.8V SW PG",voltageProbechassisIndex="1"} 1
+voltageProbechassisIndex{voltageProbeIndex="9",voltageProbeLocationName="System Board 2.5V SW PG",voltageProbechassisIndex="1"} 1
+controllerName{controllerName="PERC H330 Adapter (PCI Slot 6)",controllerNumber="1"} 1
+controllerNumber{controllerNumber="1"} 1
+controllerRollUpStatus{controllerNumber="1"} 3
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 1
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 3
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 5
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 4
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 6
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 2
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1",networkDeviceStatus="ok"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D353738303020312D476967616269742045746865726E6574",pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D353738303020312D476967616269742045746865726E6574",pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D35373830302031302D476967616269742045746865726E6574",pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D35373830302031302D476967616269742045746865726E6574",pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920504349204578707265737320526F6F7420506F7274202331",pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920504349204578707265737320526F6F7420506F7274202335",pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C79205341544120436F6E74726F6C6C6572205B41484349206D6F64655D",pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920534D427573",pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920535341544120436F6E74726F6C6C6572205B41484349206D6F64655D",pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x43363231205365726965732043686970736574204C50432F6553504920436F6E74726F6C6C6572",pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x496E7465677261746564204D6174726F78204732303065573320477261706869637320436F6E74726F6C6C6572",pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x4D5432373731302046616D696C79205B436F6E6E656374582D34204C785D",pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x4D5432373731302046616D696C79205B436F6E6E656374582D34204C785D",pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x5045524320483333302041646170746572",pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x536B79204C616B652D4520444D493320526567697374657273",pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x54553130322055534220332E3120486F737420436F6E74726F6C6C6572",pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x54553130322055534220332E3120486F737420436F6E74726F6C6C6572",pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x5455313032205B4765466F7263652052545820323038302054695D",pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x5455313032205B4765466F7263652052545820323038302054695D",pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 1
+pCIDeviceIndex{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 1
+pCIDeviceIndex{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 10
+pCIDeviceIndex{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 11
+pCIDeviceIndex{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 12
+pCIDeviceIndex{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 13
+pCIDeviceIndex{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 14
+pCIDeviceIndex{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 15
+pCIDeviceIndex{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 16
+pCIDeviceIndex{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 17
+pCIDeviceIndex{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 18
+pCIDeviceIndex{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 19
+pCIDeviceIndex{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 2
+pCIDeviceIndex{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 3
+pCIDeviceIndex{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 4
+pCIDeviceIndex{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 5
+pCIDeviceIndex{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 6
+pCIDeviceIndex{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 7
+pCIDeviceIndex{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 8
+pCIDeviceIndex{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 9
+pCIDeviceStatus{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 3
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 2
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 4
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 5
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 6
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 7
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 8
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 96
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 255
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 255
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 83
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 99
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 98
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 91
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 96
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 0
+systemStatePowerUnitStatusRedundancy{systemStatePowerUnitStatusRedundancy="3",systemStatechassisIndex="1"} 1
+systemStatechassisIndex{systemStatechassisIndex="1"} 1
+virtualDiskComponentStatus{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 3
+virtualDiskComponentStatus{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 3
+virtualDiskFQDD{virtualDiskFQDD="Disk.Virtual.0:RAID.Slot.6-1",virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+virtualDiskFQDD{virtualDiskFQDD="Disk.Virtual.1:RAID.Slot.6-1",virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskName{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskName{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+virtualDiskNumber{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 2
+virtualDiskNumber{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1

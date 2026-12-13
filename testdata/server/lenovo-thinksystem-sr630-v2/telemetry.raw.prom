@@ -1,0 +1,375 @@
+cpuVpdDescription{cpuVpdDescription="CPU 1",cpuVpdIndex="1"} 1
+cpuVpdDescription{cpuVpdDescription="CPU 2",cpuVpdIndex="2"} 1
+cpuVpdHealthStatus{cpuVpdDescription="CPU 1",cpuVpdHealthStatus="Normal",cpuVpdIndex="1"} 1
+cpuVpdHealthStatus{cpuVpdDescription="CPU 2",cpuVpdHealthStatus="Normal",cpuVpdIndex="2"} 1
+cpuVpdIndex{cpuVpdDescription="CPU 1",cpuVpdIndex="1"} 1
+cpuVpdIndex{cpuVpdDescription="CPU 2",cpuVpdIndex="2"} 2
+diskFruName{diskFruName="Drive 0",diskIndex="0"} 1
+diskFruName{diskFruName="Drive 1",diskIndex="1"} 1
+diskFruName{diskFruName="Drive 2",diskIndex="2"} 1
+diskFruName{diskFruName="Drive 3",diskIndex="3"} 1
+diskFruName{diskFruName="M2 Drive 0",diskIndex="14"} 1
+diskFruName{diskFruName="M2 Drive 1",diskIndex="15"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="0"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="1"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="14"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="15"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="2"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="3"} 1
+diskIndex{diskIndex="0"} 0
+diskIndex{diskIndex="1"} 1
+diskIndex{diskIndex="14"} 14
+diskIndex{diskIndex="15"} 15
+diskIndex{diskIndex="2"} 2
+diskIndex{diskIndex="3"} 3
+fanCritLimitHigh{fanDescr="Fan 1 Front Tach",fanIndex="1"} 0
+fanCritLimitHigh{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 0
+fanCritLimitHigh{fanDescr="Fan 2 Front Tach",fanIndex="2"} 0
+fanCritLimitHigh{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 0
+fanCritLimitHigh{fanDescr="Fan 3 Front Tach",fanIndex="3"} 0
+fanCritLimitHigh{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 0
+fanCritLimitHigh{fanDescr="Fan 4 Front Tach",fanIndex="4"} 0
+fanCritLimitHigh{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 0
+fanCritLimitHigh{fanDescr="Fan 5 Front Tach",fanIndex="5"} 0
+fanCritLimitHigh{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 0
+fanCritLimitHigh{fanDescr="Fan 6 Front Tach",fanIndex="6"} 0
+fanCritLimitHigh{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 0
+fanCritLimitHigh{fanDescr="Fan 7 Front Tach",fanIndex="7"} 0
+fanCritLimitHigh{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 0
+fanCritLimitHigh{fanDescr="Fan 8 Front Tach",fanIndex="8"} 0
+fanCritLimitHigh{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 0
+fanCritLimitLow{fanDescr="Fan 1 Front Tach",fanIndex="1"} 2432
+fanCritLimitLow{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 2052
+fanCritLimitLow{fanDescr="Fan 2 Front Tach",fanIndex="2"} 2432
+fanCritLimitLow{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 2052
+fanCritLimitLow{fanDescr="Fan 3 Front Tach",fanIndex="3"} 2432
+fanCritLimitLow{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 2052
+fanCritLimitLow{fanDescr="Fan 4 Front Tach",fanIndex="4"} 2432
+fanCritLimitLow{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 2052
+fanCritLimitLow{fanDescr="Fan 5 Front Tach",fanIndex="5"} 2432
+fanCritLimitLow{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 2052
+fanCritLimitLow{fanDescr="Fan 6 Front Tach",fanIndex="6"} 2432
+fanCritLimitLow{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 2052
+fanCritLimitLow{fanDescr="Fan 7 Front Tach",fanIndex="7"} 2432
+fanCritLimitLow{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 2052
+fanCritLimitLow{fanDescr="Fan 8 Front Tach",fanIndex="8"} 2432
+fanCritLimitLow{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 2052
+fanDescr{fanDescr="Fan 1 Front Tach",fanIndex="1"} 1
+fanDescr{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 1
+fanDescr{fanDescr="Fan 2 Front Tach",fanIndex="2"} 1
+fanDescr{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 1
+fanDescr{fanDescr="Fan 3 Front Tach",fanIndex="3"} 1
+fanDescr{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 1
+fanDescr{fanDescr="Fan 4 Front Tach",fanIndex="4"} 1
+fanDescr{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 1
+fanDescr{fanDescr="Fan 5 Front Tach",fanIndex="5"} 1
+fanDescr{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 1
+fanDescr{fanDescr="Fan 6 Front Tach",fanIndex="6"} 1
+fanDescr{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 1
+fanDescr{fanDescr="Fan 7 Front Tach",fanIndex="7"} 1
+fanDescr{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 1
+fanDescr{fanDescr="Fan 8 Front Tach",fanIndex="8"} 1
+fanDescr{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 1
+fanHealthStatus{fanDescr="Fan 1 Front Tach",fanHealthStatus="Normal",fanIndex="1"} 1
+fanHealthStatus{fanDescr="Fan 1 Rear Tach",fanHealthStatus="Normal",fanIndex="9"} 1
+fanHealthStatus{fanDescr="Fan 2 Front Tach",fanHealthStatus="Normal",fanIndex="2"} 1
+fanHealthStatus{fanDescr="Fan 2 Rear Tach",fanHealthStatus="Normal",fanIndex="10"} 1
+fanHealthStatus{fanDescr="Fan 3 Front Tach",fanHealthStatus="Normal",fanIndex="3"} 1
+fanHealthStatus{fanDescr="Fan 3 Rear Tach",fanHealthStatus="Normal",fanIndex="11"} 1
+fanHealthStatus{fanDescr="Fan 4 Front Tach",fanHealthStatus="Normal",fanIndex="4"} 1
+fanHealthStatus{fanDescr="Fan 4 Rear Tach",fanHealthStatus="Normal",fanIndex="12"} 1
+fanHealthStatus{fanDescr="Fan 5 Front Tach",fanHealthStatus="Normal",fanIndex="5"} 1
+fanHealthStatus{fanDescr="Fan 5 Rear Tach",fanHealthStatus="Normal",fanIndex="13"} 1
+fanHealthStatus{fanDescr="Fan 6 Front Tach",fanHealthStatus="Normal",fanIndex="6"} 1
+fanHealthStatus{fanDescr="Fan 6 Rear Tach",fanHealthStatus="Normal",fanIndex="14"} 1
+fanHealthStatus{fanDescr="Fan 7 Front Tach",fanHealthStatus="Normal",fanIndex="7"} 1
+fanHealthStatus{fanDescr="Fan 7 Rear Tach",fanHealthStatus="Normal",fanIndex="15"} 1
+fanHealthStatus{fanDescr="Fan 8 Front Tach",fanHealthStatus="Normal",fanIndex="8"} 1
+fanHealthStatus{fanDescr="Fan 8 Rear Tach",fanHealthStatus="Normal",fanIndex="16"} 1
+fanIndex{fanDescr="Fan 1 Front Tach",fanIndex="1"} 1
+fanIndex{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 9
+fanIndex{fanDescr="Fan 2 Front Tach",fanIndex="2"} 2
+fanIndex{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 10
+fanIndex{fanDescr="Fan 3 Front Tach",fanIndex="3"} 3
+fanIndex{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 11
+fanIndex{fanDescr="Fan 4 Front Tach",fanIndex="4"} 4
+fanIndex{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 12
+fanIndex{fanDescr="Fan 5 Front Tach",fanIndex="5"} 5
+fanIndex{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 13
+fanIndex{fanDescr="Fan 6 Front Tach",fanIndex="6"} 6
+fanIndex{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 14
+fanIndex{fanDescr="Fan 7 Front Tach",fanIndex="7"} 7
+fanIndex{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 15
+fanIndex{fanDescr="Fan 8 Front Tach",fanIndex="8"} 8
+fanIndex{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 16
+fanNonCritLimitHigh{fanDescr="Fan 1 Front Tach",fanIndex="1"} 0
+fanNonCritLimitHigh{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 0
+fanNonCritLimitHigh{fanDescr="Fan 2 Front Tach",fanIndex="2"} 0
+fanNonCritLimitHigh{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 0
+fanNonCritLimitHigh{fanDescr="Fan 3 Front Tach",fanIndex="3"} 0
+fanNonCritLimitHigh{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 0
+fanNonCritLimitHigh{fanDescr="Fan 4 Front Tach",fanIndex="4"} 0
+fanNonCritLimitHigh{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 0
+fanNonCritLimitHigh{fanDescr="Fan 5 Front Tach",fanIndex="5"} 0
+fanNonCritLimitHigh{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 0
+fanNonCritLimitHigh{fanDescr="Fan 6 Front Tach",fanIndex="6"} 0
+fanNonCritLimitHigh{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 0
+fanNonCritLimitHigh{fanDescr="Fan 7 Front Tach",fanIndex="7"} 0
+fanNonCritLimitHigh{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 0
+fanNonCritLimitHigh{fanDescr="Fan 8 Front Tach",fanIndex="8"} 0
+fanNonCritLimitHigh{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 0
+fanNonCritLimitLow{fanDescr="Fan 1 Front Tach",fanIndex="1"} 0
+fanNonCritLimitLow{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 0
+fanNonCritLimitLow{fanDescr="Fan 2 Front Tach",fanIndex="2"} 0
+fanNonCritLimitLow{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 0
+fanNonCritLimitLow{fanDescr="Fan 3 Front Tach",fanIndex="3"} 0
+fanNonCritLimitLow{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 0
+fanNonCritLimitLow{fanDescr="Fan 4 Front Tach",fanIndex="4"} 0
+fanNonCritLimitLow{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 0
+fanNonCritLimitLow{fanDescr="Fan 5 Front Tach",fanIndex="5"} 0
+fanNonCritLimitLow{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 0
+fanNonCritLimitLow{fanDescr="Fan 6 Front Tach",fanIndex="6"} 0
+fanNonCritLimitLow{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 0
+fanNonCritLimitLow{fanDescr="Fan 7 Front Tach",fanIndex="7"} 0
+fanNonCritLimitLow{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 0
+fanNonCritLimitLow{fanDescr="Fan 8 Front Tach",fanIndex="8"} 0
+fanNonCritLimitLow{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 1 Front Tach",fanIndex="1"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 2 Front Tach",fanIndex="2"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 3 Front Tach",fanIndex="3"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 4 Front Tach",fanIndex="4"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 5 Front Tach",fanIndex="5"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 6 Front Tach",fanIndex="6"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 7 Front Tach",fanIndex="7"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 8 Front Tach",fanIndex="8"} 0
+fanNonRecovLimitHigh{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 0
+fanNonRecovLimitLow{fanDescr="Fan 1 Front Tach",fanIndex="1"} 0
+fanNonRecovLimitLow{fanDescr="Fan 1 Rear Tach",fanIndex="9"} 0
+fanNonRecovLimitLow{fanDescr="Fan 2 Front Tach",fanIndex="2"} 0
+fanNonRecovLimitLow{fanDescr="Fan 2 Rear Tach",fanIndex="10"} 0
+fanNonRecovLimitLow{fanDescr="Fan 3 Front Tach",fanIndex="3"} 0
+fanNonRecovLimitLow{fanDescr="Fan 3 Rear Tach",fanIndex="11"} 0
+fanNonRecovLimitLow{fanDescr="Fan 4 Front Tach",fanIndex="4"} 0
+fanNonRecovLimitLow{fanDescr="Fan 4 Rear Tach",fanIndex="12"} 0
+fanNonRecovLimitLow{fanDescr="Fan 5 Front Tach",fanIndex="5"} 0
+fanNonRecovLimitLow{fanDescr="Fan 5 Rear Tach",fanIndex="13"} 0
+fanNonRecovLimitLow{fanDescr="Fan 6 Front Tach",fanIndex="6"} 0
+fanNonRecovLimitLow{fanDescr="Fan 6 Rear Tach",fanIndex="14"} 0
+fanNonRecovLimitLow{fanDescr="Fan 7 Front Tach",fanIndex="7"} 0
+fanNonRecovLimitLow{fanDescr="Fan 7 Rear Tach",fanIndex="15"} 0
+fanNonRecovLimitLow{fanDescr="Fan 8 Front Tach",fanIndex="8"} 0
+fanNonRecovLimitLow{fanDescr="Fan 8 Rear Tach",fanIndex="16"} 0
+fanNumber 16
+fanSpeed{fanDescr="Fan 1 Front Tach",fanIndex="1",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 1 Rear Tach",fanIndex="9",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 2 Front Tach",fanIndex="2",fanSpeed=" 30% of maximum"} 1
+fanSpeed{fanDescr="Fan 2 Rear Tach",fanIndex="10",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 3 Front Tach",fanIndex="3",fanSpeed=" 30% of maximum"} 1
+fanSpeed{fanDescr="Fan 3 Rear Tach",fanIndex="11",fanSpeed=" 30% of maximum"} 1
+fanSpeed{fanDescr="Fan 4 Front Tach",fanIndex="4",fanSpeed=" 30% of maximum"} 1
+fanSpeed{fanDescr="Fan 4 Rear Tach",fanIndex="12",fanSpeed=" 30% of maximum"} 1
+fanSpeed{fanDescr="Fan 5 Front Tach",fanIndex="5",fanSpeed=" 30% of maximum"} 1
+fanSpeed{fanDescr="Fan 5 Rear Tach",fanIndex="13",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 6 Front Tach",fanIndex="6",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 6 Rear Tach",fanIndex="14",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 7 Front Tach",fanIndex="7",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 7 Rear Tach",fanIndex="15",fanSpeed=" 29% of maximum"} 1
+fanSpeed{fanDescr="Fan 8 Front Tach",fanIndex="8",fanSpeed=" 30% of maximum"} 1
+fanSpeed{fanDescr="Fan 8 Rear Tach",fanIndex="16",fanSpeed=" 29% of maximum"} 1
+fuelGaugePowerCappingPolicySetting 0
+fuelGaugePowerConsumptionCpu 72
+fuelGaugePowerConsumptionMemory 2
+fuelGaugePowerConsumptionOther 95
+fuelGaugePowerRemaining 1371
+fuelGaugeStaticPowerPcapCurrentSetting 65535
+fuelGaugeStaticPowerPcapMax 888
+fuelGaugeStaticPowerPcapMin 561
+fuelGaugeStaticPowerPcapMode 1
+fuelGaugeStaticPowerPcapSoftMin 0
+fuelGaugeSystemMaxPower 789
+fuelGaugeTotalPowerAvailable 2160
+fuelGaugeTotalPowerInUse 169
+memoryHealthStatus{memoryHealthStatus="Normal",memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 1
+memoryHealthStatus{memoryHealthStatus="Normal",memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 1
+memoryVpdDescription{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 1
+memoryVpdDescription{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 1
+memoryVpdIndex{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 2
+memoryVpdIndex{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 1
+powerFRUNumber{powerFRUNumber="03KK305",powerIndex="1"} 1
+powerFRUNumber{powerFRUNumber="03KK305",powerIndex="2"} 1
+powerFRUSerialNumber{powerFRUSerialNumber="DUMMY-SN-0143",powerIndex="1"} 1
+powerFRUSerialNumber{powerFRUSerialNumber="DUMMY-SN-0144",powerIndex="2"} 1
+powerFruName{powerFruName="PSU 1",powerIndex="1"} 1
+powerFruName{powerFruName="PSU 2",powerIndex="2"} 1
+powerHealthStatus{powerHealthStatus="Normal",powerIndex="1"} 1
+powerHealthStatus{powerHealthStatus="Normal",powerIndex="2"} 1
+powerIndex{powerIndex="1"} 1
+powerIndex{powerIndex="2"} 2
+powerPartNumber{powerIndex="1",powerPartNumber="SP57B07048"} 1
+powerPartNumber{powerIndex="2",powerPartNumber="SP57B07048"} 1
+powerPolicyActivate{powerPolicyIndex="0"} 1
+powerPolicyActivate{powerPolicyIndex="1"} 0
+powerPolicyEstimatedUtilization{powerPolicyIndex="0"} 37
+powerPolicyEstimatedUtilization{powerPolicyIndex="1"} 22
+powerPolicyIndex{powerPolicyIndex="0"} 0
+powerPolicyIndex{powerPolicyIndex="1"} 1
+powerPolicyMaxPowerLimit{powerPolicyIndex="0"} 2160
+powerPolicyMaxPowerLimit{powerPolicyIndex="1"} 3600
+powerPolicyName{powerPolicyIndex="0",powerPolicyName="Power Module Redundant"} 1
+powerPolicyName{powerPolicyIndex="1",powerPolicyName="Power Module Non-Redundant"} 1
+powerPolicyPwrSupplyFailureLimit{powerPolicyIndex="0"} 1
+powerPolicyPwrSupplyFailureLimit{powerPolicyIndex="1"} 0
+powerRestoreDelay 0
+powerRestorePolicy 1
+tempCritLimitHigh{tempCritLimitHigh="47",tempDescr="Ambient Temp",tempIndex="1"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="CPU 1 DTS",tempIndex="4"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="CPU 1 Temp",tempIndex="3"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="CPU 2 DTS",tempIndex="6"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="CPU 2 Temp",tempIndex="5"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="DIMM 19 Temp",tempIndex="8"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="DIMM 3 Temp",tempIndex="7"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="Exhaust Temp",tempIndex="2"} 1
+tempCritLimitHigh{tempCritLimitHigh="N/A",tempDescr="PCH Temp",tempIndex="9"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="Ambient Temp",tempIndex="1"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="CPU 1 DTS",tempIndex="4"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="CPU 1 Temp",tempIndex="3"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="CPU 2 DTS",tempIndex="6"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="CPU 2 Temp",tempIndex="5"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="DIMM 19 Temp",tempIndex="8"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="DIMM 3 Temp",tempIndex="7"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="Exhaust Temp",tempIndex="2"} 1
+tempCritLimitLow{tempCritLimitLow="N/A",tempDescr="PCH Temp",tempIndex="9"} 1
+tempDescr{tempDescr="Ambient Temp",tempIndex="1"} 1
+tempDescr{tempDescr="CPU 1 DTS",tempIndex="4"} 1
+tempDescr{tempDescr="CPU 1 Temp",tempIndex="3"} 1
+tempDescr{tempDescr="CPU 2 DTS",tempIndex="6"} 1
+tempDescr{tempDescr="CPU 2 Temp",tempIndex="5"} 1
+tempDescr{tempDescr="DIMM 19 Temp",tempIndex="8"} 1
+tempDescr{tempDescr="DIMM 3 Temp",tempIndex="7"} 1
+tempDescr{tempDescr="Exhaust Temp",tempIndex="2"} 1
+tempDescr{tempDescr="PCH Temp",tempIndex="9"} 1
+tempHealthStatus{tempDescr="Ambient Temp",tempHealthStatus="Normal",tempIndex="1"} 1
+tempHealthStatus{tempDescr="CPU 1 DTS",tempHealthStatus="Normal",tempIndex="4"} 1
+tempHealthStatus{tempDescr="CPU 1 Temp",tempHealthStatus="Normal",tempIndex="3"} 1
+tempHealthStatus{tempDescr="CPU 2 DTS",tempHealthStatus="Normal",tempIndex="6"} 1
+tempHealthStatus{tempDescr="CPU 2 Temp",tempHealthStatus="Normal",tempIndex="5"} 1
+tempHealthStatus{tempDescr="DIMM 19 Temp",tempHealthStatus="Normal",tempIndex="8"} 1
+tempHealthStatus{tempDescr="DIMM 3 Temp",tempHealthStatus="Normal",tempIndex="7"} 1
+tempHealthStatus{tempDescr="Exhaust Temp",tempHealthStatus="Normal",tempIndex="2"} 1
+tempHealthStatus{tempDescr="PCH Temp",tempHealthStatus="Normal",tempIndex="9"} 1
+tempIndex{tempDescr="Ambient Temp",tempIndex="1"} 1
+tempIndex{tempDescr="CPU 1 DTS",tempIndex="4"} 4
+tempIndex{tempDescr="CPU 1 Temp",tempIndex="3"} 3
+tempIndex{tempDescr="CPU 2 DTS",tempIndex="6"} 6
+tempIndex{tempDescr="CPU 2 Temp",tempIndex="5"} 5
+tempIndex{tempDescr="DIMM 19 Temp",tempIndex="8"} 8
+tempIndex{tempDescr="DIMM 3 Temp",tempIndex="7"} 7
+tempIndex{tempDescr="Exhaust Temp",tempIndex="2"} 2
+tempIndex{tempDescr="PCH Temp",tempIndex="9"} 9
+tempNominalReading{tempDescr="Ambient Temp",tempIndex="1",tempNominalReading="19"} 1
+tempNominalReading{tempDescr="CPU 1 DTS",tempIndex="4",tempNominalReading="-27.0"} 1
+tempNominalReading{tempDescr="CPU 1 Temp",tempIndex="3",tempNominalReading="22"} 1
+tempNominalReading{tempDescr="CPU 2 DTS",tempIndex="6",tempNominalReading="-27.0"} 1
+tempNominalReading{tempDescr="CPU 2 Temp",tempIndex="5",tempNominalReading="22"} 1
+tempNominalReading{tempDescr="DIMM 19 Temp",tempIndex="8",tempNominalReading="22"} 1
+tempNominalReading{tempDescr="DIMM 3 Temp",tempIndex="7",tempNominalReading="22"} 1
+tempNominalReading{tempDescr="Exhaust Temp",tempIndex="2",tempNominalReading="19"} 1
+tempNominalReading{tempDescr="PCH Temp",tempIndex="9",tempNominalReading="19"} 1
+tempNonCritLimitHigh{tempDescr="Ambient Temp",tempIndex="1",tempNonCritLimitHigh="43"} 1
+tempNonCritLimitHigh{tempDescr="CPU 1 DTS",tempIndex="4",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitHigh{tempDescr="CPU 1 Temp",tempIndex="3",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitHigh{tempDescr="CPU 2 DTS",tempIndex="6",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitHigh{tempDescr="CPU 2 Temp",tempIndex="5",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitHigh{tempDescr="DIMM 19 Temp",tempIndex="8",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitHigh{tempDescr="DIMM 3 Temp",tempIndex="7",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitHigh{tempDescr="Exhaust Temp",tempIndex="2",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitHigh{tempDescr="PCH Temp",tempIndex="9",tempNonCritLimitHigh="N/A"} 1
+tempNonCritLimitLow{tempDescr="Ambient Temp",tempIndex="1",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="CPU 1 DTS",tempIndex="4",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="CPU 1 Temp",tempIndex="3",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="CPU 2 DTS",tempIndex="6",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="CPU 2 Temp",tempIndex="5",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="DIMM 19 Temp",tempIndex="8",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="DIMM 3 Temp",tempIndex="7",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="Exhaust Temp",tempIndex="2",tempNonCritLimitLow="N/A"} 1
+tempNonCritLimitLow{tempDescr="PCH Temp",tempIndex="9",tempNonCritLimitLow="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="Ambient Temp",tempIndex="1",tempNonRecovLimitHigh="50"} 1
+tempNonRecovLimitHigh{tempDescr="CPU 1 DTS",tempIndex="4",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="CPU 1 Temp",tempIndex="3",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="CPU 2 DTS",tempIndex="6",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="CPU 2 Temp",tempIndex="5",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="DIMM 19 Temp",tempIndex="8",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="DIMM 3 Temp",tempIndex="7",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="Exhaust Temp",tempIndex="2",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitHigh{tempDescr="PCH Temp",tempIndex="9",tempNonRecovLimitHigh="N/A"} 1
+tempNonRecovLimitLow{tempDescr="Ambient Temp",tempIndex="1",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="CPU 1 DTS",tempIndex="4",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="CPU 1 Temp",tempIndex="3",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="CPU 2 DTS",tempIndex="6",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="CPU 2 Temp",tempIndex="5",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="DIMM 19 Temp",tempIndex="8",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="DIMM 3 Temp",tempIndex="7",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="Exhaust Temp",tempIndex="2",tempNonRecovLimitLow="N/A"} 1
+tempNonRecovLimitLow{tempDescr="PCH Temp",tempIndex="9",tempNonRecovLimitLow="N/A"} 1
+tempNumber 9
+tempReading{tempDescr="Ambient Temp",tempIndex="1",tempReading="23"} 1
+tempReading{tempDescr="CPU 1 DTS",tempIndex="4",tempReading="-51.0"} 1
+tempReading{tempDescr="CPU 1 Temp",tempIndex="3",tempReading="34"} 1
+tempReading{tempDescr="CPU 2 DTS",tempIndex="6",tempReading="-51.0"} 1
+tempReading{tempDescr="CPU 2 Temp",tempIndex="5",tempReading="33"} 1
+tempReading{tempDescr="DIMM 19 Temp",tempIndex="8",tempReading="0"} 1
+tempReading{tempDescr="DIMM 3 Temp",tempIndex="7",tempReading="34"} 1
+tempReading{tempDescr="Exhaust Temp",tempIndex="2",tempReading="34"} 1
+tempReading{tempDescr="PCH Temp",tempIndex="9",tempReading="37"} 1
+voltCritLimitHigh{voltCritLimitHigh="13.216",voltDescr="SysBrd 12V",voltIndex="1"} 1
+voltCritLimitHigh{voltCritLimitHigh="3.6270",voltDescr="SysBrd 3.3V",voltIndex="3"} 1
+voltCritLimitHigh{voltCritLimitHigh="5.4990",voltDescr="SysBrd 5V",voltIndex="2"} 1
+voltCritLimitHigh{voltCritLimitHigh="N/A",voltDescr="CMOS Battery",voltIndex="4"} 1
+voltCritLimitLow{voltCritLimitLow="10.808",voltDescr="SysBrd 12V",voltIndex="1"} 1
+voltCritLimitLow{voltCritLimitLow="2.2490",voltDescr="CMOS Battery",voltIndex="4"} 1
+voltCritLimitLow{voltCritLimitLow="2.9760",voltDescr="SysBrd 3.3V",voltIndex="3"} 1
+voltCritLimitLow{voltCritLimitLow="4.4928",voltDescr="SysBrd 5V",voltIndex="2"} 1
+voltDescr{voltDescr="CMOS Battery",voltIndex="4"} 1
+voltDescr{voltDescr="SysBrd 12V",voltIndex="1"} 1
+voltDescr{voltDescr="SysBrd 3.3V",voltIndex="3"} 1
+voltDescr{voltDescr="SysBrd 5V",voltIndex="2"} 1
+voltHealthStatus{voltDescr="CMOS Battery",voltHealthStatus="Normal",voltIndex="4"} 1
+voltHealthStatus{voltDescr="SysBrd 12V",voltHealthStatus="Normal",voltIndex="1"} 1
+voltHealthStatus{voltDescr="SysBrd 3.3V",voltHealthStatus="Normal",voltIndex="3"} 1
+voltHealthStatus{voltDescr="SysBrd 5V",voltHealthStatus="Normal",voltIndex="2"} 1
+voltIndex{voltDescr="CMOS Battery",voltIndex="4"} 4
+voltIndex{voltDescr="SysBrd 12V",voltIndex="1"} 1
+voltIndex{voltDescr="SysBrd 3.3V",voltIndex="3"} 3
+voltIndex{voltDescr="SysBrd 5V",voltIndex="2"} 2
+voltNominalReading{voltDescr="CMOS Battery",voltIndex="4",voltNominalReading="3.0160"} 1
+voltNominalReading{voltDescr="SysBrd 12V",voltIndex="1",voltNominalReading="12.096"} 1
+voltNominalReading{voltDescr="SysBrd 3.3V",voltIndex="3",voltNominalReading="3.3015"} 1
+voltNominalReading{voltDescr="SysBrd 5V",voltIndex="2",voltNominalReading="5.0544"} 1
+voltNonCritLimitHigh{voltDescr="CMOS Battery",voltIndex="4",voltNonCritLimitHigh="N/A"} 1
+voltNonCritLimitHigh{voltDescr="SysBrd 12V",voltIndex="1",voltNonCritLimitHigh="N/A"} 1
+voltNonCritLimitHigh{voltDescr="SysBrd 3.3V",voltIndex="3",voltNonCritLimitHigh="N/A"} 1
+voltNonCritLimitHigh{voltDescr="SysBrd 5V",voltIndex="2",voltNonCritLimitHigh="N/A"} 1
+voltNonCritLimitLow{voltDescr="CMOS Battery",voltIndex="4",voltNonCritLimitLow="2.3920"} 1
+voltNonCritLimitLow{voltDescr="SysBrd 12V",voltIndex="1",voltNonCritLimitLow="N/A"} 1
+voltNonCritLimitLow{voltDescr="SysBrd 3.3V",voltIndex="3",voltNonCritLimitLow="N/A"} 1
+voltNonCritLimitLow{voltDescr="SysBrd 5V",voltIndex="2",voltNonCritLimitLow="N/A"} 1
+voltNonRecovLimitHigh{voltDescr="CMOS Battery",voltIndex="4",voltNonRecovLimitHigh="N/A"} 1
+voltNonRecovLimitHigh{voltDescr="SysBrd 12V",voltIndex="1",voltNonRecovLimitHigh="N/A"} 1
+voltNonRecovLimitHigh{voltDescr="SysBrd 3.3V",voltIndex="3",voltNonRecovLimitHigh="N/A"} 1
+voltNonRecovLimitHigh{voltDescr="SysBrd 5V",voltIndex="2",voltNonRecovLimitHigh="N/A"} 1
+voltNonRecovLimitLow{voltDescr="CMOS Battery",voltIndex="4",voltNonRecovLimitLow="N/A"} 1
+voltNonRecovLimitLow{voltDescr="SysBrd 12V",voltIndex="1",voltNonRecovLimitLow="N/A"} 1
+voltNonRecovLimitLow{voltDescr="SysBrd 3.3V",voltIndex="3",voltNonRecovLimitLow="N/A"} 1
+voltNonRecovLimitLow{voltDescr="SysBrd 5V",voltIndex="2",voltNonRecovLimitLow="N/A"} 1
+voltNumber 4
+voltReading{voltDescr="CMOS Battery",voltIndex="4",voltReading="2.7820"} 1
+voltReading{voltDescr="SysBrd 12V",voltIndex="1",voltReading="12.096"} 1
+voltReading{voltDescr="SysBrd 3.3V",voltIndex="3",voltReading="3.2705"} 1
+voltReading{voltDescr="SysBrd 5V",voltIndex="2",voltReading="4.9374"} 1

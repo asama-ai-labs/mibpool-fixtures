@@ -1,0 +1,1319 @@
+# HELP mibpool_request_duration_seconds End-to-end /snmp request duration including discovery and normalization.
+# TYPE mibpool_request_duration_seconds gauge
+mibpool_request_duration_seconds{module="inventory",snmp_module="dell_inventory",vendor="dell"} 2.989697816
+# TYPE chassisAssetTagName gauge
+chassisAssetTagName{chassisAssetTagName="",chassisIndexChassisInformation="1"} 1
+# TYPE chassisExpressServiceCodeName gauge
+chassisExpressServiceCodeName{chassisExpressServiceCodeName="DUMMY-ESC-0002",chassisIndexChassisInformation="1"} 1
+# TYPE chassisID gauge
+chassisID{chassisIndexChassisInformation="1"} 254
+# TYPE chassisIDExtension gauge
+chassisIDExtension{chassisIndexChassisInformation="1"} 1813
+# TYPE chassisIdentifyFlashControlCapabilities gauge
+chassisIdentifyFlashControlCapabilities{chassisIndexChassisInformation="1"} 8
+# TYPE chassisIdentifyFlashControlSettings gauge
+chassisIdentifyFlashControlSettings{chassisIndexChassisInformation="1"} 2
+# TYPE chassisIndexChassisInformation gauge
+chassisIndexChassisInformation{chassisIndexChassisInformation="1"} 1
+# TYPE chassisLEDControlCapabilitiesUnique gauge
+chassisLEDControlCapabilitiesUnique{chassisIndexChassisInformation="1"} 0
+# TYPE chassisLEDControlSettingsUnique gauge
+chassisLEDControlSettingsUnique{chassisIndexChassisInformation="1"} 0
+# TYPE chassisManufacturerName gauge
+chassisManufacturerName{chassisIndexChassisInformation="1",chassisManufacturerName="Dell Inc."} 1
+# TYPE chassisModelModular gauge
+chassisModelModular{chassisModelModular=""} 1
+# TYPE chassisModelTypeName gauge
+chassisModelTypeName{chassisIndexChassisInformation="1",chassisModelTypeName="PowerEdge R740"} 1
+# TYPE chassisNMIButtonControlCapabilitiesUnique gauge
+chassisNMIButtonControlCapabilitiesUnique{chassisIndexChassisInformation="1"} 2
+# TYPE chassisNMIButtonControlSettingsUnique gauge
+chassisNMIButtonControlSettingsUnique{chassisIndexChassisInformation="1"} 2
+# TYPE chassisName gauge
+chassisName{chassisIndexChassisInformation="1",chassisName="Main System Chassis"} 1
+# TYPE chassisNameModular gauge
+chassisNameModular{chassisNameModular=""} 1
+# TYPE chassisPowerButtonControlCapabilitiesUnique gauge
+chassisPowerButtonControlCapabilitiesUnique{chassisIndexChassisInformation="1"} 2
+# TYPE chassisPowerButtonControlSettingsUnique gauge
+chassisPowerButtonControlSettingsUnique{chassisIndexChassisInformation="1"} 2
+# TYPE chassisServiceTag gauge
+chassisServiceTag{chassisServiceTag=""} 1
+# TYPE chassisServiceTagName gauge
+chassisServiceTagName{chassisIndexChassisInformation="1",chassisServiceTagName="DUMMY-TAG-0002"} 1
+# TYPE chassisStateCapabilities gauge
+chassisStateCapabilities{chassisIndexChassisInformation="1"} 0
+# TYPE chassisStateSettings gauge
+chassisStateSettings{chassisIndexChassisInformation="1"} 2
+# TYPE chassisStatus gauge
+chassisStatus{chassisIndexChassisInformation="1"} 3
+# TYPE chassisSystemClass gauge
+chassisSystemClass{chassisIndexChassisInformation="1"} 4
+# TYPE chassisSystemName gauge
+chassisSystemName{chassisIndexChassisInformation="1",chassisSystemName="DUMMY-HOST-0003"} 1
+# TYPE chassisSystemProperties gauge
+chassisSystemProperties{chassisIndexChassisInformation="1"} 0
+# TYPE chassisSystemRevisionNumber gauge
+chassisSystemRevisionNumber{chassisIndexChassisInformation="1"} 0
+# TYPE chassishostControlCapabilitiesUnique gauge
+chassishostControlCapabilitiesUnique{chassisIndexChassisInformation="1"} 1023
+# TYPE chassishostControlSettingsUnique gauge
+chassishostControlSettingsUnique{chassisIndexChassisInformation="1"} 0
+# TYPE chassisparentIndexReference gauge
+chassisparentIndexReference{chassisIndexChassisInformation="1"} 0
+# TYPE chassiswatchDogControlCapabilitiesUnique gauge
+chassiswatchDogControlCapabilitiesUnique{chassisIndexChassisInformation="1"} 0
+# TYPE chassiswatchDogControlExpiryTime gauge
+chassiswatchDogControlExpiryTime{chassisIndexChassisInformation="1"} 480
+# TYPE chassiswatchDogControlExpiryTimeCapabilitiesUnique gauge
+chassiswatchDogControlExpiryTimeCapabilitiesUnique{chassisIndexChassisInformation="1"} 8
+# TYPE chassiswatchDogControlSettingsUnique gauge
+chassiswatchDogControlSettingsUnique{chassisIndexChassisInformation="1"} 0
+# TYPE controllerBGIRate gauge
+controllerBGIRate{controllerNumber="1"} 30
+# TYPE controllerBootMode gauge
+controllerBootMode{controllerNumber="1"} 3
+# TYPE controllerBootModeSupported gauge
+controllerBootModeSupported{controllerNumber="1"} 1
+# TYPE controllerCacheSizeInMB gauge
+controllerCacheSizeInMB{controllerNumber="1"} 0
+# TYPE controllerCheckConsistencyMode gauge
+controllerCheckConsistencyMode{controllerNumber="1"} 3
+# TYPE controllerCheckConsistencyRate gauge
+controllerCheckConsistencyRate{controllerNumber="1"} 30
+# TYPE controllerComponentStatus gauge
+controllerComponentStatus{controllerNumber="1"} 3
+# TYPE controllerCopyBackMode gauge
+controllerCopyBackMode{controllerNumber="1"} 3
+# TYPE controllerDisplayName gauge
+controllerDisplayName{controllerDisplayName="RAID Controller in Slot 6",controllerNumber="1"} 1
+# TYPE controllerDriverVersion gauge
+controllerDriverVersion{controllerDriverVersion="--NA--",controllerNumber="1"} 1
+# TYPE controllerEncryptionCapability gauge
+controllerEncryptionCapability{controllerNumber="1"} 2
+# TYPE controllerEncryptionKeyPresent gauge
+controllerEncryptionKeyPresent{controllerNumber="1"} 0
+# TYPE controllerEnhancedAutoImportForeignConfigMode gauge
+controllerEnhancedAutoImportForeignConfigMode{controllerNumber="1"} 3
+# TYPE controllerFQDD gauge
+controllerFQDD{controllerFQDD="RAID.Slot.6-1",controllerNumber="1"} 1
+# TYPE controllerFWVersion gauge
+controllerFWVersion{controllerFWVersion="25.5.9.0001",controllerNumber="1"} 1
+# TYPE controllerLoadBalanceSetting gauge
+controllerLoadBalanceSetting{controllerNumber="1"} 3
+# TYPE controllerMaxCapSpeed gauge
+controllerMaxCapSpeed{controllerNumber="1"} 5
+# TYPE controllerName gauge
+controllerName{controllerName="PERC H330 Adapter (PCI Slot 6)",controllerNumber="1"} 1
+# TYPE controllerNumber gauge
+controllerNumber{controllerNumber="1"} 1
+# TYPE controllerPCISlot gauge
+controllerPCISlot{controllerNumber="1",controllerPCISlot="6"} 1
+# TYPE controllerPatrolReadMode gauge
+controllerPatrolReadMode{controllerNumber="1"} 4
+# TYPE controllerPatrolReadRate gauge
+controllerPatrolReadRate{controllerNumber="1"} 30
+# TYPE controllerPatrolReadState gauge
+controllerPatrolReadState{controllerNumber="1"} 2
+# TYPE controllerPersistentHotSpare gauge
+controllerPersistentHotSpare{controllerNumber="1"} 128
+# TYPE controllerPreservedCache gauge
+controllerPreservedCache{controllerNumber="1"} 0
+# TYPE controllerRAID10UnevenSpansSupported gauge
+controllerRAID10UnevenSpansSupported{controllerNumber="1"} 1
+# TYPE controllerRebuildRate gauge
+controllerRebuildRate{controllerNumber="1"} 30
+# TYPE controllerReconstructRate gauge
+controllerReconstructRate{controllerNumber="1"} 30
+# TYPE controllerRollUpStatus gauge
+controllerRollUpStatus{controllerNumber="1"} 3
+# TYPE controllerSASAddress gauge
+controllerSASAddress{controllerNumber="1",controllerSASAddress="0x5000DDDD00000005"} 1
+# TYPE controllerSecurityStatus gauge
+controllerSecurityStatus{controllerNumber="1"} 2
+# TYPE controllerSpinDownHotSpareDrives gauge
+controllerSpinDownHotSpareDrives{controllerNumber="1"} 0
+# TYPE controllerSpinDownTimeInterval gauge
+controllerSpinDownTimeInterval{controllerNumber="1"} 30
+# TYPE controllerSpinDownUnconfiguredDrives gauge
+controllerSpinDownUnconfiguredDrives{controllerNumber="1"} 0
+# TYPE controllerT10PICapability gauge
+controllerT10PICapability{controllerNumber="1"} 3
+# TYPE enclosureAssetTag gauge
+enclosureAssetTag{enclosureAssetTag="Not Applicable",enclosureNumber="1"} 1
+# TYPE enclosureBackplaneBayID gauge
+enclosureBackplaneBayID{enclosureBackplaneBayID="1",enclosureNumber="1"} 1
+# TYPE enclosureComponentStatus gauge
+enclosureComponentStatus{enclosureNumber="1"} 3
+# TYPE enclosureConnectedPort gauge
+enclosureConnectedPort{enclosureConnectedPort="Not Applicable",enclosureNumber="1"} 1
+# TYPE enclosureDisplayName gauge
+enclosureDisplayName{enclosureDisplayName="Backplane 1 on Connector 0 of RAID Controller in Slot 6",enclosureNumber="1"} 1
+# TYPE enclosureDriveCount gauge
+enclosureDriveCount{enclosureNumber="1"} 8
+# TYPE enclosureEMMCount gauge
+enclosureEMMCount{enclosureEMMCount="Not Applicable",enclosureNumber="1"} 1
+# TYPE enclosureFQDD gauge
+enclosureFQDD{enclosureFQDD="Enclosure.Internal.0-1:RAID.Slot.6-1",enclosureNumber="1"} 1
+# TYPE enclosureFanCount gauge
+enclosureFanCount{enclosureFanCount="Not Applicable",enclosureNumber="1"} 1
+# TYPE enclosureFirmwareVersion gauge
+enclosureFirmwareVersion{enclosureFirmwareVersion="4.35",enclosureNumber="1"} 1
+# TYPE enclosureName gauge
+enclosureName{enclosureName="BP14G+ 0:1",enclosureNumber="1"} 1
+# TYPE enclosureNumber gauge
+enclosureNumber{enclosureNumber="1"} 1
+# TYPE enclosurePSUCount gauge
+enclosurePSUCount{enclosureNumber="1",enclosurePSUCount="Not Applicable"} 1
+# TYPE enclosurePosition gauge
+enclosurePosition{enclosureNumber="1",enclosurePosition="Not Applicable"} 1
+# TYPE enclosureRedundantPath gauge
+enclosureRedundantPath{enclosureNumber="1",enclosureRedundantPath="Not Applicable"} 1
+# TYPE enclosureRollUpStatus gauge
+enclosureRollUpStatus{enclosureNumber="1"} 3
+# TYPE enclosureSASAddress gauge
+enclosureSASAddress{enclosureNumber="1",enclosureSASAddress="0x5000DDDD00000006"} 1
+# TYPE enclosureServiceTag gauge
+enclosureServiceTag{enclosureNumber="1",enclosureServiceTag="Not Applicable"} 1
+# TYPE enclosureState gauge
+enclosureState{enclosureNumber="1"} 2
+# TYPE enclosureTempProbeCount gauge
+enclosureTempProbeCount{enclosureNumber="1",enclosureTempProbeCount="Not Applicable"} 1
+# TYPE enclosureTotalSlots gauge
+enclosureTotalSlots{enclosureNumber="1"} 8
+# TYPE enclosureType gauge
+enclosureType{enclosureNumber="1"} 3
+# TYPE eventLogDateName gauge
+eventLogDateName{eventLogDateName="20260703012237.000000+000",eventLogRecordIndex="1",eventLogchassisIndex="1"} 1
+# TYPE eventLogFormat gauge
+eventLogFormat{eventLogRecordIndex="1",eventLogchassisIndex="1"} 2
+# TYPE eventLogRecord gauge
+eventLogRecord{eventLogRecord="Log cleared.",eventLogRecordIndex="1",eventLogchassisIndex="1"} 1
+# TYPE eventLogRecordIndex gauge
+eventLogRecordIndex{eventLogRecordIndex="1",eventLogchassisIndex="1"} 1
+# TYPE eventLogSeverityStatus gauge
+eventLogSeverityStatus{eventLogRecordIndex="1",eventLogchassisIndex="1"} 3
+# TYPE eventLogStateCapabilitiesUnique gauge
+eventLogStateCapabilitiesUnique{eventLogRecordIndex="1",eventLogchassisIndex="1"} 8
+# TYPE eventLogStateSettingsUnique gauge
+eventLogStateSettingsUnique{eventLogRecordIndex="1",eventLogchassisIndex="1"} 2
+# TYPE eventLogchassisIndex gauge
+eventLogchassisIndex{eventLogRecordIndex="1",eventLogchassisIndex="1"} 1
+# TYPE firmwareIndex gauge
+firmwareIndex{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 1
+firmwareIndex{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 2
+# TYPE firmwareSize gauge
+firmwareSize{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 0
+firmwareSize{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 0
+# TYPE firmwareStateCapabilities gauge
+firmwareStateCapabilities{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 0
+firmwareStateCapabilities{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 0
+# TYPE firmwareStateSettings gauge
+firmwareStateSettings{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 2
+firmwareStateSettings{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 2
+# TYPE firmwareStatus gauge
+firmwareStatus{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 3
+firmwareStatus{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 3
+# TYPE firmwareType gauge
+firmwareType{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 23
+firmwareType{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 20
+# TYPE firmwareTypeName gauge
+firmwareTypeName{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 1
+firmwareTypeName{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 1
+# TYPE firmwareUpdateCapabilities gauge
+firmwareUpdateCapabilities{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 0
+firmwareUpdateCapabilities{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 0
+# TYPE firmwareVersionName gauge
+firmwareVersionName{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwareVersionName="7.00.00.183",firmwarechassisIndex="1"} 1
+firmwareVersionName{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwareVersionName="7.00.00.183",firmwarechassisIndex="1"} 1
+# TYPE firmwarechassisIndex gauge
+firmwarechassisIndex{firmwareIndex="1",firmwareTypeName="iDRAC9",firmwarechassisIndex="1"} 1
+firmwarechassisIndex{firmwareIndex="2",firmwareTypeName="Lifecycle Controller 3",firmwarechassisIndex="1"} 1
+# TYPE intrusionIndex gauge
+intrusionIndex{intrusionIndex="1",intrusionchassisIndex="1"} 1
+# TYPE intrusionLocationName gauge
+intrusionLocationName{intrusionIndex="1",intrusionLocationName="System Board Intrusion",intrusionchassisIndex="1"} 1
+# TYPE intrusionReading gauge
+intrusionReading{intrusionIndex="1",intrusionchassisIndex="1"} 1
+# TYPE intrusionStateCapabilities gauge
+intrusionStateCapabilities{intrusionIndex="1",intrusionchassisIndex="1"} 0
+# TYPE intrusionStateSettings gauge
+intrusionStateSettings{intrusionIndex="1",intrusionchassisIndex="1"} 2
+# TYPE intrusionStatus gauge
+intrusionStatus{intrusionIndex="1",intrusionchassisIndex="1"} 3
+# TYPE intrusionType gauge
+intrusionType{intrusionIndex="1",intrusionchassisIndex="1"} 1
+# TYPE intrusionchassisIndex gauge
+intrusionchassisIndex{intrusionIndex="1",intrusionchassisIndex="1"} 1
+# TYPE memoryDeviceBankLocationName gauge
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="A",memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 1
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="A",memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 1
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="A",memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 1
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="A",memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 1
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="B",memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 1
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="B",memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 1
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="B",memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 1
+memoryDeviceBankLocationName{memoryDeviceBankLocationName="B",memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 1
+# TYPE memoryDeviceCurrentOperatingSpeed gauge
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 2400
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 2400
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 2400
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 2400
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 2400
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 2400
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 2400
+memoryDeviceCurrentOperatingSpeed{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 2400
+# TYPE memoryDeviceFQDD gauge
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 1
+memoryDeviceFQDD{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 1
+# TYPE memoryDeviceIndex gauge
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 1
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 7
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 6
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 2
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 5
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 3
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 4
+memoryDeviceIndex{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 8
+# TYPE memoryDeviceLocationName gauge
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDeviceLocationName="DIMM.Socket.A11",memoryDevicechassisIndex="1"} 1
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDeviceLocationName="DIMM.Socket.A12",memoryDevicechassisIndex="1"} 1
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDeviceLocationName="DIMM.Socket.A5",memoryDevicechassisIndex="1"} 1
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDeviceLocationName="DIMM.Socket.A6",memoryDevicechassisIndex="1"} 1
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDeviceLocationName="DIMM.Socket.B2",memoryDevicechassisIndex="1"} 1
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDeviceLocationName="DIMM.Socket.B3",memoryDevicechassisIndex="1"} 1
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDeviceLocationName="DIMM.Socket.B8",memoryDevicechassisIndex="1"} 1
+memoryDeviceLocationName{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDeviceLocationName="DIMM.Socket.B9",memoryDevicechassisIndex="1"} 1
+# TYPE memoryDeviceManufacturerName gauge
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+memoryDeviceManufacturerName{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDeviceManufacturerName="Micron Technology",memoryDevicechassisIndex="1"} 1
+# TYPE memoryDevicePartNumberName gauge
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+memoryDevicePartNumberName{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicePartNumberName="36ASF4G72PZ-3G2E7",memoryDevicechassisIndex="1"} 1
+# TYPE memoryDeviceSerialNumberName gauge
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDeviceSerialNumberName="DUMMY-SN-0039",memoryDevicechassisIndex="1"} 1
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDeviceSerialNumberName="DUMMY-SN-0045",memoryDevicechassisIndex="1"} 1
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDeviceSerialNumberName="DUMMY-SN-0044",memoryDevicechassisIndex="1"} 1
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDeviceSerialNumberName="DUMMY-SN-0040",memoryDevicechassisIndex="1"} 1
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDeviceSerialNumberName="DUMMY-SN-0043",memoryDevicechassisIndex="1"} 1
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDeviceSerialNumberName="DUMMY-SN-0041",memoryDevicechassisIndex="1"} 1
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDeviceSerialNumberName="DUMMY-SN-0042",memoryDevicechassisIndex="1"} 1
+memoryDeviceSerialNumberName{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDeviceSerialNumberName="DUMMY-SN-0046",memoryDevicechassisIndex="1"} 1
+# TYPE memoryDeviceSize gauge
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 3.3554432e+07
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 3.3554432e+07
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 3.3554432e+07
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 3.3554432e+07
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 3.3554432e+07
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 3.3554432e+07
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 3.3554432e+07
+memoryDeviceSize{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 3.3554432e+07
+# TYPE memoryDeviceSpeed gauge
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 3200
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 3200
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 3200
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 3200
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 3200
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 3200
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 3200
+memoryDeviceSpeed{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 3200
+# TYPE memoryDeviceStateCapabilities gauge
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 0
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 0
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 0
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 0
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 0
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 0
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 0
+memoryDeviceStateCapabilities{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 0
+# TYPE memoryDeviceStateSettings gauge
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 2
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 2
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 2
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 2
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 2
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 2
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 2
+memoryDeviceStateSettings{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 2
+# TYPE memoryDeviceStatus_info gauge
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+memoryDeviceStatus_info{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDeviceStatus="ok",memoryDevicechassisIndex="1"} 1
+# TYPE memoryDeviceType gauge
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 26
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 26
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 26
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 26
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 26
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 26
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 26
+memoryDeviceType{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 26
+# TYPE memoryDevicechassisIndex gauge
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.A11",memoryDeviceIndex="1",memoryDevicechassisIndex="1"} 1
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.A12",memoryDeviceIndex="7",memoryDevicechassisIndex="1"} 1
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.A5",memoryDeviceIndex="6",memoryDevicechassisIndex="1"} 1
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.A6",memoryDeviceIndex="2",memoryDevicechassisIndex="1"} 1
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.B2",memoryDeviceIndex="5",memoryDevicechassisIndex="1"} 1
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.B3",memoryDeviceIndex="3",memoryDevicechassisIndex="1"} 1
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.B8",memoryDeviceIndex="4",memoryDevicechassisIndex="1"} 1
+memoryDevicechassisIndex{memoryDeviceFQDD="DIMM.Socket.B9",memoryDeviceIndex="8",memoryDevicechassisIndex="1"} 1
+# TYPE networkDeviceCapabilities gauge
+networkDeviceCapabilities{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 15
+networkDeviceCapabilities{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 15
+networkDeviceCapabilities{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 3
+networkDeviceCapabilities{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 3
+# TYPE networkDeviceChassisIndex gauge
+networkDeviceChassisIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 1
+networkDeviceChassisIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 1
+networkDeviceChassisIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 1
+networkDeviceChassisIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 1
+networkDeviceChassisIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 1
+networkDeviceChassisIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 1
+# TYPE networkDeviceConnectionStatus gauge
+networkDeviceConnectionStatus{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 2
+networkDeviceConnectionStatus{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 2
+networkDeviceConnectionStatus{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 2
+networkDeviceConnectionStatus{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 2
+# TYPE networkDeviceCurrentMACAddress gauge
+networkDeviceCurrentMACAddress{networkDeviceChassisIndex="1",networkDeviceCurrentMACAddress="02:00:00:00:00:09",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 1
+networkDeviceCurrentMACAddress{networkDeviceChassisIndex="1",networkDeviceCurrentMACAddress="02:00:00:00:00:0A",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 1
+networkDeviceCurrentMACAddress{networkDeviceChassisIndex="1",networkDeviceCurrentMACAddress="02:00:00:00:00:05",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 1
+networkDeviceCurrentMACAddress{networkDeviceChassisIndex="1",networkDeviceCurrentMACAddress="02:00:00:00:00:06",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 1
+networkDeviceCurrentMACAddress{networkDeviceChassisIndex="1",networkDeviceCurrentMACAddress="02:00:00:00:00:07",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 1
+networkDeviceCurrentMACAddress{networkDeviceChassisIndex="1",networkDeviceCurrentMACAddress="02:00:00:00:00:08",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 1
+# TYPE networkDeviceFQDD gauge
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 1
+networkDeviceFQDD{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 1
+# TYPE networkDeviceIndex gauge
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 3
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 5
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 4
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 6
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 2
+networkDeviceIndex{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 1
+# TYPE networkDevicePCIBusNumber gauge
+networkDevicePCIBusNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 25
+networkDevicePCIBusNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 25
+networkDevicePCIBusNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 25
+networkDevicePCIBusNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 25
+networkDevicePCIBusNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 148
+networkDevicePCIBusNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 148
+# TYPE networkDevicePCIDeviceNumber gauge
+networkDevicePCIDeviceNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 0
+networkDevicePCIDeviceNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 0
+networkDevicePCIDeviceNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 0
+networkDevicePCIDeviceNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 0
+networkDevicePCIDeviceNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 0
+networkDevicePCIDeviceNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 0
+# TYPE networkDevicePCIFunctionNumber gauge
+networkDevicePCIFunctionNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 0
+networkDevicePCIFunctionNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 1
+networkDevicePCIFunctionNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 2
+networkDevicePCIFunctionNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 3
+networkDevicePCIFunctionNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 0
+networkDevicePCIFunctionNumber{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 1
+# TYPE networkDevicePermanentMACAddress gauge
+networkDevicePermanentMACAddress{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3",networkDevicePermanentMACAddress="02:00:00:00:00:05"} 1
+networkDevicePermanentMACAddress{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5",networkDevicePermanentMACAddress="02:00:00:00:00:06"} 1
+networkDevicePermanentMACAddress{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4",networkDevicePermanentMACAddress="02:00:00:00:00:07"} 1
+networkDevicePermanentMACAddress{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6",networkDevicePermanentMACAddress="02:00:00:00:00:08"} 1
+networkDevicePermanentMACAddress{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2",networkDevicePermanentMACAddress="02:00:00:00:00:09"} 1
+networkDevicePermanentMACAddress{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1",networkDevicePermanentMACAddress="02:00:00:00:00:0A"} 1
+# TYPE networkDeviceProductName gauge
+networkDeviceProductName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3",networkDeviceProductName="QLogic 577xx/578xx 10 Gb Ethernet BCM57800 - 02:00:00:00:00:05"} 1
+networkDeviceProductName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5",networkDeviceProductName="QLogic 577xx/578xx 10 Gb Ethernet BCM57800 - 02:00:00:00:00:06"} 1
+networkDeviceProductName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4",networkDeviceProductName="QLogic 577xx/578xx 1 Gb Ethernet BCM57800 - 02:00:00:00:00:07"} 1
+networkDeviceProductName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6",networkDeviceProductName="QLogic 577xx/578xx 1 Gb Ethernet BCM57800 - 02:00:00:00:00:08"} 1
+networkDeviceProductName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2",networkDeviceProductName="HPE Eth 10/25Gb 2p 640SFP28 Adptr - NIC"} 1
+networkDeviceProductName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1",networkDeviceProductName="HPE Eth 10/25Gb 2p 640SFP28 Adptr - NIC"} 1
+# TYPE networkDeviceStatus_info gauge
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2",networkDeviceStatus="ok"} 1
+networkDeviceStatus_info{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1",networkDeviceStatus="ok"} 1
+# TYPE networkDeviceTOECapabilityFlags gauge
+networkDeviceTOECapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 2
+networkDeviceTOECapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 2
+networkDeviceTOECapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 2
+networkDeviceTOECapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 2
+# TYPE networkDeviceVendorName gauge
+networkDeviceVendorName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3",networkDeviceVendorName="QLogic"} 1
+networkDeviceVendorName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5",networkDeviceVendorName="QLogic"} 1
+networkDeviceVendorName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4",networkDeviceVendorName="QLogic"} 1
+networkDeviceVendorName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6",networkDeviceVendorName="QLogic"} 1
+networkDeviceVendorName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2",networkDeviceVendorName=""} 1
+networkDeviceVendorName{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1",networkDeviceVendorName=""} 1
+# TYPE networkDeviceiSCSICapabilityFlags gauge
+networkDeviceiSCSICapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 2
+networkDeviceiSCSICapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 2
+networkDeviceiSCSICapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 0
+networkDeviceiSCSICapabilityFlags{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 0
+# TYPE networkDeviceiSCSIEnabled gauge
+networkDeviceiSCSIEnabled{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-1-1",networkDeviceIndex="3"} 0
+networkDeviceiSCSIEnabled{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-2-1",networkDeviceIndex="5"} 0
+networkDeviceiSCSIEnabled{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-3-1",networkDeviceIndex="4"} 0
+networkDeviceiSCSIEnabled{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Integrated.1-4-1",networkDeviceIndex="6"} 0
+networkDeviceiSCSIEnabled{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-1",networkDeviceIndex="2"} 2
+networkDeviceiSCSIEnabled{networkDeviceChassisIndex="1",networkDeviceFQDD="NIC.Slot.3-2",networkDeviceIndex="1"} 2
+# TYPE numEventLogEntries gauge
+numEventLogEntries 1
+# TYPE pCIDeviceDataBusWidth gauge
+pCIDeviceDataBusWidth{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 13
+pCIDeviceDataBusWidth{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 11
+pCIDeviceDataBusWidth{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 13
+pCIDeviceDataBusWidth{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 13
+pCIDeviceDataBusWidth{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 13
+pCIDeviceDataBusWidth{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 13
+pCIDeviceDataBusWidth{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 13
+pCIDeviceDataBusWidth{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 2
+pCIDeviceDataBusWidth{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 2
+# TYPE pCIDeviceDescriptionName gauge
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D353738303020312D476967616269742045746865726E6574",pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D353738303020312D476967616269742045746865726E6574",pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D35373830302031302D476967616269742045746865726E6574",pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x42434D35373830302031302D476967616269742045746865726E6574",pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920504349204578707265737320526F6F7420506F7274202331",pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920504349204578707265737320526F6F7420506F7274202335",pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C79205341544120436F6E74726F6C6C6572205B41484349206D6F64655D",pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920534D427573",pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x433632302053657269657320436869707365742046616D696C7920535341544120436F6E74726F6C6C6572205B41484349206D6F64655D",pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x43363231205365726965732043686970736574204C50432F6553504920436F6E74726F6C6C6572",pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x496E7465677261746564204D6174726F78204732303065573320477261706869637320436F6E74726F6C6C6572",pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x4D5432373731302046616D696C79205B436F6E6E656374582D34204C785D",pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x4D5432373731302046616D696C79205B436F6E6E656374582D34204C785D",pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x5045524320483333302041646170746572",pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x536B79204C616B652D4520444D493320526567697374657273",pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x54553130322055534220332E3120486F737420436F6E74726F6C6C6572",pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x54553130322055534220332E3120486F737420436F6E74726F6C6C6572",pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x5455313032205B4765466F7263652052545820323038302054695D",pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 1
+pCIDeviceDescriptionName{pCIDeviceDescriptionName="0x5455313032205B4765466F7263652052545820323038302054695D",pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 1
+# TYPE pCIDeviceFQDD gauge
+pCIDeviceFQDD{pCIDeviceFQDD="0x414843492E456D6265646465642E312D31",pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x414843492E456D6265646465642E322D31",pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x486F73744272696467652E456D6265646465642E312D31",pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x4953414272696467652E456D6265646465642E312D31",pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x4E49432E496E74656772617465642E312D312D31",pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x4E49432E496E74656772617465642E312D322D31",pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x4E49432E496E74656772617465642E312D332D31",pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x4E49432E496E74656772617465642E312D342D31",pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x4E49432E536C6F742E332D31",pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x4E49432E536C6F742E332D32",pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x5032504272696467652E456D6265646465642E312D31",pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x5032504272696467652E456D6265646465642E322D31",pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x524149442E536C6F742E362D31",pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x534D4275732E456D6265646465642E332D31",pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x555342584843492E536C6F742E312D31",pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x555342584843492E536C6F742E342D31",pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x566964656F2E456D6265646465642E312D31",pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x566964656F2E536C6F742E312D31",pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 1
+pCIDeviceFQDD{pCIDeviceFQDD="0x566964656F2E536C6F742E342D31",pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 1
+# TYPE pCIDeviceIndex gauge
+pCIDeviceIndex{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 1
+pCIDeviceIndex{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 10
+pCIDeviceIndex{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 11
+pCIDeviceIndex{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 12
+pCIDeviceIndex{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 13
+pCIDeviceIndex{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 14
+pCIDeviceIndex{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 15
+pCIDeviceIndex{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 16
+pCIDeviceIndex{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 17
+pCIDeviceIndex{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 18
+pCIDeviceIndex{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 19
+pCIDeviceIndex{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 2
+pCIDeviceIndex{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 3
+pCIDeviceIndex{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 4
+pCIDeviceIndex{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 5
+pCIDeviceIndex{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 6
+pCIDeviceIndex{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 7
+pCIDeviceIndex{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 8
+pCIDeviceIndex{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 9
+# TYPE pCIDeviceManufacturerName gauge
+pCIDeviceManufacturerName{pCIDeviceIndex="1",pCIDeviceManufacturerName="0x4D656C6C616E6F7820546563686E6F6C6F67696573",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="10",pCIDeviceManufacturerName="0x496E74656C20436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="11",pCIDeviceManufacturerName="0x496E74656C20436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="12",pCIDeviceManufacturerName="0x496E74656C20436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="13",pCIDeviceManufacturerName="0x496E74656C20436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="14",pCIDeviceManufacturerName="0x496E74656C20436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="15",pCIDeviceManufacturerName="0x42726F6164636F6D202F204C5349",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="16",pCIDeviceManufacturerName="0x4E564944494120436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="17",pCIDeviceManufacturerName="0x4E564944494120436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="18",pCIDeviceManufacturerName="0x4E564944494120436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="19",pCIDeviceManufacturerName="0x4E564944494120436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="2",pCIDeviceManufacturerName="0x4D656C6C616E6F7820546563686E6F6C6F67696573",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="3",pCIDeviceManufacturerName="0x42726F6164636F6D20496E632E20616E6420737562736964696172696573",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="4",pCIDeviceManufacturerName="0x42726F6164636F6D20496E632E20616E6420737562736964696172696573",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="5",pCIDeviceManufacturerName="0x42726F6164636F6D20496E632E20616E6420737562736964696172696573",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="6",pCIDeviceManufacturerName="0x42726F6164636F6D20496E632E20616E6420737562736964696172696573",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="7",pCIDeviceManufacturerName="0x4D6174726F7820456C656374726F6E6963732053797374656D73204C74642E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="8",pCIDeviceManufacturerName="0x496E74656C20436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+pCIDeviceManufacturerName{pCIDeviceIndex="9",pCIDeviceManufacturerName="0x496E74656C20436F72706F726174696F6E",pCIDevicechassisIndex="1"} 1
+# TYPE pCIDeviceStateCapabilities gauge
+pCIDeviceStateCapabilities{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 0
+pCIDeviceStateCapabilities{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 0
+# TYPE pCIDeviceStateSettings gauge
+pCIDeviceStateSettings{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 2
+pCIDeviceStateSettings{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 2
+# TYPE pCIDeviceStatus gauge
+pCIDeviceStatus{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 3
+pCIDeviceStatus{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 3
+# TYPE pCIDevicechassisIndex gauge
+pCIDevicechassisIndex{pCIDeviceIndex="1",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="10",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="11",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="12",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="13",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="14",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="15",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="16",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="17",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="18",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="19",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="2",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="3",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="4",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="5",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="6",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="7",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="8",pCIDevicechassisIndex="1"} 1
+pCIDevicechassisIndex{pCIDeviceIndex="9",pCIDevicechassisIndex="1"} 1
+# TYPE physicalDiskBlockSizeInBytes gauge
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 512
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 512
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 512
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 512
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 512
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 512
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 512
+physicalDiskBlockSizeInBytes{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 512
+# TYPE physicalDiskBusType gauge
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 4
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 4
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 4
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 4
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 4
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 4
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 4
+physicalDiskBusType{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 4
+# TYPE physicalDiskCapableSpeed gauge
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 4
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 4
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 4
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 4
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 4
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 4
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 4
+physicalDiskCapableSpeed{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 4
+# TYPE physicalDiskCapacityInMB gauge
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 113920
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 113920
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1.525632e+06
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1.525632e+06
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1.525632e+06
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1.525632e+06
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1.525632e+06
+physicalDiskCapacityInMB{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1.525632e+06
+# TYPE physicalDiskComponentStatus gauge
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 3
+physicalDiskComponentStatus{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 3
+# TYPE physicalDiskDisplayName gauge
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 0 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 1 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 2 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 3 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 4 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 5 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 6 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskDisplayName{physicalDiskDisplayName="Disk 7 in Backplane 1 of RAID Controller in Slot 6",physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskFQDD gauge
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.0:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.1:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.2:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.3:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.4:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.5:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.6:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskFQDD{physicalDiskFQDD="Disk.Bay.7:Enclosure.Internal.0-1:RAID.Slot.6-1",physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskFormFactor gauge
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 3
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 3
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 3
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 3
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 3
+physicalDiskFormFactor{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 3
+# TYPE physicalDiskFreeSpaceInMB gauge
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 0
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 0
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 0
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 0
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 0
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 0
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 0
+physicalDiskFreeSpaceInMB{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 0
+# TYPE physicalDiskManufactureDay gauge
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskManufactureDay{physicalDiskManufactureDay="0",physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskManufactureWeek gauge
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskManufactureWeek{physicalDiskManufactureWeek="0",physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskManufactureYear gauge
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskManufactureYear{physicalDiskManufactureYear="0",physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskManufacturer gauge
+physicalDiskManufacturer{physicalDiskManufacturer="ATA",physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskManufacturer{physicalDiskManufacturer="ATA",physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskManufacturer{physicalDiskManufacturer="INTEL",physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskManufacturer{physicalDiskManufacturer="INTEL",physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskManufacturer{physicalDiskManufacturer="INTEL",physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskManufacturer{physicalDiskManufacturer="INTEL",physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskManufacturer{physicalDiskManufacturer="INTEL",physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskManufacturer{physicalDiskManufacturer="INTEL",physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskMediaType gauge
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 3
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 3
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 3
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 3
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 3
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 3
+physicalDiskMediaType{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 3
+# TYPE physicalDiskName gauge
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskName{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskNegotiatedSpeed gauge
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 4
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 4
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 4
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 4
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 4
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 4
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 4
+physicalDiskNegotiatedSpeed{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 4
+# TYPE physicalDiskNumber gauge
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 2
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 4
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 5
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 6
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 7
+physicalDiskNumber{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 8
+# TYPE physicalDiskOperationalState gauge
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskOperationalState{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskPCIeCapableLinkWidth gauge
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 2
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 2
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 2
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 2
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 2
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 2
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 2
+physicalDiskPCIeCapableLinkWidth{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 2
+# TYPE physicalDiskPCIeNegotiatedLinkWidth gauge
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 2
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 2
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 2
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 2
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 2
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 2
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 2
+physicalDiskPCIeNegotiatedLinkWidth{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 2
+# TYPE physicalDiskPartNumber gauge
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1",physicalDiskPartNumber="DUMMY-PPID-0003"} 1
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2",physicalDiskPartNumber=""} 1
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3",physicalDiskPartNumber=""} 1
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4",physicalDiskPartNumber="DUMMY-PPID-0004"} 1
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5",physicalDiskPartNumber="DUMMY-PPID-0005"} 1
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6",physicalDiskPartNumber="DUMMY-PPID-0006"} 1
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7",physicalDiskPartNumber="DUMMY-PPID-0007"} 1
+physicalDiskPartNumber{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8",physicalDiskPartNumber="DUMMY-PPID-0008"} 1
+# TYPE physicalDiskPowerState gauge
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 5
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 5
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 5
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 5
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 5
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 5
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 5
+physicalDiskPowerState{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 5
+# TYPE physicalDiskProductID gauge
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1",physicalDiskProductID="INTEL SSDSC2BB12"} 1
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2",physicalDiskProductID="INTEL SSDSC2CW12"} 1
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3",physicalDiskProductID="INTEL SSDSC2BB01"} 1
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4",physicalDiskProductID="INTEL SSDSC2BB01"} 1
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5",physicalDiskProductID="INTEL SSDSC2BB01"} 1
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6",physicalDiskProductID="INTEL SSDSC2BB01"} 1
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7",physicalDiskProductID="INTEL SSDSC2BB01"} 1
+physicalDiskProductID{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8",physicalDiskProductID="INTEL SSDSC2BB01"} 1
+# TYPE physicalDiskProgress gauge
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 0
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 0
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 0
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 0
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 0
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 0
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 0
+physicalDiskProgress{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 0
+# TYPE physicalDiskProtocolVersion gauge
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1",physicalDiskProtocolVersion="Not Applicable"} 1
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2",physicalDiskProtocolVersion="Not Applicable"} 1
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3",physicalDiskProtocolVersion="Not Applicable"} 1
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4",physicalDiskProtocolVersion="Not Applicable"} 1
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5",physicalDiskProtocolVersion="Not Applicable"} 1
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6",physicalDiskProtocolVersion="Not Applicable"} 1
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7",physicalDiskProtocolVersion="Not Applicable"} 1
+physicalDiskProtocolVersion{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8",physicalDiskProtocolVersion="Not Applicable"} 1
+# TYPE physicalDiskRemainingRatedWriteEndurance gauge
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 96
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 255
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 255
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 83
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 99
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 98
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 91
+physicalDiskRemainingRatedWriteEndurance{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 96
+# TYPE physicalDiskRevision gauge
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1",physicalDiskRevision="G201DL2E"} 1
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2",physicalDiskRevision="400i"} 1
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3",physicalDiskRevision="G2010100"} 1
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4",physicalDiskRevision="G201DL2E"} 1
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5",physicalDiskRevision="G201DL2E"} 1
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6",physicalDiskRevision="G201DL2E"} 1
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7",physicalDiskRevision="G201DL2E"} 1
+physicalDiskRevision{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8",physicalDiskRevision="G201DL2E"} 1
+# TYPE physicalDiskSASAddress gauge
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1",physicalDiskSASAddress="0x5000dddd00000007"} 1
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2",physicalDiskSASAddress="0x5000dddd00000008"} 1
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3",physicalDiskSASAddress="0x5000dddd00000009"} 1
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4",physicalDiskSASAddress="0x5000dddd00000003"} 1
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5",physicalDiskSASAddress="0x5000dddd0000000a"} 1
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6",physicalDiskSASAddress="0x5000dddd0000000b"} 1
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7",physicalDiskSASAddress="0x5000dddd0000000c"} 1
+physicalDiskSASAddress{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8",physicalDiskSASAddress="0x5000dddd00000004"} 1
+# TYPE physicalDiskSecurityStatus gauge
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 2
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 2
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 2
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 2
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 2
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 2
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 2
+physicalDiskSecurityStatus{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 2
+# TYPE physicalDiskSerialNo gauge
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1",physicalDiskSerialNo="DUMMY-SN-0031"} 1
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2",physicalDiskSerialNo="DUMMY-SN-0032"} 1
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3",physicalDiskSerialNo="DUMMY-SN-0033"} 1
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4",physicalDiskSerialNo="DUMMY-SN-0034"} 1
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5",physicalDiskSerialNo="DUMMY-SN-0035"} 1
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6",physicalDiskSerialNo="DUMMY-SN-0036"} 1
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7",physicalDiskSerialNo="DUMMY-SN-0037"} 1
+physicalDiskSerialNo{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8",physicalDiskSerialNo="DUMMY-SN-0038"} 1
+# TYPE physicalDiskSmartAlertIndication gauge
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 0
+physicalDiskSmartAlertIndication{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 0
+# TYPE physicalDiskSpareState gauge
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 1
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 1
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1
+physicalDiskSpareState{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1
+# TYPE physicalDiskState gauge
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 3
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 3
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 3
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 3
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 3
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 3
+physicalDiskState{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 3
+# TYPE physicalDiskT10PICapability gauge
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 3
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 3
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 3
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 3
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 3
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 3
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 3
+physicalDiskT10PICapability{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 3
+# TYPE physicalDiskUsedSpaceInMB gauge
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:0",physicalDiskNumber="1"} 113920
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:1",physicalDiskNumber="2"} 113920
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:2",physicalDiskNumber="3"} 1.525632e+06
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:3",physicalDiskNumber="4"} 1.525632e+06
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:4",physicalDiskNumber="5"} 1.525632e+06
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:5",physicalDiskNumber="6"} 1.525632e+06
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:6",physicalDiskNumber="7"} 1.525632e+06
+physicalDiskUsedSpaceInMB{physicalDiskName="Solid State Disk 0:1:7",physicalDiskNumber="8"} 1.525632e+06
+# TYPE powerSupplyCurrentInputVoltage gauge
+powerSupplyCurrentInputVoltage{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 232
+powerSupplyCurrentInputVoltage{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 232
+# TYPE powerSupplyFQDD gauge
+powerSupplyFQDD{powerSupplyFQDD="PSU.Slot.1",powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyFQDD{powerSupplyFQDD="PSU.Slot.2",powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+# TYPE powerSupplyIndex gauge
+powerSupplyIndex{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyIndex{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 2
+# TYPE powerSupplyLocationName gauge
+powerSupplyLocationName{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyLocationName{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+# TYPE powerSupplyMaximumInputVoltage gauge
+powerSupplyMaximumInputVoltage{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 264
+powerSupplyMaximumInputVoltage{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 264
+# TYPE powerSupplyOutputWatts gauge
+powerSupplyOutputWatts{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 16000
+powerSupplyOutputWatts{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 16000
+# TYPE powerSupplyPowerMonitorCapable gauge
+powerSupplyPowerMonitorCapable{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplyPowerMonitorCapable{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+# TYPE powerSupplyRatedInputWattage gauge
+powerSupplyRatedInputWattage{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 19200
+powerSupplyRatedInputWattage{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 19200
+# TYPE powerSupplySensorState gauge
+powerSupplySensorState{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplySensorState{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+# TYPE powerSupplyStateCapabilitiesUnique gauge
+powerSupplyStateCapabilitiesUnique{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 0
+powerSupplyStateCapabilitiesUnique{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 0
+# TYPE powerSupplyStateSettingsUnique gauge
+powerSupplyStateSettingsUnique{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 242
+powerSupplyStateSettingsUnique{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 242
+# TYPE powerSupplyStatus_info gauge
+powerSupplyStatus_info{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplyStatus="ok",powerSupplychassisIndex="1"} 1
+powerSupplyStatus_info{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplyStatus="ok",powerSupplychassisIndex="1"} 1
+# TYPE powerSupplyType gauge
+powerSupplyType{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 9
+powerSupplyType{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 9
+# TYPE powerSupplychassisIndex gauge
+powerSupplychassisIndex{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplychassisIndex{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+# TYPE powerSupplypowerUnitIndexReference gauge
+powerSupplypowerUnitIndexReference{powerSupplyIndex="1",powerSupplyLocationName="PS1 Status",powerSupplychassisIndex="1"} 1
+powerSupplypowerUnitIndexReference{powerSupplyIndex="2",powerSupplyLocationName="PS2 Status",powerSupplychassisIndex="1"} 1
+# TYPE processorDeviceBrandName gauge
+processorDeviceBrandName{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 1
+processorDeviceBrandName{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 1
+# TYPE processorDeviceCharacteristics gauge
+processorDeviceCharacteristics{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 4
+processorDeviceCharacteristics{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 4
+# TYPE processorDeviceCoreCount gauge
+processorDeviceCoreCount{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 8
+processorDeviceCoreCount{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 8
+# TYPE processorDeviceCoreEnabledCount gauge
+processorDeviceCoreEnabledCount{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 8
+processorDeviceCoreEnabledCount{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 8
+# TYPE processorDeviceCurrentSpeed gauge
+processorDeviceCurrentSpeed{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 2100
+processorDeviceCurrentSpeed{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 2100
+# TYPE processorDeviceExtendedCapabilities gauge
+processorDeviceExtendedCapabilities{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 29
+processorDeviceExtendedCapabilities{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 29
+# TYPE processorDeviceExtendedSettings gauge
+processorDeviceExtendedSettings{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 21
+processorDeviceExtendedSettings{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 21
+# TYPE processorDeviceExternalClockSpeed gauge
+processorDeviceExternalClockSpeed{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 9600
+processorDeviceExternalClockSpeed{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 9600
+# TYPE processorDeviceFQDD gauge
+processorDeviceFQDD{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceFQDD="CPU.Socket.1",processorDeviceIndex="2",processorDevicechassisIndex="1"} 1
+processorDeviceFQDD{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceFQDD="CPU.Socket.2",processorDeviceIndex="1",processorDevicechassisIndex="1"} 1
+# TYPE processorDeviceFamily gauge
+processorDeviceFamily{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 21
+processorDeviceFamily{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 21
+# TYPE processorDeviceIndex gauge
+processorDeviceIndex{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 1
+processorDeviceIndex{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 2
+# TYPE processorDeviceManufacturerName gauge
+processorDeviceManufacturerName{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDeviceManufacturerName="Intel",processorDevicechassisIndex="1"} 1
+processorDeviceManufacturerName{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDeviceManufacturerName="Intel",processorDevicechassisIndex="1"} 1
+# TYPE processorDeviceMaximumSpeed gauge
+processorDeviceMaximumSpeed{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 4000
+processorDeviceMaximumSpeed{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 4000
+# TYPE processorDeviceStateCapabilities gauge
+processorDeviceStateCapabilities{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 0
+processorDeviceStateCapabilities{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 0
+# TYPE processorDeviceStateSettings gauge
+processorDeviceStateSettings{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 2
+processorDeviceStateSettings{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 2
+# TYPE processorDeviceStatusState gauge
+processorDeviceStatusState{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 3
+processorDeviceStatusState{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 3
+# TYPE processorDeviceStatus_info gauge
+processorDeviceStatus_info{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDeviceStatus="ok",processorDevicechassisIndex="1"} 1
+processorDeviceStatus_info{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDeviceStatus="ok",processorDevicechassisIndex="1"} 1
+# TYPE processorDeviceThreadCount gauge
+processorDeviceThreadCount{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 8
+processorDeviceThreadCount{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 8
+# TYPE processorDeviceType gauge
+processorDeviceType{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 3
+processorDeviceType{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 3
+# TYPE processorDeviceVersionName gauge
+processorDeviceVersionName{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDeviceVersionName="Model 85 Stepping 7",processorDevicechassisIndex="1"} 1
+processorDeviceVersionName{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDeviceVersionName="Model 85 Stepping 7",processorDevicechassisIndex="1"} 1
+# TYPE processorDeviceVoltage gauge
+processorDeviceVoltage{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 14600
+processorDeviceVoltage{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 14600
+# TYPE processorDevicechassisIndex gauge
+processorDevicechassisIndex{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="1",processorDevicechassisIndex="1"} 1
+processorDevicechassisIndex{processorDeviceBrandName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",processorDeviceIndex="2",processorDevicechassisIndex="1"} 1
+# TYPE racDescription gauge
+racDescription{racDescription="This system component provides a complete set of remote management functions for Dell PowerEdge Servers"} 1
+# TYPE racFirmwareVersion gauge
+racFirmwareVersion{racFirmwareVersion="7.00.00.183"} 1
+# TYPE racManufacturer gauge
+racManufacturer{racManufacturer="Dell Inc."} 1
+# TYPE racName gauge
+racName{racName="Integrated Dell Remote Access Controller 9"} 1
+# TYPE racShortName gauge
+racShortName{racShortName="iDRAC9"} 1
+# TYPE racType gauge
+racType 48
+# TYPE racURL gauge
+racURL{racURL="https://192.0.2.2:443"} 1
+# TYPE racVersion gauge
+racVersion{racVersion="7.00.00.183"} 1
+# HELP snmp_scrape_duration_seconds Total SNMP time scrape took (walk and processing).
+# TYPE snmp_scrape_duration_seconds gauge
+snmp_scrape_duration_seconds{module="dell_inventory"} 2.9793910500000003
+# HELP snmp_scrape_packets_retried Packets retried for get, bulkget, and walk.
+# TYPE snmp_scrape_packets_retried gauge
+snmp_scrape_packets_retried{module="dell_inventory"} 0
+# HELP snmp_scrape_packets_sent Packets sent for get, bulkget, and walk; including retries.
+# TYPE snmp_scrape_packets_sent gauge
+snmp_scrape_packets_sent{module="dell_inventory"} 46
+# HELP snmp_scrape_pdus_returned PDUs returned from get, bulkget, and walk.
+# TYPE snmp_scrape_pdus_returned gauge
+snmp_scrape_pdus_returned{module="dell_inventory"} 1019
+# HELP snmp_scrape_walk_duration_seconds Time SNMP walk/bulkwalk took.
+# TYPE snmp_scrape_walk_duration_seconds gauge
+snmp_scrape_walk_duration_seconds{module="dell_inventory"} 2.966672599
+# TYPE systemAisleName gauge
+systemAisleName{systemAisleName=""} 1
+# TYPE systemAssetTag gauge
+systemAssetTag{systemAssetTag=""} 1
+# TYPE systemBIOSIndex gauge
+systemBIOSIndex{systemBIOSIndex="1",systemBIOSchassisIndex="1"} 1
+# TYPE systemBIOSManufacturerName gauge
+systemBIOSManufacturerName{systemBIOSIndex="1",systemBIOSManufacturerName="Dell Inc.",systemBIOSchassisIndex="1"} 1
+# TYPE systemBIOSReleaseDateName gauge
+systemBIOSReleaseDateName{systemBIOSIndex="1",systemBIOSReleaseDateName="09/26/2025",systemBIOSchassisIndex="1"} 1
+# TYPE systemBIOSStateCapabilities gauge
+systemBIOSStateCapabilities{systemBIOSIndex="1",systemBIOSchassisIndex="1"} 0
+# TYPE systemBIOSStateSettings gauge
+systemBIOSStateSettings{systemBIOSIndex="1",systemBIOSchassisIndex="1"} 2
+# TYPE systemBIOSStatus gauge
+systemBIOSStatus{systemBIOSIndex="1",systemBIOSchassisIndex="1"} 3
+# TYPE systemBIOSVersionName gauge
+systemBIOSVersionName{systemBIOSIndex="1",systemBIOSVersionName="2.25.0",systemBIOSchassisIndex="1"} 1
+# TYPE systemBIOSchassisIndex gauge
+systemBIOSchassisIndex{systemBIOSIndex="1",systemBIOSchassisIndex="1"} 1
+# TYPE systemBladeSlotNumber gauge
+systemBladeSlotNumber{systemBladeSlotNumber=""} 1
+# TYPE systemDataCenterName gauge
+systemDataCenterName{systemDataCenterName=""} 1
+# TYPE systemExpressServiceCode gauge
+systemExpressServiceCode{systemExpressServiceCode="DUMMY-ESC-0002"} 1
+# TYPE systemFQDN gauge
+systemFQDN{systemFQDN="DUMMY-HOST-0003"} 1
+# TYPE systemFormFactor gauge
+systemFormFactor 0
+# TYPE systemModelName gauge
+systemModelName{systemModelName="PowerEdge R740"} 1
+# TYPE systemNodeID gauge
+systemNodeID{systemNodeID="DUMMY-TAG-0002"} 1
+# TYPE systemOSName gauge
+systemOSName{systemOSName=""} 1
+# TYPE systemOSVersion gauge
+systemOSVersion{systemOSVersion=""} 1
+# TYPE systemRackName gauge
+systemRackName{systemRackName=""} 1
+# TYPE systemRackSlot gauge
+systemRackSlot{systemRackSlot="0"} 1
+# TYPE systemRoomName gauge
+systemRoomName{systemRoomName=""} 1
+# TYPE systemServiceTag gauge
+systemServiceTag{systemServiceTag="DUMMY-TAG-0002"} 1
+# TYPE systemStateAmperageStateDetails gauge
+systemStateAmperageStateDetails{systemStateAmperageStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateAmperageStatusCombined_info gauge
+systemStateAmperageStatusCombined_info{systemStateAmperageStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateAmperageStatusDetails gauge
+systemStateAmperageStatusDetails{systemStateAmperageStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateChassisIntrusionStateDetails gauge
+systemStateChassisIntrusionStateDetails{systemStateChassisIntrusionStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateChassisIntrusionStatusCombined_info gauge
+systemStateChassisIntrusionStatusCombined_info{systemStateChassisIntrusionStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateChassisIntrusionStatusDetails gauge
+systemStateChassisIntrusionStatusDetails{systemStateChassisIntrusionStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateChassisState gauge
+systemStateChassisState{systemStatechassisIndex="1"} 2
+# TYPE systemStateChassisStatus_info gauge
+systemStateChassisStatus_info{systemStateChassisStatus="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateCoolingDeviceStateDetails gauge
+systemStateCoolingDeviceStateDetails{systemStateCoolingDeviceStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateCoolingDeviceStatusCombined gauge
+systemStateCoolingDeviceStatusCombined{systemStatechassisIndex="1"} 3
+# TYPE systemStateCoolingDeviceStatusDetails gauge
+systemStateCoolingDeviceStatusDetails{systemStateCoolingDeviceStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateCoolingUnitStateDetails gauge
+systemStateCoolingUnitStateDetails{systemStateCoolingUnitStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateCoolingUnitStatusCombined_info gauge
+systemStateCoolingUnitStatusCombined_info{systemStateCoolingUnitStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateCoolingUnitStatusDetails gauge
+systemStateCoolingUnitStatusDetails{systemStateCoolingUnitStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateCoolingUnitStatusList gauge
+systemStateCoolingUnitStatusList{systemStateCoolingUnitStatusList="",systemStatechassisIndex="1"} 1
+# TYPE systemStateCoolingUnitStatusRedundancy gauge
+systemStateCoolingUnitStatusRedundancy{systemStateCoolingUnitStatusRedundancy="3",systemStatechassisIndex="1"} 1
+# TYPE systemStateGlobalSystemStatus gauge
+systemStateGlobalSystemStatus{systemStatechassisIndex="1"} 3
+# TYPE systemStateMemoryDeviceStateDetails gauge
+systemStateMemoryDeviceStateDetails{systemStateMemoryDeviceStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateMemoryDeviceStatusCombined_info gauge
+systemStateMemoryDeviceStatusCombined_info{systemStateMemoryDeviceStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateMemoryDeviceStatusDetails gauge
+systemStateMemoryDeviceStatusDetails{systemStateMemoryDeviceStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerSupplyStateDetails gauge
+systemStatePowerSupplyStateDetails{systemStatePowerSupplyStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerSupplyStatusCombined_info gauge
+systemStatePowerSupplyStatusCombined_info{systemStatePowerSupplyStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerSupplyStatusDetails gauge
+systemStatePowerSupplyStatusDetails{systemStatePowerSupplyStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerUnitStateDetails gauge
+systemStatePowerUnitStateDetails{systemStatePowerUnitStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerUnitStatusCombined_info gauge
+systemStatePowerUnitStatusCombined_info{systemStatePowerUnitStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerUnitStatusDetails gauge
+systemStatePowerUnitStatusDetails{systemStatePowerUnitStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerUnitStatusList gauge
+systemStatePowerUnitStatusList{systemStatePowerUnitStatusList="",systemStatechassisIndex="1"} 1
+# TYPE systemStatePowerUnitStatusRedundancy gauge
+systemStatePowerUnitStatusRedundancy{systemStatePowerUnitStatusRedundancy="3",systemStatechassisIndex="1"} 1
+# TYPE systemStateProcessorDeviceStatusCombined_info gauge
+systemStateProcessorDeviceStatusCombined_info{systemStateProcessorDeviceStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateProcessorDeviceStatusList gauge
+systemStateProcessorDeviceStatusList{systemStateProcessorDeviceStatusList="",systemStatechassisIndex="1"} 1
+# TYPE systemStateTemperatureStateDetails gauge
+systemStateTemperatureStateDetails{systemStateTemperatureStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateTemperatureStatisticsStateDetails gauge
+systemStateTemperatureStatisticsStateDetails{systemStateTemperatureStatisticsStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateTemperatureStatisticsStatusCombined gauge
+systemStateTemperatureStatisticsStatusCombined{systemStatechassisIndex="1"} 3
+# TYPE systemStateTemperatureStatisticsStatusDetails gauge
+systemStateTemperatureStatisticsStatusDetails{systemStateTemperatureStatisticsStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateTemperatureStatusCombined_info gauge
+systemStateTemperatureStatusCombined_info{systemStateTemperatureStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateTemperatureStatusDetails gauge
+systemStateTemperatureStatusDetails{systemStateTemperatureStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateVoltageStateDetails gauge
+systemStateVoltageStateDetails{systemStateVoltageStateDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStateVoltageStatusCombined_info gauge
+systemStateVoltageStatusCombined_info{systemStateVoltageStatusCombined="ok",systemStatechassisIndex="1"} 1
+# TYPE systemStateVoltageStatusDetails gauge
+systemStateVoltageStatusDetails{systemStateVoltageStatusDetails="",systemStatechassisIndex="1"} 1
+# TYPE systemStatechassisIndex gauge
+systemStatechassisIndex{systemStatechassisIndex="1"} 1
+# TYPE systemSystemID gauge
+systemSystemID 1813
+# TYPE virtualDiskAvailableProtocols gauge
+virtualDiskAvailableProtocols{virtualDiskAvailableProtocols="SATA",virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskAvailableProtocols{virtualDiskAvailableProtocols="SATA",virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+# TYPE virtualDiskBadBlocksDetected gauge
+virtualDiskBadBlocksDetected{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 0
+virtualDiskBadBlocksDetected{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 0
+# TYPE virtualDiskBlockSizeInBytes gauge
+virtualDiskBlockSizeInBytes{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 512
+virtualDiskBlockSizeInBytes{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 512
+# TYPE virtualDiskComponentStatus gauge
+virtualDiskComponentStatus{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 3
+virtualDiskComponentStatus{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 3
+# TYPE virtualDiskDiskCachePolicy gauge
+virtualDiskDiskCachePolicy{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 3
+virtualDiskDiskCachePolicy{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 3
+# TYPE virtualDiskDisplayName gauge
+virtualDiskDisplayName{virtualDiskDisplayName="Virtual Disk 0 on RAID Controller in Slot 6",virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+virtualDiskDisplayName{virtualDiskDisplayName="Virtual Disk 1 on RAID Controller in Slot 6",virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+# TYPE virtualDiskFQDD gauge
+virtualDiskFQDD{virtualDiskFQDD="Disk.Virtual.0:RAID.Slot.6-1",virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+virtualDiskFQDD{virtualDiskFQDD="Disk.Virtual.1:RAID.Slot.6-1",virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+# TYPE virtualDiskIsCacheCade gauge
+virtualDiskIsCacheCade{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 0
+virtualDiskIsCacheCade{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 0
+# TYPE virtualDiskLayout gauge
+virtualDiskLayout{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 4
+virtualDiskLayout{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 3
+# TYPE virtualDiskMediaType gauge
+virtualDiskMediaType{virtualDiskMediaType="SSD",virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskMediaType{virtualDiskMediaType="SSD",virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+# TYPE virtualDiskName gauge
+virtualDiskName{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskName{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+# TYPE virtualDiskNumber gauge
+virtualDiskNumber{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 2
+virtualDiskNumber{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+# TYPE virtualDiskOperationalState gauge
+virtualDiskOperationalState{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskOperationalState{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+# TYPE virtualDiskProgress gauge
+virtualDiskProgress{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 0
+virtualDiskProgress{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 0
+# TYPE virtualDiskReadPolicy gauge
+virtualDiskReadPolicy{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskReadPolicy{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+# TYPE virtualDiskRemainingRedundancy gauge
+virtualDiskRemainingRedundancy{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskRemainingRedundancy{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1
+# TYPE virtualDiskSecured gauge
+virtualDiskSecured{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 0
+virtualDiskSecured{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 0
+# TYPE virtualDiskSizeInMB gauge
+virtualDiskSizeInMB{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 7.62816e+06
+virtualDiskSizeInMB{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 113920
+# TYPE virtualDiskState gauge
+virtualDiskState{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 2
+virtualDiskState{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 2
+# TYPE virtualDiskStripeSize gauge
+virtualDiskStripeSize{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 10
+virtualDiskStripeSize{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 10
+# TYPE virtualDiskT10PIStatus gauge
+virtualDiskT10PIStatus{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 3
+virtualDiskT10PIStatus{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 3
+# TYPE virtualDiskWritePolicy gauge
+virtualDiskWritePolicy{virtualDiskName="DATA_DISK",virtualDiskNumber="2"} 1
+virtualDiskWritePolicy{virtualDiskName="OS_DISK",virtualDiskNumber="1"} 1

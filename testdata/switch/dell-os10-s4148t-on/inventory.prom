@@ -1,0 +1,229 @@
+# HELP snmp_switch_card_info Line card / interface module inventory (vendor card table + ENTITY module enrichment). Info metric (value always 1). Label id is the card index (join target for ethernet card_id); chassis_id is the parent chassis; type is a normalized Os10ProcessorCardType token (e.g. s4148Ton, s4048on, z9100on; full vendor table has 30+ model codes — unknown numeric codes pass through unchanged). description/name/model/manufacturer/part_number/ppid/service_tag/hw_rev describe the FRU.
+# TYPE snmp_switch_card_info gauge
+snmp_switch_card_info{chassis_id="1",description="S4148T-ON 48x10GbE copper, 2x40GbE QSFP+, 4x100GbE QSFP28 Interface Module",hw_rev="A02",id="1",manufacturer="Dell EMC",model="S4148T-ON",name="Interface Module 1",part_number="0VHXN0",ppid="DUMMY-PPID-0011",service_tag="DUMMY-TAG-0005",type="s4148Ton"} 1
+# HELP snmp_switch_chassis_info Physical chassis / unit inventory (ENTITY chassis class + vendor chassis table such as OS10). Info metric (value always 1). Label id is the chassis index; name/descr/model/manufacturer describe the enclosure; serial_number/ppid/service_tag identify the FRU; mac_address is the chassis base MAC when exposed; hw_rev and firmware_version are hardware/software revisions.
+# TYPE snmp_switch_chassis_info gauge
+snmp_switch_chassis_info{descr="DellEMC Networking S4148T-ON Chassis",firmware_version="10.5.4.4",hw_rev="A02",id="1",mac_address="02:00:00:00:00:27",manufacturer="Dell EMC",model="S4148T-ON",name="Unit 1",part_number="0VHXN0",ppid="DUMMY-PPID-0011",serial_number="DUMMY-PPID-0011",service_tag="DUMMY-TAG-0005"} 1
+# HELP snmp_switch_disk_info Physical disk inventory from HOST-RESOURCES hrDiskStorage (e.g. SCSI disk), excluding LVM volumes. Info metric (value always 1). Label size_bytes is capacity; type is normalized. Allowed type values: processor, diskStorage, coprocessor (physical disks use diskStorage). Also duplicated into snmp_switch_storage_info for unified storage views.
+# TYPE snmp_switch_disk_info gauge
+snmp_switch_disk_info{id="393232",name="SCSI disk (/dev/sda)",size_bytes="16013942784",type="diskStorage"} 1
+# HELP snmp_switch_ethernet_info Physical Ethernet interface inventory (IF-MIB ifType ethernetCsmacd only; not LAGs/VLANs). Info metric (value always 1). Labels if_index/name/descr/alias identify the port; mac_address is ifPhysAddress when readable; speed_mbps is ifHighSpeed (operational speed in Mb/s); capacity is nominal PHY capacity from ENTITY port description (e.g. 10GIGE/40GIGE); card_id is the line-card / interface-module index from ENTITY ContainedIn → vendor card table (join to snmp_switch_card_info.id). Empty card_id means no physical module mapping.
+# TYPE snmp_switch_ethernet_info gauge
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0001",capacity="10GIGE",card_id="1",descr="ethernet1/1/43",if_index="58",mac_address="02:00:00:00:00:28",name="ethernet1/1/43",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0001",capacity="10GIGE",card_id="1",descr="ethernet1/1/9",if_index="24",mac_address="02:00:00:00:00:29",name="ethernet1/1/9",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0002",capacity="10GIGE",card_id="1",descr="ethernet1/1/41",if_index="56",mac_address="02:00:00:00:00:2A",name="ethernet1/1/41",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0002",capacity="10GIGE",card_id="1",descr="ethernet1/1/7",if_index="22",mac_address="02:00:00:00:00:2B",name="ethernet1/1/7",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0003",capacity="10GIGE",card_id="1",descr="ethernet1/1/1",if_index="16",mac_address="02:00:00:00:00:2C",name="ethernet1/1/1",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0004",capacity="10GIGE",card_id="1",descr="ethernet1/1/5",if_index="20",mac_address="02:00:00:00:00:2D",name="ethernet1/1/5",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0005",capacity="10GIGE",card_id="1",descr="ethernet1/1/35",if_index="50",mac_address="02:00:00:00:00:2E",name="ethernet1/1/35",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0006",capacity="10GIGE",card_id="1",descr="ethernet1/1/42",if_index="57",mac_address="02:00:00:00:00:2F",name="ethernet1/1/42",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0006",capacity="10GIGE",card_id="1",descr="ethernet1/1/8",if_index="23",mac_address="02:00:00:00:00:30",name="ethernet1/1/8",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0007",capacity="10GIGE",card_id="1",descr="ethernet1/1/2",if_index="17",mac_address="02:00:00:00:00:31",name="ethernet1/1/2",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0008",capacity="10GIGE",card_id="1",descr="ethernet1/1/47",if_index="62",mac_address="02:00:00:00:00:32",name="ethernet1/1/47",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0009",capacity="10GIGE",card_id="1",descr="ethernet1/1/48",if_index="63",mac_address="02:00:00:00:00:33",name="ethernet1/1/48",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0010",capacity="10GIGE",card_id="1",descr="ethernet1/1/49",if_index="64",mac_address="02:00:00:00:00:34",name="ethernet1/1/49",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0011",capacity="10GIGE",card_id="1",descr="ethernet1/1/37",if_index="52",mac_address="02:00:00:00:00:35",name="ethernet1/1/37",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0012",capacity="10GIGE",card_id="1",descr="ethernet1/1/36",if_index="51",mac_address="02:00:00:00:00:36",name="ethernet1/1/36",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0013",capacity="10GIGE",card_id="1",descr="ethernet1/1/6",if_index="21",mac_address="02:00:00:00:00:38",name="ethernet1/1/6",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0014",capacity="10GIGE",card_id="1",descr="ethernet1/1/38",if_index="53",mac_address="02:00:00:00:00:39",name="ethernet1/1/38",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0015",capacity="10GIGE",card_id="1",descr="ethernet1/1/4",if_index="19",mac_address="02:00:00:00:00:3A",name="ethernet1/1/4",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0016",capacity="10GIGE",card_id="1",descr="ethernet1/1/32",if_index="47",mac_address="02:00:00:00:00:3B",name="ethernet1/1/32",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0017",capacity="10GIGE",card_id="1",descr="ethernet1/1/19",if_index="34",mac_address="02:00:00:00:00:3C",name="ethernet1/1/19",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0018",capacity="10GIGE",card_id="1",descr="ethernet1/1/13",if_index="28",name="ethernet1/1/13",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0019",capacity="10GIGE",card_id="1",descr="ethernet1/1/22",if_index="37",mac_address="02:00:00:00:00:3D",name="ethernet1/1/22",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0020",capacity="10GIGE",card_id="1",descr="ethernet1/1/34",if_index="49",mac_address="02:00:00:00:00:3F",name="ethernet1/1/34",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0021",capacity="10GIGE",card_id="1",descr="ethernet1/1/16",if_index="31",mac_address="02:00:00:00:00:40",name="ethernet1/1/16",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0022",capacity="10GIGE",card_id="1",descr="ethernet1/1/21",if_index="36",mac_address="02:00:00:00:00:41",name="ethernet1/1/21",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0023",capacity="10GIGE",card_id="1",descr="ethernet1/1/51",if_index="66",mac_address="02:00:00:00:00:42",name="ethernet1/1/51",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0024",capacity="10GIGE",card_id="1",descr="ethernet1/1/15",if_index="30",mac_address="02:00:00:00:00:43",name="ethernet1/1/15",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0025",capacity="10GIGE",card_id="1",descr="ethernet1/1/10",if_index="25",mac_address="02:00:00:00:00:44",name="ethernet1/1/10",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0025",capacity="10GIGE",card_id="1",descr="ethernet1/1/44",if_index="59",mac_address="02:00:00:00:00:45",name="ethernet1/1/44",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0026",capacity="10GIGE",card_id="1",descr="ethernet1/1/11",if_index="26",mac_address="02:00:00:00:00:46",name="ethernet1/1/11",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0026",capacity="10GIGE",card_id="1",descr="ethernet1/1/45",if_index="60",mac_address="02:00:00:00:00:47",name="ethernet1/1/45",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0027",capacity="10GIGE",card_id="1",descr="ethernet1/1/33",if_index="48",mac_address="02:00:00:00:00:48",name="ethernet1/1/33",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0028",capacity="10GIGE",card_id="1",descr="ethernet1/1/24",if_index="39",mac_address="02:00:00:00:00:49",name="ethernet1/1/24",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0029",capacity="10GIGE",card_id="1",descr="ethernet1/1/20",if_index="35",mac_address="02:00:00:00:00:4A",name="ethernet1/1/20",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0030",capacity="10GIGE",card_id="1",descr="ethernet1/1/23",if_index="38",mac_address="02:00:00:00:00:4B",name="ethernet1/1/23",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0031",capacity="10GIGE",card_id="1",descr="ethernet1/1/12",if_index="27",mac_address="02:00:00:00:00:4C",name="ethernet1/1/12",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0031",capacity="10GIGE",card_id="1",descr="ethernet1/1/46",if_index="61",mac_address="02:00:00:00:00:4D",name="ethernet1/1/46",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0032",capacity="10GIGE",card_id="1",descr="ethernet1/1/50",if_index="65",mac_address="02:00:00:00:00:4E",name="ethernet1/1/50",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0033",capacity="10GIGE",card_id="1",descr="ethernet1/1/18",if_index="33",mac_address="02:00:00:00:00:4F",name="ethernet1/1/18",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0034",capacity="10GIGE",card_id="1",descr="ethernet1/1/17",if_index="32",mac_address="02:00:00:00:00:50",name="ethernet1/1/17",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0035",capacity="10GIGE",card_id="1",descr="ethernet1/1/14",if_index="29",mac_address="02:00:00:00:00:51",name="ethernet1/1/14",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0036",capacity="10GIGE",card_id="1",descr="ethernet1/1/54",if_index="69",mac_address="02:00:00:00:00:52",name="ethernet1/1/54",speed_mbps="1000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0037",capacity="40GIGE",card_id="1",descr="ethernet1/1/26",if_index="41",mac_address="02:00:00:00:00:53",name="ethernet1/1/26",speed_mbps="40000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0038",capacity="40GIGE",card_id="1",descr="ethernet1/1/25",if_index="40",mac_address="02:00:00:00:00:54",name="ethernet1/1/25",speed_mbps="40000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0039",capacity="10GIGE",card_id="1",descr="ethernet1/1/40",if_index="55",mac_address="02:00:00:00:00:55",name="ethernet1/1/40",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0040",capacity="40GIGE",card_id="1",descr="ethernet1/1/27",if_index="42",mac_address="02:00:00:00:00:56",name="ethernet1/1/27",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0041",capacity="40GIGE",card_id="1",descr="ethernet1/1/28",if_index="43",mac_address="02:00:00:00:00:57",name="ethernet1/1/28",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0042",capacity="40GIGE",card_id="1",descr="ethernet1/1/29",if_index="44",mac_address="02:00:00:00:00:58",name="ethernet1/1/29",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0043",capacity="40GIGE",card_id="1",descr="ethernet1/1/30",if_index="45",mac_address="02:00:00:00:00:59",name="ethernet1/1/30",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-ALIAS-0044",capacity="10GIGE",card_id="1",descr="ethernet1/1/39",if_index="54",mac_address="02:00:00:00:00:5A",name="ethernet1/1/39",speed_mbps="0"} 1
+snmp_switch_ethernet_info{alias="DUMMY-SN-0111",capacity="10GIGE",card_id="1",descr="ethernet1/1/31",if_index="46",mac_address="02:00:00:00:00:3E",name="ethernet1/1/31",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{alias="DUMMY-TAG-0001",capacity="10GIGE",card_id="1",descr="ethernet1/1/3",if_index="18",mac_address="02:00:00:00:00:37",name="ethernet1/1/3",speed_mbps="10000"} 1
+snmp_switch_ethernet_info{capacity="10GIGE",card_id="1",descr="ethernet1/1/52",if_index="67",mac_address="02:00:00:00:00:5B",name="ethernet1/1/52",speed_mbps="0"} 1
+snmp_switch_ethernet_info{capacity="10GIGE",card_id="1",descr="ethernet1/1/53",if_index="68",mac_address="02:00:00:00:00:5C",name="ethernet1/1/53",speed_mbps="0"} 1
+snmp_switch_ethernet_info{descr="mgmt1/1/1",if_index="10",mac_address="02:00:00:00:00:27",name="mgmt1/1/1",speed_mbps="1000"} 1
+# HELP snmp_switch_fan_info Individual cooling fan inventory. Info metric (value always 1). Label id is the fan index and matches snmp_switch_fan_health_info.id; tray_id is the containing fan tray (snmp_switch_fan_tray_info.id, or the parent ENTITY index).
+# TYPE snmp_switch_fan_info gauge
+snmp_switch_fan_info{id="10",tray_id="4"} 1
+snmp_switch_fan_info{id="1",tray_id="1"} 1
+snmp_switch_fan_info{id="2",tray_id="2"} 1
+snmp_switch_fan_info{id="3",tray_id="1"} 1
+snmp_switch_fan_info{id="4",tray_id="1"} 1
+snmp_switch_fan_info{id="5",tray_id="2"} 1
+snmp_switch_fan_info{id="6",tray_id="2"} 1
+snmp_switch_fan_info{id="7",tray_id="3"} 1
+snmp_switch_fan_info{id="8",tray_id="3"} 1
+snmp_switch_fan_info{id="9",tray_id="4"} 1
+# HELP snmp_switch_fan_tray_info Fan tray / fan module FRU inventory. Info metric (value always 1). Label id is the tray index; ppid/serial_number identify the FRU; hw_rev when present.
+# TYPE snmp_switch_fan_tray_info gauge
+snmp_switch_fan_tray_info{descr="S4148T-ON Fan Tray Module 1",hw_rev="A00",id="1",name="Fan Tray Module 1",ppid="DUMMY-PPID-0012",serial_number="DUMMY-PPID-0012"} 1
+snmp_switch_fan_tray_info{descr="S4148T-ON Fan Tray Module 2",hw_rev="A00",id="2",name="Fan Tray Module 2",ppid="DUMMY-PPID-0013",serial_number="DUMMY-PPID-0013"} 1
+snmp_switch_fan_tray_info{descr="S4148T-ON Fan Tray Module 3",hw_rev="A00",id="3",name="Fan Tray Module 3",ppid="DUMMY-PPID-0014",serial_number="DUMMY-PPID-0014"} 1
+snmp_switch_fan_tray_info{descr="S4148T-ON Fan Tray Module 4",hw_rev="A00",id="4",name="Fan Tray Module 4",ppid="DUMMY-PPID-0015",serial_number="DUMMY-PPID-0015"} 1
+# HELP snmp_switch_fdb_entry_info Q-BRIDGE forwarding database entry (VLAN + MAC → bridge port). Info metric (value always 1). Labels vlan and mac_address are the FDB key; port is the bridge port number; status is normalized from dot1qTpFdbStatus. Allowed status values: other, invalid, learned, self, mgmt.
+# TYPE snmp_switch_fdb_entry_info gauge
+snmp_switch_fdb_entry_info{mac_address="02:00:00:00:00:5D",port="53",status="learned",vlan="3390"} 1
+snmp_switch_fdb_entry_info{mac_address="02:00:00:00:00:5E",port="53",status="learned",vlan="3390"} 1
+snmp_switch_fdb_entry_info{mac_address="02:00:00:00:00:5F",port="1",status="learned",vlan="3390"} 1
+# HELP snmp_switch_lag_info IEEE 802.3ad LAG membership: physical member interface → port-channel aggregate. Info metric (value always 1). Label if_index is the member; lag_if_index is the port-channel ifIndex (join to snmp_switch_portchannel_info); actor_oper_key and attached_agg_id are LACP keys. Rows not in a lag (oper key 0 / no matching aggregate) are omitted.
+# TYPE snmp_switch_lag_info gauge
+snmp_switch_lag_info{actor_oper_key="10",attached_agg_id="2818",if_index="25",lag_if_index="229"} 1
+snmp_switch_lag_info{actor_oper_key="11",attached_agg_id="2819",if_index="26",lag_if_index="225"} 1
+snmp_switch_lag_info{actor_oper_key="12",attached_agg_id="2820",if_index="27",lag_if_index="221"} 1
+snmp_switch_lag_info{actor_oper_key="1",attached_agg_id="2809",if_index="16",lag_if_index="174"} 1
+snmp_switch_lag_info{actor_oper_key="26",attached_agg_id="2834",if_index="41",lag_if_index="88"} 1
+snmp_switch_lag_info{actor_oper_key="27",attached_agg_id="0",if_index="42",lag_if_index="103"} 1
+snmp_switch_lag_info{actor_oper_key="28",attached_agg_id="0",if_index="43",lag_if_index="106"} 1
+snmp_switch_lag_info{actor_oper_key="29",attached_agg_id="0",if_index="44",lag_if_index="109"} 1
+snmp_switch_lag_info{actor_oper_key="2",attached_agg_id="2810",if_index="17",lag_if_index="171"} 1
+snmp_switch_lag_info{actor_oper_key="30",attached_agg_id="0",if_index="45",lag_if_index="112"} 1
+snmp_switch_lag_info{actor_oper_key="31",attached_agg_id="2839",if_index="46",lag_if_index="123"} 1
+snmp_switch_lag_info{actor_oper_key="32",attached_agg_id="2840",if_index="47",lag_if_index="183"} 1
+snmp_switch_lag_info{actor_oper_key="3",attached_agg_id="2811",if_index="18",lag_if_index="236"} 1
+snmp_switch_lag_info{actor_oper_key="4",attached_agg_id="2812",if_index="19",lag_if_index="233"} 1
+snmp_switch_lag_info{actor_oper_key="50",attached_agg_id="2858",if_index="65",lag_if_index="387"} 1
+snmp_switch_lag_info{actor_oper_key="52",attached_agg_id="2859",if_index="66",lag_if_index="394"} 1
+snmp_switch_lag_info{actor_oper_key="5",attached_agg_id="2813",if_index="20",lag_if_index="167"} 1
+snmp_switch_lag_info{actor_oper_key="7",attached_agg_id="2815",if_index="22",lag_if_index="159"} 1
+snmp_switch_lag_info{actor_oper_key="8",attached_agg_id="2816",if_index="23",lag_if_index="155"} 1
+# HELP snmp_switch_lldp_neighbor_info LLDP remote neighbor adjacency. Info metric (value always 1). Label local_port is the LLDP local port number; local_port_id is the human interface name (e.g. ethernet1/1/26 from lldpLocPortId); remote_* describe the neighbor chassis/port/system. remote_chassis_id and remote_port_id are decoded by their LLDP subtype (remote_*_id_type: macAddress → AA:BB:CC:DD:EE:FF, networkAddress → IP, interfaceName/local/... → text); a value of unknown type or non-printable bytes stays hex (0x…).
+# TYPE snmp_switch_lldp_neighbor_info gauge
+snmp_switch_lldp_neighbor_info{local_port="1248",local_port_id="ethernet1/1/10",remote_chassis_id="00000000-0000-4000-8000-000000000005",remote_index="2239",remote_port_desc="Embedded ALOM, Port 1",remote_port_id="efbfbd",remote_sys_name="Not Advertised"} 1
+snmp_switch_lldp_neighbor_info{local_port="1264",local_port_id="ethernet1/1/12",remote_chassis_id="00000000-0000-4000-8000-000000000006",remote_index="2329",remote_port_desc="Embedded ALOM, Port 1",remote_port_id="lefbfbd176efbfbd08",remote_sys_name="Not Advertised"} 1
+snmp_switch_lldp_neighbor_info{local_port="1368",local_port_id="ethernet1/1/25",remote_chassis_id="DUMMY-CHASSIS-0001",remote_index="7",remote_port_desc="DUMMY-ALIAS-0038",remote_port_id="ethernet1/1/25",remote_sys_name="DUMMY-HOST-0007"} 1
+snmp_switch_lldp_neighbor_info{local_port="1376",local_port_id="ethernet1/1/26",remote_chassis_id="DUMMY-CHASSIS-0002",remote_index="16",remote_port_desc="DUMMY-PORTDESC-0001",remote_port_id="ethernet1/1/26:1",remote_sys_name="DUMMY-HOST-0008"} 1
+snmp_switch_lldp_neighbor_info{local_port="1576",local_port_id="ethernet1/1/51",remote_chassis_id="00000000-0000-4000-8000-000000000007",remote_index="2234",remote_port_desc="Embedded ALOM, Port 1",remote_port_id="efbfbdVx",remote_sys_name="Not Advertised"} 1
+snmp_switch_lldp_neighbor_info{local_port="1600",local_port_id="ethernet1/1/54",remote_chassis_id="DUMMY-CHASSIS-0003",remote_index="2308",remote_port_desc="GigabitEthernet1/0/48",remote_port_id="Gi1/0/48",remote_sys_name="DUMMY-HOST-0009"} 1
+snmp_switch_lldp_neighbor_info{local_port="8",local_port_id="mgmt1/1/1",remote_chassis_id="DUMMY-CHASSIS-0004",remote_index="2197",remote_port_desc="DUMMY-PORTDESC-0002",remote_port_id="Gi1/0/3",remote_sys_name="DUMMY-HOST-0010"} 1
+# HELP snmp_switch_memory_info Physical RAM inventory from HOST-RESOURCES (hrStorageType ram only). Info metric (value always 1). Label type is normalized. Allowed type values: other, ram, virtualMemory, fixedDisk, removableDisk, networkDisk (this metric keeps type=ram only). Label size_bytes is total physical memory size as a string (units × allocation units). Also duplicated under snmp_switch_storage_info for the same hrStorageIndex.
+# TYPE snmp_switch_memory_info gauge
+snmp_switch_memory_info{id="1",name="Physical memory",size_bytes="4108849152",type="ram"} 1
+# HELP snmp_switch_portchannel_info Port-channel / LAG interface inventory (IF-MIB ifType ieee8023adLag). Info metric (value always 1). Labels if_index/name identify the aggregate interface (e.g. port-channel1). This is the LAG *interface* itself; member→aggregate binding is snmp_switch_lag_info.
+# TYPE snmp_switch_portchannel_info gauge
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0002",descr="port-channel7",if_index="159",mac_address="02:00:00:00:00:60",name="port-channel7",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0003",descr="port-channel1",if_index="174",mac_address="02:00:00:00:00:61",name="port-channel1",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0004",descr="port-channel5",if_index="167",mac_address="02:00:00:00:00:62",name="port-channel5",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0006",descr="port-channel8",if_index="155",mac_address="02:00:00:00:00:63",name="port-channel8",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0007",descr="port-channel2",if_index="171",mac_address="02:00:00:00:00:64",name="port-channel2",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0008",descr="port-channel47",if_index="334",mac_address="02:00:00:00:00:65",name="port-channel47",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0009",descr="port-channel48",if_index="338",mac_address="02:00:00:00:00:66",name="port-channel48",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0010",descr="port-channel49",if_index="342",mac_address="02:00:00:00:00:67",name="port-channel49",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0015",descr="port-channel4",if_index="233",mac_address="02:00:00:00:00:69",name="port-channel4",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0025",descr="port-channel10",if_index="229",mac_address="02:00:00:00:00:6A",name="port-channel10",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0026",descr="port-channel11",if_index="225",mac_address="02:00:00:00:00:6B",name="port-channel11",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0031",descr="port-channel12",if_index="221",mac_address="02:00:00:00:00:6C",name="port-channel12",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0037",descr="port-channel26",if_index="88",mac_address="02:00:00:00:00:6D",name="port-channel26",speed_mbps="40000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0039",descr="port-channel17",if_index="145",mac_address="02:00:00:00:00:6E",name="port-channel17",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0040",descr="port-channel27",if_index="103",mac_address="02:00:00:00:00:74",name="port-channel27",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0041",descr="port-channel28",if_index="106",mac_address="02:00:00:00:00:75",name="port-channel28",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0042",descr="port-channel29",if_index="109",mac_address="02:00:00:00:00:76",name="port-channel29",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0043",descr="port-channel30",if_index="112",mac_address="02:00:00:00:00:77",name="port-channel30",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0044",descr="port-channel9",if_index="151",mac_address="02:00:00:00:00:7D",name="port-channel9",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0045",descr="port-channel18",if_index="139",mac_address="02:00:00:00:00:6F",name="port-channel18",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0046",descr="port-channel22",if_index="201",mac_address="02:00:00:00:00:70",name="port-channel22",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0047",descr="port-channel23",if_index="195",mac_address="02:00:00:00:00:71",name="port-channel23",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0048",descr="port-channel20",if_index="127",mac_address="02:00:00:00:00:72",name="port-channel20",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0049",descr="port-channel24",if_index="189",mac_address="02:00:00:00:00:73",name="port-channel24",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0050",descr="port-channel31",if_index="123",mac_address="02:00:00:00:00:78",name="port-channel31",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0051",descr="port-channel32",if_index="183",mac_address="02:00:00:00:00:79",name="port-channel32",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0052",descr="port-channel50",if_index="387",mac_address="02:00:00:00:00:7A",name="port-channel50",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0053",descr="port-channel51",if_index="394",mac_address="02:00:00:00:00:7B",name="port-channel51",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0054",descr="port-channel6",if_index="163",mac_address="02:00:00:00:00:7C",name="port-channel6",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0055",descr="port-channel13",if_index="217",mac_address="02:00:00:00:00:7E",name="port-channel13",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-ALIAS-0056",descr="port-channel14",if_index="213",mac_address="02:00:00:00:00:7F",name="port-channel14",speed_mbps="0"} 1
+snmp_switch_portchannel_info{alias="DUMMY-TAG-0001",descr="port-channel3",if_index="236",mac_address="02:00:00:00:00:68",name="port-channel3",speed_mbps="10000"} 1
+snmp_switch_portchannel_info{descr="port-channel1000",if_index="91",name="port-channel1000",speed_mbps="40000"} 1
+snmp_switch_portchannel_info{descr="port-channel15",if_index="287",mac_address="02:00:00:00:00:80",name="port-channel15",speed_mbps="0"} 1
+snmp_switch_portchannel_info{descr="port-channel16",if_index="289",mac_address="02:00:00:00:00:81",name="port-channel16",speed_mbps="0"} 1
+snmp_switch_portchannel_info{descr="port-channel25",if_index="291",mac_address="02:00:00:00:00:82",name="port-channel25",speed_mbps="0"} 1
+snmp_switch_portchannel_info{descr="port-channel35",if_index="246",mac_address="02:00:00:00:00:83",name="port-channel35",speed_mbps="0"} 1
+# HELP snmp_switch_processor_info HOST-RESOURCES processor device inventory (hrDeviceProcessor). Info metric (value always 1). Label id is hrDeviceIndex; name is the CPU description; type is normalized. Allowed type values: processor, diskStorage, coprocessor.
+# TYPE snmp_switch_processor_info gauge
+snmp_switch_processor_info{id="196608",name="GenuineIntel: Intel(R) Atom(TM) CPU  C2338  @ 1.74GHz",type="processor"} 1
+snmp_switch_processor_info{id="196609",name="GenuineIntel: Intel(R) Atom(TM) CPU  C2338  @ 1.74GHz",type="processor"} 1
+# HELP snmp_switch_psu_info Switch power supply inventory (vendor PSU table, or ENTITY-MIB powerSupply entities). Info metric (value always 1). Label id is the PSU index and matches snmp_switch_psu_health_info.id; type is normalized. Allowed type values: unknown, ac, dc. ppid/serial_number/part_number identify the FRU; hw_rev is the hardware revision when available.
+# TYPE snmp_switch_psu_info gauge
+snmp_switch_psu_info{descr="S4148T-ON Power Supply Module 1",hw_rev="A00",id="1",name="Power Supply Module 1",ppid="DUMMY-PPID-0016",serial_number="DUMMY-PPID-0016",type="ac"} 1
+snmp_switch_psu_info{descr="S4148T-ON Power Supply Module 2",hw_rev="A00",id="2",name="Power Supply Module 2",ppid="DUMMY-PPID-0017",serial_number="DUMMY-PPID-0017",type="ac"} 1
+# HELP snmp_switch_storage_info HOST-RESOURCES storage inventory for all hrStorage* entries (RAM, virtual memory, fixed disks, mount points, etc.) plus physical disks also emitted as snmp_switch_disk_info. Info metric (value always 1). Label type is normalized hrStorageType. Allowed type values: other, ram, virtualMemory, fixedDisk, removableDisk, networkDisk. size_bytes is total size as a label string. Used capacity is snmp_switch_storage_used_bytes on telemetry (same id).
+# TYPE snmp_switch_storage_info gauge
+snmp_switch_storage_info{id="10",name="Swap space",size_bytes="4108845056",type="virtualMemory"} 1
+snmp_switch_storage_info{id="1",name="Physical memory",size_bytes="4108849152",type="ram"} 1
+snmp_switch_storage_info{id="31",name="/",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="37",name="/run",size_bytes="410886144",type="fixedDisk"} 1
+snmp_switch_storage_info{id="393232",name="SCSI disk (/dev/sda)",size_bytes="16013942784",type="diskStorage"} 1
+snmp_switch_storage_info{id="39",name="/os10",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="3",name="Virtual memory",size_bytes="8217694208",type="virtualMemory"} 1
+snmp_switch_storage_info{id="40",name="/home",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="41",name="/config/certs",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="42",name="/config/severity-profiles",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="43",name="/var/lib/docker",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="44",name="/var/uds",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="45",name="/support-assist",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="47",name="/dev/shm",size_bytes="2054422528",type="fixedDisk"} 1
+snmp_switch_storage_info{id="48",name="/run/lock",size_bytes="5242880",type="fixedDisk"} 1
+snmp_switch_storage_info{id="49",name="/sys/fs/cgroup",size_bytes="2054422528",type="fixedDisk"} 1
+snmp_switch_storage_info{id="69",name="/mnt/boot",size_bytes="7041024",type="fixedDisk"} 1
+snmp_switch_storage_info{id="6",name="Memory buffers",size_bytes="4108849152",type="other"} 1
+snmp_switch_storage_info{id="70",name="/mnt/onie-boot",size_bytes="124210176",type="fixedDisk"} 1
+snmp_switch_storage_info{id="71",name="/mnt/license",size_bytes="27906048",type="fixedDisk"} 1
+snmp_switch_storage_info{id="72",name="/alt",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="74",name="/var/uds/var/lib/docker",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="75",name="/var/uds/var/run",size_bytes="410886144",type="fixedDisk"} 1
+snmp_switch_storage_info{id="76",name="/var/uds/lib",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="77",name="/var/uds/lib64",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="78",name="/var/uds/usr",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="79",name="/var/uds/bin",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="7",name="Cached memory",size_bytes="200794112",type="other"} 1
+snmp_switch_storage_info{id="80",name="/var/uds/sbin",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="81",name="/var/uds/etc/sudoers.d",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="82",name="/var/uds/etc/passwd",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="83",name="/var/uds/etc/shadow",size_bytes="14094295040",type="fixedDisk"} 1
+snmp_switch_storage_info{id="85",name="/run/netns",size_bytes="410886144",type="fixedDisk"} 1
+snmp_switch_storage_info{id="86",name="/var/uds/var/run/netns",size_bytes="410886144",type="fixedDisk"} 1
+snmp_switch_storage_info{id="8",name="Shared memory",size_bytes="49152",type="other"} 1
+# HELP snmp_switch_system_info Switch system identity for the managed network device (one series per switch). Info metric (value always 1). Labels include hostname (sysName), manufacturer, model, serial_number/service identity, firmware_version (e.g. parsed OS10 version from sysDescr), location (sysLocation), contact (sysContact), part_number, and hw_rev when available. Primary join key for other snmp_switch_* series on this target.
+# TYPE snmp_switch_system_info gauge
+snmp_switch_system_info{contact="Contact Support",firmware_version="10.5.4.4",hostname="DUMMY-HOST-0011",hw_rev="A02",location="DUMMY-LOC-0001",manufacturer="Dell",model="S4148T-ON",part_number="0VHXN0",serial_number="DUMMY-TAG-0005"} 1
+# HELP snmp_switch_transceiver_info Pluggable optic / transceiver identity when ENTITY fills manufacturer on a physical port (e.g. Mellanox or FINISAR on QSFP). Info metric (value always 1). Only ports with a non-empty vendor string are emitted—copper ports and empty pluggable slots are omitted. Labels if_index/name match snmp_switch_ethernet_info; capacity is parsed from ENTITY port description when present. Model/serial/hw_rev appear only when the device populates those ENTITY fields.
+# TYPE snmp_switch_transceiver_info gauge
+snmp_switch_transceiver_info{capacity="40GIGE",if_index="40",manufacturer="Mellanox",name="ethernet1/1/25"} 1
+snmp_switch_transceiver_info{capacity="40GIGE",if_index="41",manufacturer="FINISAR CORP",name="ethernet1/1/26"} 1
+# HELP snmp_switch_vlan_info VLAN / L2 virtual interface inventory (IF-MIB ifType l2vlan). Info metric (value always 1). Labels if_index/name identify the VLAN interface (e.g. vlan3391); alias is ifAlias when set.
+# TYPE snmp_switch_vlan_info gauge
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0057",descr="vlan3398",if_index="115",name="vlan3398",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0058",descr="vlan3391",if_index="74",name="vlan3391",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0059",descr="vlan3399",if_index="239",name="vlan3399",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0060",descr="vlan3392",if_index="76",name="vlan3392",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0061",descr="vlan3396",if_index="84",name="vlan3396",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0062",descr="vlan3390",if_index="72",name="vlan3390",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0063",descr="vlan3419",if_index="409",name="vlan3419",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0064",descr="vlan3393",if_index="78",name="vlan3393",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0065",descr="vlan3394",if_index="80",name="vlan3394",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0066",descr="vlan3395",if_index="82",name="vlan3395",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0067",descr="vlan3413",if_index="348",name="vlan3413",speed_mbps="10000"} 1
+snmp_switch_vlan_info{alias="DUMMY-ALIAS-0068",descr="vlan3397",if_index="86",name="vlan3397",speed_mbps="10000"} 1
+snmp_switch_vlan_info{descr="vlan1",if_index="70",name="vlan1",speed_mbps="10000"} 1
+snmp_switch_vlan_info{descr="vlan4094",if_index="71",name="vlan4094",speed_mbps="10000"} 1

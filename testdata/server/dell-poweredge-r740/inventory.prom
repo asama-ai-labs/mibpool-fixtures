@@ -1,0 +1,90 @@
+# HELP snmp_server_bios_info System BIOS/UEFI firmware inventory. Info metric (value always 1). Labels version, release_date, and manufacturer describe the installed BIOS image.
+# TYPE snmp_server_bios_info gauge
+snmp_server_bios_info{manufacturer="Dell Inc.",release_date="09/26/2025",version="2.25.0"} 1
+# HELP snmp_server_bmc_info Baseboard Management Controller (iDRAC/iLO/XCC) identity. Info metric (value always 1). Label firmware_version is the BMC firmware version string.
+# TYPE snmp_server_bmc_info gauge
+snmp_server_bmc_info{firmware_version="7.00.00.183"} 1
+# HELP snmp_server_chassis_info Physical chassis inventory for the server enclosure. Info metric (value always 1). Labels include name, manufacturer, model, service_tag, and asset_tag when available.
+# TYPE snmp_server_chassis_info gauge
+snmp_server_chassis_info{manufacturer="Dell Inc.",model="PowerEdge R740",name="Main System Chassis",service_tag="DUMMY-TAG-0002"} 1
+# HELP snmp_server_drive_info Physical storage drive inventory (HDD/SSD/NVMe as exposed by the BMC). Info metric (value always 1). Labels id/name/fqdd identify the drive; capacity_bytes is size as a label string; media_type distinguishes media class when available.
+# TYPE snmp_server_drive_info gauge
+snmp_server_drive_info{capacity_bytes="119453777920",fqdd="Disk.Bay.0:Enclosure.Internal.0-1:RAID.Slot.6-1",id="1",media_type="3",model="INTEL SSDSC2BB12",name="Solid State Disk 0:1:0",serial_number="DUMMY-SN-0031"} 1
+snmp_server_drive_info{capacity_bytes="119453777920",fqdd="Disk.Bay.1:Enclosure.Internal.0-1:RAID.Slot.6-1",id="2",media_type="3",model="INTEL SSDSC2CW12",name="Solid State Disk 0:1:1",serial_number="DUMMY-SN-0032"} 1
+snmp_server_drive_info{capacity_bytes="1599741100032",fqdd="Disk.Bay.2:Enclosure.Internal.0-1:RAID.Slot.6-1",id="3",media_type="3",model="INTEL SSDSC2BB01",name="Solid State Disk 0:1:2",serial_number="DUMMY-SN-0033"} 1
+snmp_server_drive_info{capacity_bytes="1599741100032",fqdd="Disk.Bay.3:Enclosure.Internal.0-1:RAID.Slot.6-1",id="4",media_type="3",model="INTEL SSDSC2BB01",name="Solid State Disk 0:1:3",serial_number="DUMMY-SN-0034"} 1
+snmp_server_drive_info{capacity_bytes="1599741100032",fqdd="Disk.Bay.4:Enclosure.Internal.0-1:RAID.Slot.6-1",id="5",media_type="3",model="INTEL SSDSC2BB01",name="Solid State Disk 0:1:4",serial_number="DUMMY-SN-0035"} 1
+snmp_server_drive_info{capacity_bytes="1599741100032",fqdd="Disk.Bay.5:Enclosure.Internal.0-1:RAID.Slot.6-1",id="6",media_type="3",model="INTEL SSDSC2BB01",name="Solid State Disk 0:1:5",serial_number="DUMMY-SN-0036"} 1
+snmp_server_drive_info{capacity_bytes="1599741100032",fqdd="Disk.Bay.6:Enclosure.Internal.0-1:RAID.Slot.6-1",id="7",media_type="3",model="INTEL SSDSC2BB01",name="Solid State Disk 0:1:6",serial_number="DUMMY-SN-0037"} 1
+snmp_server_drive_info{capacity_bytes="1599741100032",fqdd="Disk.Bay.7:Enclosure.Internal.0-1:RAID.Slot.6-1",id="8",media_type="3",model="INTEL SSDSC2BB01",name="Solid State Disk 0:1:7",serial_number="DUMMY-SN-0038"} 1
+# HELP snmp_server_enclosure_info Internal storage backplane / drive enclosure inventory (Dell and similar). Info metric (value always 1). Labels id/name identify the backplane; firmware_version and drive_count (label string) when present.
+# TYPE snmp_server_enclosure_info gauge
+snmp_server_enclosure_info{drive_count="8",firmware_version="4.35",id="1",name="BP14G+ 0:1"} 1
+# HELP snmp_server_firmware_info Installed firmware inventory for BMC-managed components (BIOS, NIC, storage, CPLD, etc.). Info metric (value always 1). Label component names the firmware target; firmware_version is the version string.
+# TYPE snmp_server_firmware_info gauge
+snmp_server_firmware_info{component="Lifecycle Controller 3",firmware_version="7.00.00.183"} 1
+snmp_server_firmware_info{component="iDRAC9",firmware_version="7.00.00.183"} 1
+# HELP snmp_server_memory_info Installed DIMM/memory-module inventory. Info metric (value always 1). Labels id/slot locate the module; capacity_mib is size in mebibytes (label string); manufacturer, part_number, serial_number, speed_mhz, and max_speed_mhz when present.
+# TYPE snmp_server_memory_info gauge
+snmp_server_memory_info{capacity_mib="32768",id="1",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0039",slot="DIMM.Socket.A11",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="2",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0040",slot="DIMM.Socket.A6",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="3",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0041",slot="DIMM.Socket.B3",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="4",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0042",slot="DIMM.Socket.B8",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="5",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0043",slot="DIMM.Socket.B2",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="6",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0044",slot="DIMM.Socket.A5",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="7",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0045",slot="DIMM.Socket.A12",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="8",manufacturer="Micron Technology",max_speed_mhz="3200",part_number="36ASF4G72PZ-3G2E7",serial_number="DUMMY-SN-0046",slot="DIMM.Socket.B9",speed_mhz="2400"} 1
+# HELP snmp_server_network_adapter_info Network adapter / NIC port inventory from the BMC. Info metric (value always 1). Labels id/fqdd/pci_location identify the port; mac_address is the port MAC when readable; connection_status is link/admin state when mapped. Lenovo PCIe-derived adapters may only appear from the opt-in module=pcie scrape (not schedule-safe on XCC).
+# TYPE snmp_server_network_adapter_info gauge
+snmp_server_network_adapter_info{connection_status="2",fqdd="NIC.Integrated.1-1-1",id="3",mac_address="02:00:00:00:00:05",manufacturer="QLogic",model="QLogic 577xx/578xx 10 Gb Ethernet BCM57800 - 02:00:00:00:00:05"} 1
+snmp_server_network_adapter_info{connection_status="2",fqdd="NIC.Integrated.1-2-1",id="5",mac_address="02:00:00:00:00:06",manufacturer="QLogic",model="QLogic 577xx/578xx 10 Gb Ethernet BCM57800 - 02:00:00:00:00:06"} 1
+snmp_server_network_adapter_info{connection_status="2",fqdd="NIC.Integrated.1-3-1",id="4",mac_address="02:00:00:00:00:07",manufacturer="QLogic",model="QLogic 577xx/578xx 1 Gb Ethernet BCM57800 - 02:00:00:00:00:07"} 1
+snmp_server_network_adapter_info{connection_status="2",fqdd="NIC.Integrated.1-4-1",id="6",mac_address="02:00:00:00:00:08",manufacturer="QLogic",model="QLogic 577xx/578xx 1 Gb Ethernet BCM57800 - 02:00:00:00:00:08"} 1
+snmp_server_network_adapter_info{fqdd="NIC.Slot.3-1",id="2",mac_address="02:00:00:00:00:09",model="HPE Eth 10/25Gb 2p 640SFP28 Adptr - NIC"} 1
+snmp_server_network_adapter_info{fqdd="NIC.Slot.3-2",id="1",mac_address="02:00:00:00:00:0A",model="HPE Eth 10/25Gb 2p 640SFP28 Adptr - NIC"} 1
+# HELP snmp_server_pcie_device_info PCIe device inventory from the BMC (adapters, GPUs, bridges, etc.). Info metric (value always 1). Labels id/fqdd identify the device; name/manufacturer are human-readable when SNMP DisplayString hex is decoded; data_bus_width is the vendor width code as a label string.
+# TYPE snmp_server_pcie_device_info gauge
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="11",fqdd="RAID.Slot.6-1",id="15",manufacturer="Broadcom / LSI",name="PERC H330 Adapter"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="NIC.Slot.3-1",id="2",manufacturer="Mellanox Technologies",name="MT27710 Family [ConnectX-4 Lx]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="NIC.Slot.3-2",id="1",manufacturer="Mellanox Technologies",name="MT27710 Family [ConnectX-4 Lx]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="USBXHCI.Slot.1-1",id="17",manufacturer="NVIDIA Corporation",name="TU102 USB 3.1 Host Controller"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="USBXHCI.Slot.4-1",id="19",manufacturer="NVIDIA Corporation",name="TU102 USB 3.1 Host Controller"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="Video.Slot.1-1",id="16",manufacturer="NVIDIA Corporation",name="TU102 [GeForce RTX 2080 Ti]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="Video.Slot.4-1",id="18",manufacturer="NVIDIA Corporation",name="TU102 [GeForce RTX 2080 Ti]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="AHCI.Embedded.1-1",id="10",manufacturer="Intel Corporation",name="C620 Series Chipset Family SSATA Controller [AHCI mode]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="AHCI.Embedded.2-1",id="13",manufacturer="Intel Corporation",name="C620 Series Chipset Family SATA Controller [AHCI mode]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-1",id="11",manufacturer="Intel Corporation",name="Sky Lake-E DMI3 Registers"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="ISABridge.Embedded.1-1",id="9",manufacturer="Intel Corporation",name="C621 Series Chipset LPC/eSPI Controller"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="NIC.Integrated.1-1-1",id="3",manufacturer="Broadcom Inc. and subsidiaries",name="BCM57800 10-Gigabit Ethernet"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="NIC.Integrated.1-2-1",id="5",manufacturer="Broadcom Inc. and subsidiaries",name="BCM57800 10-Gigabit Ethernet"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="NIC.Integrated.1-3-1",id="4",manufacturer="Broadcom Inc. and subsidiaries",name="BCM57800 1-Gigabit Ethernet"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="NIC.Integrated.1-4-1",id="6",manufacturer="Broadcom Inc. and subsidiaries",name="BCM57800 1-Gigabit Ethernet"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.1-1",id="8",manufacturer="Intel Corporation",name="C620 Series Chipset Family PCI Express Root Port #1"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.2-1",id="12",manufacturer="Intel Corporation",name="C620 Series Chipset Family PCI Express Root Port #5"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="SMBus.Embedded.3-1",id="14",manufacturer="Intel Corporation",name="C620 Series Chipset Family SMBus"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="Video.Embedded.1-1",id="7",manufacturer="Matrox Electronics Systems Ltd.",name="Integrated Matrox G200eW3 Graphics Controller"} 1
+# HELP snmp_server_powersupply_info Power supply unit (PSU) inventory. Info metric (value always 1). Labels id/name/fqdd identify the PSU; capacity_watts is rated capacity; firmware_version and serial_number when present; input_voltage may be a descriptive string (e.g. AC range); part_number and fru_number when the BMC exposes FRU identity.
+# TYPE snmp_server_powersupply_info gauge
+snmp_server_powersupply_info{capacity_watts="1920",fqdd="PSU.Slot.1",id="1",input_voltage="232",name="PSU.Slot.1"} 1
+snmp_server_powersupply_info{capacity_watts="1920",fqdd="PSU.Slot.2",id="2",input_voltage="232",name="PSU.Slot.2"} 1
+# HELP snmp_server_powersupply_power_capacity_watts Rated or available power capacity in watts (per-PSU rated output/input capacity, or chassis available power budget). Redfish parity with redfish_powersupply_power_capacity_watts. Labels name/id identify the supply or meter; chassis_id when present.
+# TYPE snmp_server_powersupply_power_capacity_watts gauge
+snmp_server_powersupply_power_capacity_watts{chassis_id="1",id="1",name="PS1 Status"} 1600
+snmp_server_powersupply_power_capacity_watts{chassis_id="1",id="2",name="PS2 Status"} 1600
+# HELP snmp_server_processor_info Installed CPU/processor inventory. Info metric (value always 1). Labels id/socket identify the CPU; model, total_cores, total_threads, and speed_mhz describe capacity. Numeric capacity fields are encoded as label strings.
+# TYPE snmp_server_processor_info gauge
+snmp_server_processor_info{id="1",model="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",socket="CPU.Socket.2",speed_mhz="2100",total_cores="8",total_threads="8"} 1
+snmp_server_processor_info{id="2",model="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",socket="CPU.Socket.1",speed_mhz="2100",total_cores="8",total_threads="8"} 1
+# HELP snmp_server_storage_controller_info RAID/HBA storage controller inventory. Info metric (value always 1). Labels id/name identify the controller; firmware_version and driver_version when present.
+# TYPE snmp_server_storage_controller_info gauge
+snmp_server_storage_controller_info{driver_version="--NA--",firmware_version="25.5.9.0001",id="1",name="PERC H330 Adapter (PCI Slot 6)"} 1
+# HELP snmp_server_storage_enclosure_info Drive enclosure / external storage enclosure inventory when exposed by the BMC. Info metric (value always 1). Labels id/location identify the enclosure; model, serial_number, and firmware_version when present.
+# TYPE snmp_server_storage_enclosure_info gauge
+snmp_server_storage_enclosure_info{firmware_version="4.35",id="1",location="BP14G+ 0:1",model="BP14G+ 0:1"} 1
+# HELP snmp_server_storage_volume_info Virtual disk / logical volume inventory as exposed by the BMC RAID stack. Info metric (value always 1). Labels id/name/fqdd identify the volume; capacity_bytes and raid_level describe capacity/layout; state is the volume operational state string.
+# TYPE snmp_server_storage_volume_info gauge
+snmp_server_storage_volume_info{capacity_bytes="119453777920",fqdd="Disk.Virtual.0:RAID.Slot.6-1",id="1",name="OS_DISK",raid_level="3",state="2"} 1
+snmp_server_storage_volume_info{capacity_bytes="7998705500160",fqdd="Disk.Virtual.1:RAID.Slot.6-1",id="2",name="DATA_DISK",raid_level="4",state="2"} 1
+# HELP snmp_server_system_info Server system identity from BMC inventory (one series per managed system). Info metric (value always 1). Labels carry manufacturer, model, serial_number, sku, hostname, and uuid when the vendor MIB exposes them. Primary key for joining other snmp_server_* inventory to a host.
+# TYPE snmp_server_system_info gauge
+snmp_server_system_info{hostname="DUMMY-HOST-0003",manufacturer="Dell",model="PowerEdge R740",serial_number="DUMMY-TAG-0002",sku="DUMMY-ESC-0002"} 1

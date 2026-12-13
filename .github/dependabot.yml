@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: CC0-1.0
+
+# Weekly update pull requests for the pinned GitHub Actions.
+
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

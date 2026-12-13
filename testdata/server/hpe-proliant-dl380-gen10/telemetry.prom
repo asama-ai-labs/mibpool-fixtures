@@ -1,0 +1,195 @@
+# HELP snmp_server_chassis_health_info Overall BMC chassis health rollup for the server. Info metric (value always 1). Label health is a normalized status string (Allowed health values: OK, Warning, Critical, Unknown. Vendor SNMP codes are mapped via shared/class enums.) Use this as the top-level hardware health signal before drilling into component health_* metrics.
+# TYPE snmp_server_chassis_health_info gauge
+snmp_server_chassis_health_info{health="Critical"} 1
+# HELP snmp_server_drive_failure_predicted Drive SMART / failure-predicted flag from the BMC (1 = failure predicted / alert asserted, 0 = clear). Redfish parity with redfish_storage_drive_failure_predicted. Labels id/name identify the drive.
+# TYPE snmp_server_drive_failure_predicted gauge
+snmp_server_drive_failure_predicted{id="2"} 0
+snmp_server_drive_failure_predicted{id="3"} 0
+# HELP snmp_server_drive_health_info Per-drive health status. Info metric (value always 1). Labels id/name identify the drive; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_drive_health_info gauge
+snmp_server_drive_health_info{health="OK",id="2"} 1
+snmp_server_drive_health_info{health="OK",id="3"} 1
+# HELP snmp_server_drive_state_info Operational state of a physical drive (ready/online/etc. as normalized). Info metric (value always 1). Labels id/name identify the drive; state is normalized when an enum mapping exists.
+# TYPE snmp_server_drive_state_info gauge
+snmp_server_drive_state_info{id="2",state="Configured"} 1
+snmp_server_drive_state_info{id="3",state="Configured"} 1
+# HELP snmp_server_memory_health_info Per-DIMM health status. Info metric (value always 1). Labels id/slot identify the module; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_memory_health_info gauge
+snmp_server_memory_health_info{health="OK",id="0",slot="PROC 1 DIMM 1"} 1
+snmp_server_memory_health_info{health="OK",id="10",slot="PROC 1 DIMM 11"} 1
+snmp_server_memory_health_info{health="OK",id="11",slot="PROC 1 DIMM 12"} 1
+snmp_server_memory_health_info{health="OK",id="12",slot="PROC 2 DIMM 1"} 1
+snmp_server_memory_health_info{health="OK",id="13",slot="PROC 2 DIMM 2"} 1
+snmp_server_memory_health_info{health="OK",id="14",slot="PROC 2 DIMM 3"} 1
+snmp_server_memory_health_info{health="OK",id="15",slot="PROC 2 DIMM 4"} 1
+snmp_server_memory_health_info{health="OK",id="16",slot="PROC 2 DIMM 5"} 1
+snmp_server_memory_health_info{health="OK",id="17",slot="PROC 2 DIMM 6"} 1
+snmp_server_memory_health_info{health="OK",id="18",slot="PROC 2 DIMM 7"} 1
+snmp_server_memory_health_info{health="OK",id="19",slot="PROC 2 DIMM 8"} 1
+snmp_server_memory_health_info{health="OK",id="1",slot="PROC 1 DIMM 2"} 1
+snmp_server_memory_health_info{health="OK",id="20",slot="PROC 2 DIMM 9"} 1
+snmp_server_memory_health_info{health="OK",id="21",slot="PROC 2 DIMM 10"} 1
+snmp_server_memory_health_info{health="OK",id="22",slot="PROC 2 DIMM 11"} 1
+snmp_server_memory_health_info{health="OK",id="23",slot="PROC 2 DIMM 12"} 1
+snmp_server_memory_health_info{health="OK",id="2",slot="PROC 1 DIMM 3"} 1
+snmp_server_memory_health_info{health="OK",id="3",slot="PROC 1 DIMM 4"} 1
+snmp_server_memory_health_info{health="OK",id="4",slot="PROC 1 DIMM 5"} 1
+snmp_server_memory_health_info{health="OK",id="5",slot="PROC 1 DIMM 6"} 1
+snmp_server_memory_health_info{health="OK",id="6",slot="PROC 1 DIMM 7"} 1
+snmp_server_memory_health_info{health="OK",id="7",slot="PROC 1 DIMM 8"} 1
+snmp_server_memory_health_info{health="OK",id="8",slot="PROC 1 DIMM 9"} 1
+snmp_server_memory_health_info{health="OK",id="9",slot="PROC 1 DIMM 10"} 1
+# HELP snmp_server_powersupply_health_info Per-PSU health status. Info metric (value always 1). Labels id/name/fqdd identify the supply; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_powersupply_health_info gauge
+snmp_server_powersupply_health_info{health="OK",id="1",name="PSU1"} 1
+snmp_server_powersupply_health_info{health="OK",id="2",name="PSU2"} 1
+# HELP snmp_server_powersupply_input_volts Per-PSU AC/DC input voltage in volts. Intended for Redfish parity with redfish_powersupply_input_volts. Labels name/id identify the power supply; chassis_id when present.
+# TYPE snmp_server_powersupply_input_volts gauge
+snmp_server_powersupply_input_volts{chassis_id="0",id="1",name="PSU1"} 230
+snmp_server_powersupply_input_volts{chassis_id="0",id="2",name="PSU2"} 230
+# HELP snmp_server_powersupply_output_watts Instantaneous per-PSU output power in watts when the BMC exposes a live per-supply meter (e.g. HPE CapacityUsed). Distinct from chassis-total snmp_server_powersupply_total_consumed_watts and from rated capacity. Labels name/id identify the supply; chassis_id when present.
+# TYPE snmp_server_powersupply_output_watts gauge
+snmp_server_powersupply_output_watts{chassis_id="0",id="1",name="DUMMY-SN-0109"} 139
+snmp_server_powersupply_output_watts{chassis_id="0",id="2",name="DUMMY-SN-0110"} 150
+# HELP snmp_server_powersupply_total_consumed_watts Total instantaneous electrical power consumed by the server chassis in watts (system-level power meter, not per-PSU). Label name identifies the power reading context when the BMC exposes more than one aggregate meter.
+# TYPE snmp_server_powersupply_total_consumed_watts gauge
+snmp_server_powersupply_total_consumed_watts 289
+# HELP snmp_server_processor_health_info Per-CPU health status. Info metric (value always 1). Labels id/socket identify the processor; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_processor_health_info gauge
+snmp_server_processor_health_info{health="OK",id="0",socket="1"} 1
+snmp_server_processor_health_info{health="OK",id="1",socket="2"} 1
+# HELP snmp_server_thermal_fan_health_info Health of a BMC-managed cooling fan. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown. Pair with snmp_server_thermal_fan_speed_rpm for the same fan_name/id.
+# TYPE snmp_server_thermal_fan_health_info gauge
+snmp_server_thermal_fan_health_info{chassis_id="0",fan_name="",health="OK",id="1"} 1
+snmp_server_thermal_fan_health_info{chassis_id="0",fan_name="",health="OK",id="2"} 1
+snmp_server_thermal_fan_health_info{chassis_id="0",fan_name="",health="OK",id="3"} 1
+snmp_server_thermal_fan_health_info{chassis_id="0",fan_name="",health="OK",id="4"} 1
+snmp_server_thermal_fan_health_info{chassis_id="0",fan_name="",health="OK",id="5"} 1
+snmp_server_thermal_fan_health_info{chassis_id="0",fan_name="",health="OK",id="6"} 1
+# HELP snmp_server_thermal_fan_redundancy_info Per-fan redundancy membership / status when exposed by the BMC. Info metric (value always 1). Labels fan_name/id identify the fan; status is the vendor redundancy code or mapped string.
+# TYPE snmp_server_thermal_fan_redundancy_info gauge
+snmp_server_thermal_fan_redundancy_info{chassis_id="0",id="1",status="Redundant"} 1
+snmp_server_thermal_fan_redundancy_info{chassis_id="0",id="2",status="Redundant"} 1
+snmp_server_thermal_fan_redundancy_info{chassis_id="0",id="3",status="Redundant"} 1
+snmp_server_thermal_fan_redundancy_info{chassis_id="0",id="4",status="Redundant"} 1
+snmp_server_thermal_fan_redundancy_info{chassis_id="0",id="5",status="Redundant"} 1
+snmp_server_thermal_fan_redundancy_info{chassis_id="0",id="6",status="Redundant"} 1
+# HELP snmp_server_thermal_fan_speed_percent Cooling fan speed as a percentage of maximum (0–100) when the BMC exposes percent rather than RPM. Some HPE platforms report an enum in the same OID — values that are clearly non-percent are omitted. Labels fan_name and id identify the fan; chassis_id when present.
+# TYPE snmp_server_thermal_fan_speed_percent gauge
+snmp_server_thermal_fan_speed_percent{chassis_id="0",fan_name="",id="1"} 36
+snmp_server_thermal_fan_speed_percent{chassis_id="0",fan_name="",id="2"} 36
+snmp_server_thermal_fan_speed_percent{chassis_id="0",fan_name="",id="3"} 36
+snmp_server_thermal_fan_speed_percent{chassis_id="0",fan_name="",id="4"} 36
+snmp_server_thermal_fan_speed_percent{chassis_id="0",fan_name="",id="5"} 36
+snmp_server_thermal_fan_speed_percent{chassis_id="0",fan_name="",id="6"} 36
+# HELP snmp_server_thermal_sensor_health_info Health of a BMC thermal/temperature sensor. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown. Correlate with snmp_server_thermal_sensor_temperature on the same sensor_name/id.
+# TYPE snmp_server_thermal_sensor_health_info gauge
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="10",sensor_name="10-Memory"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="12",sensor_name="12-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="14",sensor_name="14-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="15",sensor_name="15-Ambient"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="16",sensor_name="16-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="17",sensor_name="17-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="18",sensor_name="18-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="19",sensor_name="19-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="1",sensor_name="01-Ambient"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="20",sensor_name="20-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="21",sensor_name="21-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="22",sensor_name="22-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="23",sensor_name="23-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="24",sensor_name="24-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="25",sensor_name="25-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="26",sensor_name="26-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="29",sensor_name="29-I/O Board"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="2",sensor_name="02-CPU"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="31",sensor_name="31-I/O Board"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="33",sensor_name="33-I/O Board"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="35",sensor_name="35-I/O Board"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="37",sensor_name="37-I/O Board"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="39",sensor_name="39-I/O Board"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="3",sensor_name="03-CPU"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="41",sensor_name="41-I/O Board"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="4",sensor_name="04-Memory"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="53",sensor_name="53-System"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="54",sensor_name="54-Power Supply"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="55",sensor_name="55-Power Supply"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="56",sensor_name="56-Power Supply"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="57",sensor_name="57-Power Supply"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="58",sensor_name="58-Power Supply"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="59",sensor_name="59-Power Supply"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="6",sensor_name="06-Memory"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="8",sensor_name="08-Memory"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="96",sensor_name="96-CPU"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="0",health="OK",id="97",sensor_name="97-CPU"} 1
+# HELP snmp_server_thermal_sensor_temperature Instantaneous temperature reading from a BMC thermal sensor, in degrees Celsius. Labels identify the sensor (sensor_name, id) and chassis_id when the BMC exposes multi-chassis indexing. Typical sources include inlet, CPU, and system-board sensors.
+# TYPE snmp_server_thermal_sensor_temperature gauge
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="10",sensor_name="10-Memory"} 30
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="12",sensor_name="12-System"} 35
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="14",sensor_name="14-System"} 24
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="15",sensor_name="15-Ambient"} 26
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="16",sensor_name="16-System"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="17",sensor_name="17-System"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="18",sensor_name="18-System"} 29
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="19",sensor_name="19-System"} 30
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="1",sensor_name="01-Ambient"} 23
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="20",sensor_name="20-System"} 29
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="21",sensor_name="21-System"} 30
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="22",sensor_name="22-System"} 38
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="23",sensor_name="23-System"} 63
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="24",sensor_name="24-System"} 33
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="25",sensor_name="25-System"} 47
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="26",sensor_name="26-System"} 29
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="29",sensor_name="29-I/O Board"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="2",sensor_name="02-CPU"} 40
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="31",sensor_name="31-I/O Board"} 30
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="33",sensor_name="33-I/O Board"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="35",sensor_name="35-I/O Board"} 32
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="37",sensor_name="37-I/O Board"} 29
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="39",sensor_name="39-I/O Board"} 29
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="3",sensor_name="03-CPU"} 40
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="41",sensor_name="41-I/O Board"} 30
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="4",sensor_name="04-Memory"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="53",sensor_name="53-System"} 30
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="54",sensor_name="54-Power Supply"} 27
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="55",sensor_name="55-Power Supply"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="56",sensor_name="56-Power Supply"} 40
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="57",sensor_name="57-Power Supply"} 40
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="58",sensor_name="58-Power Supply"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="59",sensor_name="59-Power Supply"} 24
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="6",sensor_name="06-Memory"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="8",sensor_name="08-Memory"} 31
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="96",sensor_name="96-CPU"} 36
+snmp_server_thermal_sensor_temperature{chassis_id="0",id="97",sensor_name="97-CPU"} 39
+# HELP snmp_server_thermal_sensor_upper_threshold_noncritical Upper non-critical (warning) threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_upper_threshold_noncritical.
+# TYPE snmp_server_thermal_sensor_upper_threshold_noncritical gauge
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="10",sensor_name="10-Memory"} 90
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="12",sensor_name="12-System"} 60
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="14",sensor_name="14-System"} 60
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="15",sensor_name="15-Ambient"} 70
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="16",sensor_name="16-System"} 115
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="17",sensor_name="17-System"} 115
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="18",sensor_name="18-System"} 115
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="19",sensor_name="19-System"} 115
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="1",sensor_name="01-Ambient"} 42
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="20",sensor_name="20-System"} 115
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="21",sensor_name="21-System"} 115
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="22",sensor_name="22-System"} 100
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="23",sensor_name="23-System"} 110
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="24",sensor_name="24-System"} 90
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="25",sensor_name="25-System"} 100
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="26",sensor_name="26-System"} 85
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="29",sensor_name="29-I/O Board"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="2",sensor_name="02-CPU"} 70
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="31",sensor_name="31-I/O Board"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="33",sensor_name="33-I/O Board"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="35",sensor_name="35-I/O Board"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="37",sensor_name="37-I/O Board"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="39",sensor_name="39-I/O Board"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="3",sensor_name="03-CPU"} 70
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="41",sensor_name="41-I/O Board"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="4",sensor_name="04-Memory"} 90
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="53",sensor_name="53-System"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="58",sensor_name="58-Power Supply"} 75
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="59",sensor_name="59-Power Supply"} 100
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="6",sensor_name="06-Memory"} 90
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="0",id="8",sensor_name="08-Memory"} 90

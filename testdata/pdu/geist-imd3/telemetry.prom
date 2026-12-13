@@ -1,0 +1,86 @@
+# HELP snmp_pdu_inlet_energy_kwh Resettable inlet energy in kilowatt-hours.
+# TYPE snmp_pdu_inlet_energy_kwh counter
+snmp_pdu_inlet_energy_kwh{id="1",pdu_id="1"} 172.959
+# HELP snmp_pdu_inlet_power_apparent_va Inlet apparent power in volt-amps.
+# TYPE snmp_pdu_inlet_power_apparent_va gauge
+snmp_pdu_inlet_power_apparent_va{id="1",pdu_id="1"} 10
+# HELP snmp_pdu_inlet_power_factor Inlet power factor, 0 to 1.
+# TYPE snmp_pdu_inlet_power_factor gauge
+snmp_pdu_inlet_power_factor{id="1",pdu_id="1"} 0.4
+# HELP snmp_pdu_inlet_power_watts Inlet active power in watts.
+# TYPE snmp_pdu_inlet_power_watts gauge
+snmp_pdu_inlet_power_watts{id="1",pdu_id="1"} 4
+# HELP snmp_pdu_outlet_current_amperes Outlet current in amperes.
+# TYPE snmp_pdu_outlet_current_amperes gauge
+snmp_pdu_outlet_current_amperes{id="1",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="2",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="6",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_energy_kwh Resettable outlet energy in kilowatt-hours.
+# TYPE snmp_pdu_outlet_energy_kwh counter
+snmp_pdu_outlet_energy_kwh{id="1",pdu_id="1"} 52.176
+snmp_pdu_outlet_energy_kwh{id="2",pdu_id="1"} 39.961
+snmp_pdu_outlet_energy_kwh{id="3",pdu_id="1"} 14.588000000000001
+snmp_pdu_outlet_energy_kwh{id="4",pdu_id="1"} 4.009
+snmp_pdu_outlet_energy_kwh{id="5",pdu_id="1"} 2.378
+snmp_pdu_outlet_energy_kwh{id="6",pdu_id="1"} 21.819
+# HELP snmp_pdu_outlet_power_apparent_va Outlet apparent power in volt-amps.
+# TYPE snmp_pdu_outlet_power_apparent_va gauge
+snmp_pdu_outlet_power_apparent_va{id="1",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="2",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="6",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_power_factor Outlet power factor, 0 to 1.
+# TYPE snmp_pdu_outlet_power_factor gauge
+snmp_pdu_outlet_power_factor{id="1",pdu_id="1"} 1
+snmp_pdu_outlet_power_factor{id="2",pdu_id="1"} 1
+snmp_pdu_outlet_power_factor{id="3",pdu_id="1"} 1
+snmp_pdu_outlet_power_factor{id="4",pdu_id="1"} 1
+snmp_pdu_outlet_power_factor{id="5",pdu_id="1"} 1
+snmp_pdu_outlet_power_factor{id="6",pdu_id="1"} 1
+# HELP snmp_pdu_outlet_power_info Outlet switch state. status is on, off, pending, or unknown. Info metric (value always 1).
+# TYPE snmp_pdu_outlet_power_info gauge
+snmp_pdu_outlet_power_info{id="1",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="2",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="3",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="4",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="5",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="6",pdu_id="1",status="on"} 1
+# HELP snmp_pdu_outlet_power_watts Outlet active power in watts.
+# TYPE snmp_pdu_outlet_power_watts gauge
+snmp_pdu_outlet_power_watts{id="1",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="2",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="6",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_voltage_volts Outlet voltage in volts.
+# TYPE snmp_pdu_outlet_voltage_volts gauge
+snmp_pdu_outlet_voltage_volts{id="1",pdu_id="1"} 234.5
+snmp_pdu_outlet_voltage_volts{id="2",pdu_id="1"} 234.4
+snmp_pdu_outlet_voltage_volts{id="3",pdu_id="1"} 235.20000000000002
+snmp_pdu_outlet_voltage_volts{id="4",pdu_id="1"} 234
+snmp_pdu_outlet_voltage_volts{id="5",pdu_id="1"} 234.20000000000002
+snmp_pdu_outlet_voltage_volts{id="6",pdu_id="1"} 234.5
+# HELP snmp_pdu_phase_current_amperes Phase current in amperes.
+# TYPE snmp_pdu_phase_current_amperes gauge
+snmp_pdu_phase_current_amperes{id="1",inlet_id="1",pdu_id="1"} 0.04
+# HELP snmp_pdu_phase_energy_kwh Resettable phase energy in kilowatt-hours.
+# TYPE snmp_pdu_phase_energy_kwh counter
+snmp_pdu_phase_energy_kwh{id="1",inlet_id="1",pdu_id="1"} 172.959
+# HELP snmp_pdu_phase_power_apparent_va Phase apparent power in volt-amps.
+# TYPE snmp_pdu_phase_power_apparent_va gauge
+snmp_pdu_phase_power_apparent_va{id="1",inlet_id="1",pdu_id="1"} 10
+# HELP snmp_pdu_phase_power_factor Phase power factor, 0 to 1.
+# TYPE snmp_pdu_phase_power_factor gauge
+snmp_pdu_phase_power_factor{id="1",inlet_id="1",pdu_id="1"} 0.37
+# HELP snmp_pdu_phase_power_watts Phase active power in watts.
+# TYPE snmp_pdu_phase_power_watts gauge
+snmp_pdu_phase_power_watts{id="1",inlet_id="1",pdu_id="1"} 4
+# HELP snmp_pdu_phase_voltage_volts Phase voltage in volts.
+# TYPE snmp_pdu_phase_voltage_volts gauge
+snmp_pdu_phase_voltage_volts{id="1",inlet_id="1",pdu_id="1"} 231.3

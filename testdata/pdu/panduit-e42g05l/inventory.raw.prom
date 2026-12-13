@@ -1,0 +1,298 @@
+sysDescr{sysDescr="Panduit Power Distribution Unit (PDU)"} 1
+sysObjectID{sysObjectID="1.3.6.1.4.1.19536.16"} 1
+panduitPduManufacturer{panduitPduIndex="1",panduitPduManufacturer="Panduit"} 1
+panduitPduPartNumber{panduitPduIndex="1",panduitPduPartNumber="E42G05L"} 1
+panduitPduSerialNum{panduitPduIndex="1",panduitPduSerialNum="DUMMY-SN-0002"} 1
+panduitPduHwVersion{panduitPduHwVersion="1.0.12",panduitPduIndex="1"} 1
+panduitPduNmcFwVersion{panduitPduIndex="1",panduitPduNmcFwVersion="v1.2.8"} 1
+panduitPduInputType{panduitPduIndex="1"} 3
+panduitPduInputRating{panduitPduIndex="1"} 173000
+panduitPduOutputVoltType{panduitPduIndex="1"} 2
+panduitPduPhaseName{panduitPduIndex="1",panduitPduPhaseIndex="1",panduitPduPhaseName="Phase L1-N"} 1
+panduitPduPhaseName{panduitPduIndex="1",panduitPduPhaseIndex="2",panduitPduPhaseName="Phase L2-N"} 1
+panduitPduPhaseName{panduitPduIndex="1",panduitPduPhaseIndex="3",panduitPduPhaseName="Phase L3-N"} 1
+panduitPduPhaseCurrentRating{panduitPduIndex="1",panduitPduPhaseIndex="1"} 2400
+panduitPduPhaseCurrentRating{panduitPduIndex="1",panduitPduPhaseIndex="2"} 2400
+panduitPduPhaseCurrentRating{panduitPduIndex="1",panduitPduPhaseIndex="3"} 2400
+panduitPduGroupName{panduitPduGroupIndex="1",panduitPduGroupName="B1",panduitPduIndex="1"} 1
+panduitPduGroupName{panduitPduGroupIndex="2",panduitPduGroupName="B2",panduitPduIndex="1"} 1
+panduitPduGroupName{panduitPduGroupIndex="3",panduitPduGroupName="B3",panduitPduIndex="1"} 1
+panduitPduGroupName{panduitPduGroupIndex="4",panduitPduGroupName="B4",panduitPduIndex="1"} 1
+panduitPduGroupName{panduitPduGroupIndex="5",panduitPduGroupName="B5",panduitPduIndex="1"} 1
+panduitPduGroupName{panduitPduGroupIndex="6",panduitPduGroupName="B6",panduitPduIndex="1"} 1
+panduitPduGroupType{panduitPduGroupIndex="1",panduitPduIndex="1"} 2
+panduitPduGroupType{panduitPduGroupIndex="2",panduitPduIndex="1"} 2
+panduitPduGroupType{panduitPduGroupIndex="3",panduitPduIndex="1"} 2
+panduitPduGroupType{panduitPduGroupIndex="4",panduitPduIndex="1"} 2
+panduitPduGroupType{panduitPduGroupIndex="5",panduitPduIndex="1"} 2
+panduitPduGroupType{panduitPduGroupIndex="6",panduitPduIndex="1"} 2
+panduitPduGroupBreakerRating{panduitPduGroupIndex="1",panduitPduIndex="1"} 2000
+panduitPduGroupBreakerRating{panduitPduGroupIndex="2",panduitPduIndex="1"} 2000
+panduitPduGroupBreakerRating{panduitPduGroupIndex="3",panduitPduIndex="1"} 2000
+panduitPduGroupBreakerRating{panduitPduGroupIndex="4",panduitPduIndex="1"} 2000
+panduitPduGroupBreakerRating{panduitPduGroupIndex="5",panduitPduIndex="1"} 2000
+panduitPduGroupBreakerRating{panduitPduGroupIndex="6",panduitPduIndex="1"} 2000
+panduitPduGroupPhaseNumber{panduitPduGroupIndex="1",panduitPduIndex="1"} 1
+panduitPduGroupPhaseNumber{panduitPduGroupIndex="2",panduitPduIndex="1"} 2
+panduitPduGroupPhaseNumber{panduitPduGroupIndex="3",panduitPduIndex="1"} 3
+panduitPduGroupPhaseNumber{panduitPduGroupIndex="4",panduitPduIndex="1"} 1
+panduitPduGroupPhaseNumber{panduitPduGroupIndex="5",panduitPduIndex="1"} 2
+panduitPduGroupPhaseNumber{panduitPduGroupIndex="6",panduitPduIndex="1"} 3
+panduitPduGroupOutletCount{panduitPduGroupIndex="1",panduitPduIndex="1"} 6
+panduitPduGroupOutletCount{panduitPduGroupIndex="2",panduitPduIndex="1"} 6
+panduitPduGroupOutletCount{panduitPduGroupIndex="3",panduitPduIndex="1"} 6
+panduitPduGroupOutletCount{panduitPduGroupIndex="4",panduitPduIndex="1"} 8
+panduitPduGroupOutletCount{panduitPduGroupIndex="5",panduitPduIndex="1"} 8
+panduitPduGroupOutletCount{panduitPduGroupIndex="6",panduitPduIndex="1"} 8
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="1",panduitPduOutletName="OUTLET 1"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="2",panduitPduOutletName="OUTLET 2"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="3",panduitPduOutletName="OUTLET 3"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="4",panduitPduOutletName="OUTLET 4"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="5",panduitPduOutletName="OUTLET 5"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="6",panduitPduOutletName="OUTLET 6"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="7",panduitPduOutletName="OUTLET 7"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="8",panduitPduOutletName="OUTLET 8"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="9",panduitPduOutletName="OUTLET 9"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="10",panduitPduOutletName="OUTLET 10"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="11",panduitPduOutletName="OUTLET 11"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="12",panduitPduOutletName="OUTLET 12"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="13",panduitPduOutletName="OUTLET 13"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="14",panduitPduOutletName="OUTLET 14"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="15",panduitPduOutletName="OUTLET 15"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="16",panduitPduOutletName="OUTLET 16"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="17",panduitPduOutletName="OUTLET 17"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="18",panduitPduOutletName="OUTLET 18"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="19",panduitPduOutletName="OUTLET 19"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="20",panduitPduOutletName="OUTLET 20"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="21",panduitPduOutletName="OUTLET 21"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="22",panduitPduOutletName="OUTLET 22"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="23",panduitPduOutletName="OUTLET 23"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="24",panduitPduOutletName="OUTLET 24"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="25",panduitPduOutletName="OUTLET 25"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="26",panduitPduOutletName="OUTLET 26"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="27",panduitPduOutletName="OUTLET 27"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="28",panduitPduOutletName="OUTLET 28"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="29",panduitPduOutletName="OUTLET 29"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="30",panduitPduOutletName="OUTLET 30"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="31",panduitPduOutletName="OUTLET 31"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="32",panduitPduOutletName="OUTLET 32"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="33",panduitPduOutletName="OUTLET 33"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="34",panduitPduOutletName="OUTLET 34"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="35",panduitPduOutletName="OUTLET 35"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="36",panduitPduOutletName="OUTLET 36"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="37",panduitPduOutletName="OUTLET 37"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="38",panduitPduOutletName="OUTLET 38"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="39",panduitPduOutletName="OUTLET 39"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="40",panduitPduOutletName="OUTLET 40"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="41",panduitPduOutletName="OUTLET 41"} 1
+panduitPduOutletName{panduitPduIndex="1",panduitPduOutletIndex="42",panduitPduOutletName="OUTLET 42"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="1"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="2"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="3"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="4"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="5"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="6"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="7"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="8"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="9"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="10"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="11"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="12"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="13"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="14"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="15"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="16"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="17"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="18"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="19"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="20"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="21"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="22"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="23"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="24"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="25"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="26"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="27"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="28"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="29"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="30"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="31"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="32"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="33"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="34"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="35"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="36"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="37"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="38"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="39"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="40"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="41"} 1
+panduitPduOutletControllable{panduitPduIndex="1",panduitPduOutletIndex="42"} 1
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="1"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="2"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="3"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="4"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="5"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="6"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="7"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="8"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="9"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="10"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="11"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="12"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="13"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="14"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="15"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="16"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="17"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="18"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="19"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="20"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="21"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="22"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="23"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="24"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="25"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="26"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="27"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="28"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="29"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="30"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="31"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="32"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="33"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="34"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="35"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="36"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="37"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="38"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="39"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="40"} 4
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="41"} 3
+panduitPduOutletType{panduitPduIndex="1",panduitPduOutletIndex="42"} 4
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="1"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="2"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="3"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="4"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="5"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="6"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="7"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="8"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="9"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="10"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="11"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="12"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="13"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="14"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="15"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="16"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="17"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="18"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="19"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="20"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="21"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="22"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="23"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="24"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="25"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="26"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="27"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="28"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="29"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="30"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="31"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="32"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="33"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="34"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="35"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="36"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="37"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="38"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="39"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="40"} 1600
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="41"} 1000
+panduitPduOutletCurrentRating{panduitPduIndex="1",panduitPduOutletIndex="42"} 1600
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="1"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="2"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="3"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="4"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="5"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="6"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="7"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="8"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="9"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="10"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="11"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="12"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="13"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="14"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="15"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="16"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="17"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="18"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="19"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="20"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="21"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="22"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="23"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="24"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="25"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="26"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="27"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="28"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="29"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="30"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="31"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="32"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="33"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="34"} 1
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="35"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="36"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="37"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="38"} 2
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="39"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="40"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="41"} 3
+panduitPduOutletPhaseNumber{panduitPduIndex="1",panduitPduOutletIndex="42"} 3
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="1"} 1
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="2"} 1
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="3"} 1
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="4"} 1
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="5"} 1
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="6"} 1
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="7"} 2
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="8"} 2
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="9"} 2
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="10"} 2
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="11"} 2
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="12"} 2
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="13"} 3
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="14"} 3
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="15"} 3
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="16"} 3
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="17"} 3
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="18"} 3
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="19"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="20"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="21"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="22"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="23"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="24"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="25"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="26"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="27"} 6
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="28"} 6
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="29"} 6
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="30"} 6
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="31"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="32"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="33"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="34"} 4
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="35"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="36"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="37"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="38"} 5
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="39"} 6
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="40"} 6
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="41"} 6
+panduitPduOutletGroupNumber{panduitPduIndex="1",panduitPduOutletIndex="42"} 6

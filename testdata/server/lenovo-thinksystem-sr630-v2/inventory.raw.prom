@@ -1,0 +1,458 @@
+# HELP mibpool_request_duration_seconds End-to-end /snmp request duration including discovery and normalization.
+# TYPE mibpool_request_duration_seconds gauge
+mibpool_request_duration_seconds{module="inventory",snmp_module="lenovo_inventory",vendor="lenovo"} 0.935328467
+# TYPE componentLevelVpdFruName gauge
+componentLevelVpdFruName{componentLevelVpdFruName="CPU 1",componentLevelVpdIndex="1"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="CPU 2",componentLevelVpdIndex="2"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="DIMM_19",componentLevelVpdIndex="21"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="DIMM_3",componentLevelVpdIndex="5"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="HDD BP 1",componentLevelVpdIndex="40"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="M2 Card",componentLevelVpdIndex="37"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="PCIe Riser 1",componentLevelVpdIndex="38"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="PCIe Riser 2",componentLevelVpdIndex="39"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="PSU_1",componentLevelVpdIndex="43"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="PSU_2",componentLevelVpdIndex="44"} 1
+componentLevelVpdFruName{componentLevelVpdFruName="System Board",componentLevelVpdIndex="45"} 1
+# TYPE componentLevelVpdFruNumber gauge
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="",componentLevelVpdIndex="1"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="",componentLevelVpdIndex="2"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="",componentLevelVpdIndex="21"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="",componentLevelVpdIndex="5"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="01PE604",componentLevelVpdIndex="37"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="02YE080",componentLevelVpdIndex="40"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="02YE107",componentLevelVpdIndex="38"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="02YE108",componentLevelVpdIndex="39"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="03GY115",componentLevelVpdIndex="45"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="03KK305",componentLevelVpdIndex="43"} 1
+componentLevelVpdFruNumber{componentLevelVpdFruNumber="03KK305",componentLevelVpdIndex="44"} 1
+# TYPE componentLevelVpdIndex gauge
+componentLevelVpdIndex{componentLevelVpdIndex="1"} 1
+componentLevelVpdIndex{componentLevelVpdIndex="2"} 2
+componentLevelVpdIndex{componentLevelVpdIndex="21"} 21
+componentLevelVpdIndex{componentLevelVpdIndex="37"} 37
+componentLevelVpdIndex{componentLevelVpdIndex="38"} 38
+componentLevelVpdIndex{componentLevelVpdIndex="39"} 39
+componentLevelVpdIndex{componentLevelVpdIndex="40"} 40
+componentLevelVpdIndex{componentLevelVpdIndex="43"} 43
+componentLevelVpdIndex{componentLevelVpdIndex="44"} 44
+componentLevelVpdIndex{componentLevelVpdIndex="45"} 45
+componentLevelVpdIndex{componentLevelVpdIndex="5"} 5
+# TYPE componentLevelVpdManufacturingId gauge
+componentLevelVpdManufacturingId{componentLevelVpdIndex="1",componentLevelVpdManufacturingId="Intel(R) Corporation"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="2",componentLevelVpdManufacturingId="Intel(R) Corporation"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="21",componentLevelVpdManufacturingId="SK Hynix"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="37",componentLevelVpdManufacturingId="LENOVO"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="38",componentLevelVpdManufacturingId="LNVO"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="39",componentLevelVpdManufacturingId="LNVO"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="40",componentLevelVpdManufacturingId="LNVO"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="43",componentLevelVpdManufacturingId="ARTE"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="44",componentLevelVpdManufacturingId="ARTE"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="45",componentLevelVpdManufacturingId="LNVO"} 1
+componentLevelVpdManufacturingId{componentLevelVpdIndex="5",componentLevelVpdManufacturingId="SK Hynix"} 1
+# TYPE componentLevelVpdSerialNumber gauge
+componentLevelVpdSerialNumber{componentLevelVpdIndex="1",componentLevelVpdSerialNumber=""} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="2",componentLevelVpdSerialNumber=""} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="21",componentLevelVpdSerialNumber="DUMMY-SN-0141"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="37",componentLevelVpdSerialNumber="DUMMY-SN-0136"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="38",componentLevelVpdSerialNumber="DUMMY-SN-0138"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="39",componentLevelVpdSerialNumber="DUMMY-SN-0139"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="40",componentLevelVpdSerialNumber="DUMMY-SN-0137"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="43",componentLevelVpdSerialNumber="DUMMY-SN-0143"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="44",componentLevelVpdSerialNumber="DUMMY-SN-0144"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="45",componentLevelVpdSerialNumber="DUMMY-SN-0140"} 1
+componentLevelVpdSerialNumber{componentLevelVpdIndex="5",componentLevelVpdSerialNumber="DUMMY-SN-0142"} 1
+# TYPE cpuVpdCores gauge
+cpuVpdCores{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1"} 36
+cpuVpdCores{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2"} 36
+# TYPE cpuVpdCpuModel gauge
+cpuVpdCpuModel{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1"} 1
+cpuVpdCpuModel{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2"} 1
+# TYPE cpuVpdDataWidth gauge
+cpuVpdDataWidth{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1"} 64
+cpuVpdDataWidth{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2"} 64
+# TYPE cpuVpdDescription gauge
+cpuVpdDescription{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdDescription="CPU 1",cpuVpdIndex="1"} 1
+cpuVpdDescription{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdDescription="CPU 2",cpuVpdIndex="2"} 1
+# TYPE cpuVpdFamily gauge
+cpuVpdFamily{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdFamily="Intel Xeon",cpuVpdIndex="1"} 1
+cpuVpdFamily{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdFamily="Intel Xeon",cpuVpdIndex="2"} 1
+# TYPE cpuVpdHealthStatus gauge
+cpuVpdHealthStatus{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdHealthStatus="Normal",cpuVpdIndex="1"} 1
+cpuVpdHealthStatus{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdHealthStatus="Normal",cpuVpdIndex="2"} 1
+# TYPE cpuVpdIdentifier gauge
+cpuVpdIdentifier{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIdentifier="3130 3931 3735 3430 ",cpuVpdIndex="1"} 1
+cpuVpdIdentifier{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIdentifier="3130 3931 3735 3430 ",cpuVpdIndex="2"} 1
+# TYPE cpuVpdIndex gauge
+cpuVpdIndex{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1"} 1
+cpuVpdIndex{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2"} 2
+# TYPE cpuVpdSpeed gauge
+cpuVpdSpeed{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1"} 3500
+cpuVpdSpeed{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2"} 3500
+# TYPE cpuVpdThreads gauge
+cpuVpdThreads{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1"} 72
+cpuVpdThreads{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2"} 72
+# TYPE cpuVpdType gauge
+cpuVpdType{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1",cpuVpdType="CENTRAL"} 1
+cpuVpdType{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2",cpuVpdType="CENTRAL"} 1
+# TYPE cpuVpdVoltage gauge
+cpuVpdVoltage{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="1"} 2
+cpuVpdVoltage{cpuVpdCpuModel="Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz",cpuVpdIndex="2"} 2
+# TYPE diskFruName gauge
+diskFruName{diskFruName="Drive 0",diskIndex="0"} 1
+diskFruName{diskFruName="Drive 1",diskIndex="1"} 1
+diskFruName{diskFruName="Drive 2",diskIndex="2"} 1
+diskFruName{diskFruName="Drive 3",diskIndex="3"} 1
+diskFruName{diskFruName="M2 Drive 0",diskIndex="14"} 1
+diskFruName{diskFruName="M2 Drive 1",diskIndex="15"} 1
+# TYPE diskHealthStatus gauge
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="0"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="1"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="14"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="15"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="2"} 1
+diskHealthStatus{diskHealthStatus="Normal",diskIndex="3"} 1
+# TYPE diskIndex gauge
+diskIndex{diskIndex="0"} 0
+diskIndex{diskIndex="1"} 1
+diskIndex{diskIndex="14"} 14
+diskIndex{diskIndex="15"} 15
+diskIndex{diskIndex="2"} 2
+diskIndex{diskIndex="3"} 3
+# TYPE ledColor gauge
+ledColor{ledColor="Blue",ledIndex="2"} 1
+ledColor{ledColor="Green",ledIndex="1"} 1
+ledColor{ledColor="Green",ledIndex="3"} 1
+ledColor{ledColor="Orange",ledIndex="10"} 1
+ledColor{ledColor="Orange",ledIndex="11"} 1
+ledColor{ledColor="Orange",ledIndex="12"} 1
+ledColor{ledColor="Orange",ledIndex="13"} 1
+ledColor{ledColor="Orange",ledIndex="14"} 1
+ledColor{ledColor="Orange",ledIndex="15"} 1
+ledColor{ledColor="Orange",ledIndex="16"} 1
+ledColor{ledColor="Orange",ledIndex="17"} 1
+ledColor{ledColor="Orange",ledIndex="18"} 1
+ledColor{ledColor="Orange",ledIndex="19"} 1
+ledColor{ledColor="Orange",ledIndex="20"} 1
+ledColor{ledColor="Orange",ledIndex="21"} 1
+ledColor{ledColor="Orange",ledIndex="22"} 1
+ledColor{ledColor="Orange",ledIndex="23"} 1
+ledColor{ledColor="Orange",ledIndex="24"} 1
+ledColor{ledColor="Orange",ledIndex="25"} 1
+ledColor{ledColor="Orange",ledIndex="26"} 1
+ledColor{ledColor="Orange",ledIndex="27"} 1
+ledColor{ledColor="Orange",ledIndex="28"} 1
+ledColor{ledColor="Orange",ledIndex="29"} 1
+ledColor{ledColor="Orange",ledIndex="30"} 1
+ledColor{ledColor="Orange",ledIndex="31"} 1
+ledColor{ledColor="Orange",ledIndex="32"} 1
+ledColor{ledColor="Orange",ledIndex="33"} 1
+ledColor{ledColor="Orange",ledIndex="34"} 1
+ledColor{ledColor="Orange",ledIndex="35"} 1
+ledColor{ledColor="Orange",ledIndex="36"} 1
+ledColor{ledColor="Orange",ledIndex="37"} 1
+ledColor{ledColor="Orange",ledIndex="38"} 1
+ledColor{ledColor="Orange",ledIndex="39"} 1
+ledColor{ledColor="Orange",ledIndex="4"} 1
+ledColor{ledColor="Orange",ledIndex="40"} 1
+ledColor{ledColor="Orange",ledIndex="41"} 1
+ledColor{ledColor="Orange",ledIndex="42"} 1
+ledColor{ledColor="Orange",ledIndex="43"} 1
+ledColor{ledColor="Orange",ledIndex="44"} 1
+ledColor{ledColor="Orange",ledIndex="5"} 1
+ledColor{ledColor="Orange",ledIndex="6"} 1
+ledColor{ledColor="Orange",ledIndex="7"} 1
+ledColor{ledColor="Orange",ledIndex="8"} 1
+ledColor{ledColor="Orange",ledIndex="9"} 1
+# TYPE ledIdentifier gauge
+ledIdentifier{ledIndex="1"} 783
+ledIdentifier{ledIndex="10"} 101
+ledIdentifier{ledIndex="11"} 102
+ledIdentifier{ledIndex="12"} 103
+ledIdentifier{ledIndex="13"} 104
+ledIdentifier{ledIndex="14"} 105
+ledIdentifier{ledIndex="15"} 106
+ledIdentifier{ledIndex="16"} 107
+ledIdentifier{ledIndex="17"} 108
+ledIdentifier{ledIndex="18"} 109
+ledIdentifier{ledIndex="19"} 110
+ledIdentifier{ledIndex="2"} 1
+ledIdentifier{ledIndex="20"} 111
+ledIdentifier{ledIndex="21"} 1296
+ledIdentifier{ledIndex="22"} 1297
+ledIdentifier{ledIndex="23"} 1298
+ledIdentifier{ledIndex="24"} 1299
+ledIdentifier{ledIndex="25"} 1300
+ledIdentifier{ledIndex="26"} 1301
+ledIdentifier{ledIndex="27"} 1302
+ledIdentifier{ledIndex="28"} 1303
+ledIdentifier{ledIndex="29"} 1304
+ledIdentifier{ledIndex="3"} 782
+ledIdentifier{ledIndex="30"} 1305
+ledIdentifier{ledIndex="31"} 1306
+ledIdentifier{ledIndex="32"} 1307
+ledIdentifier{ledIndex="33"} 1308
+ledIdentifier{ledIndex="34"} 1309
+ledIdentifier{ledIndex="35"} 1310
+ledIdentifier{ledIndex="36"} 1311
+ledIdentifier{ledIndex="37"} 80
+ledIdentifier{ledIndex="38"} 81
+ledIdentifier{ledIndex="39"} 82
+ledIdentifier{ledIndex="4"} 0
+ledIdentifier{ledIndex="40"} 83
+ledIdentifier{ledIndex="41"} 84
+ledIdentifier{ledIndex="42"} 85
+ledIdentifier{ledIndex="43"} 86
+ledIdentifier{ledIndex="44"} 87
+ledIdentifier{ledIndex="5"} 96
+ledIdentifier{ledIndex="6"} 97
+ledIdentifier{ledIndex="7"} 98
+ledIdentifier{ledIndex="8"} 99
+ledIdentifier{ledIndex="9"} 100
+# TYPE ledIndex gauge
+ledIndex{ledIndex="1"} 1
+ledIndex{ledIndex="10"} 10
+ledIndex{ledIndex="11"} 11
+ledIndex{ledIndex="12"} 12
+ledIndex{ledIndex="13"} 13
+ledIndex{ledIndex="14"} 14
+ledIndex{ledIndex="15"} 15
+ledIndex{ledIndex="16"} 16
+ledIndex{ledIndex="17"} 17
+ledIndex{ledIndex="18"} 18
+ledIndex{ledIndex="19"} 19
+ledIndex{ledIndex="2"} 2
+ledIndex{ledIndex="20"} 20
+ledIndex{ledIndex="21"} 21
+ledIndex{ledIndex="22"} 22
+ledIndex{ledIndex="23"} 23
+ledIndex{ledIndex="24"} 24
+ledIndex{ledIndex="25"} 25
+ledIndex{ledIndex="26"} 26
+ledIndex{ledIndex="27"} 27
+ledIndex{ledIndex="28"} 28
+ledIndex{ledIndex="29"} 29
+ledIndex{ledIndex="3"} 3
+ledIndex{ledIndex="30"} 30
+ledIndex{ledIndex="31"} 31
+ledIndex{ledIndex="32"} 32
+ledIndex{ledIndex="33"} 33
+ledIndex{ledIndex="34"} 34
+ledIndex{ledIndex="35"} 35
+ledIndex{ledIndex="36"} 36
+ledIndex{ledIndex="37"} 37
+ledIndex{ledIndex="38"} 38
+ledIndex{ledIndex="39"} 39
+ledIndex{ledIndex="4"} 4
+ledIndex{ledIndex="40"} 40
+ledIndex{ledIndex="41"} 41
+ledIndex{ledIndex="42"} 42
+ledIndex{ledIndex="43"} 43
+ledIndex{ledIndex="44"} 44
+ledIndex{ledIndex="5"} 5
+ledIndex{ledIndex="6"} 6
+ledIndex{ledIndex="7"} 7
+ledIndex{ledIndex="8"} 8
+ledIndex{ledIndex="9"} 9
+# TYPE ledLabel gauge
+ledLabel{ledIndex="1",ledLabel="BMC Heartbeat"} 1
+ledLabel{ledIndex="10",ledLabel="DIMM 6"} 1
+ledLabel{ledIndex="11",ledLabel="DIMM 7"} 1
+ledLabel{ledIndex="12",ledLabel="DIMM 8"} 1
+ledLabel{ledIndex="13",ledLabel="DIMM 9"} 1
+ledLabel{ledIndex="14",ledLabel="DIMM 10"} 1
+ledLabel{ledIndex="15",ledLabel="DIMM 11"} 1
+ledLabel{ledIndex="16",ledLabel="DIMM 12"} 1
+ledLabel{ledIndex="17",ledLabel="DIMM 13"} 1
+ledLabel{ledIndex="18",ledLabel="DIMM 14"} 1
+ledLabel{ledIndex="19",ledLabel="DIMM 15"} 1
+ledLabel{ledIndex="2",ledLabel="Identify"} 1
+ledLabel{ledIndex="20",ledLabel="DIMM 16"} 1
+ledLabel{ledIndex="21",ledLabel="DIMM 17"} 1
+ledLabel{ledIndex="22",ledLabel="DIMM 18"} 1
+ledLabel{ledIndex="23",ledLabel="DIMM 19"} 1
+ledLabel{ledIndex="24",ledLabel="DIMM 20"} 1
+ledLabel{ledIndex="25",ledLabel="DIMM 21"} 1
+ledLabel{ledIndex="26",ledLabel="DIMM 22"} 1
+ledLabel{ledIndex="27",ledLabel="DIMM 23"} 1
+ledLabel{ledIndex="28",ledLabel="DIMM 24"} 1
+ledLabel{ledIndex="29",ledLabel="DIMM 25"} 1
+ledLabel{ledIndex="3",ledLabel="Power"} 1
+ledLabel{ledIndex="30",ledLabel="DIMM 26"} 1
+ledLabel{ledIndex="31",ledLabel="DIMM 27"} 1
+ledLabel{ledIndex="32",ledLabel="DIMM 28"} 1
+ledLabel{ledIndex="33",ledLabel="DIMM 29"} 1
+ledLabel{ledIndex="34",ledLabel="DIMM 30"} 1
+ledLabel{ledIndex="35",ledLabel="DIMM 31"} 1
+ledLabel{ledIndex="36",ledLabel="DIMM 32"} 1
+ledLabel{ledIndex="37",ledLabel="Fan Module 1"} 1
+ledLabel{ledIndex="38",ledLabel="Fan Module 2"} 1
+ledLabel{ledIndex="39",ledLabel="Fan Module 3"} 1
+ledLabel{ledIndex="4",ledLabel="Fault"} 1
+ledLabel{ledIndex="40",ledLabel="Fan Module 4"} 1
+ledLabel{ledIndex="41",ledLabel="Fan Module 5"} 1
+ledLabel{ledIndex="42",ledLabel="Fan Module 6"} 1
+ledLabel{ledIndex="43",ledLabel="Fan Module 7"} 1
+ledLabel{ledIndex="44",ledLabel="Fan Module 8"} 1
+ledLabel{ledIndex="5",ledLabel="DIMM 1"} 1
+ledLabel{ledIndex="6",ledLabel="DIMM 2"} 1
+ledLabel{ledIndex="7",ledLabel="DIMM 3"} 1
+ledLabel{ledIndex="8",ledLabel="DIMM 4"} 1
+ledLabel{ledIndex="9",ledLabel="DIMM 5"} 1
+# TYPE ledState gauge
+ledState{ledIndex="1"} 2
+ledState{ledIndex="10"} 0
+ledState{ledIndex="11"} 0
+ledState{ledIndex="12"} 0
+ledState{ledIndex="13"} 0
+ledState{ledIndex="14"} 0
+ledState{ledIndex="15"} 0
+ledState{ledIndex="16"} 0
+ledState{ledIndex="17"} 0
+ledState{ledIndex="18"} 0
+ledState{ledIndex="19"} 0
+ledState{ledIndex="2"} 0
+ledState{ledIndex="20"} 0
+ledState{ledIndex="21"} 0
+ledState{ledIndex="22"} 0
+ledState{ledIndex="23"} 0
+ledState{ledIndex="24"} 0
+ledState{ledIndex="25"} 0
+ledState{ledIndex="26"} 0
+ledState{ledIndex="27"} 0
+ledState{ledIndex="28"} 0
+ledState{ledIndex="29"} 0
+ledState{ledIndex="3"} 1
+ledState{ledIndex="30"} 0
+ledState{ledIndex="31"} 0
+ledState{ledIndex="32"} 0
+ledState{ledIndex="33"} 0
+ledState{ledIndex="34"} 0
+ledState{ledIndex="35"} 0
+ledState{ledIndex="36"} 0
+ledState{ledIndex="37"} 0
+ledState{ledIndex="38"} 0
+ledState{ledIndex="39"} 0
+ledState{ledIndex="4"} 0
+ledState{ledIndex="40"} 0
+ledState{ledIndex="41"} 0
+ledState{ledIndex="42"} 0
+ledState{ledIndex="43"} 0
+ledState{ledIndex="44"} 0
+ledState{ledIndex="5"} 0
+ledState{ledIndex="6"} 0
+ledState{ledIndex="7"} 0
+ledState{ledIndex="8"} 0
+ledState{ledIndex="9"} 0
+# TYPE machineLevelProductName gauge
+machineLevelProductName{machineLevelProductName="ThinkSystem SR630 V2"} 1
+# TYPE machineLevelSerialNumber gauge
+machineLevelSerialNumber{machineLevelSerialNumber="DUMMY-SN-0145"} 1
+# TYPE machineLevelUUID gauge
+machineLevelUUID{machineLevelUUID="00000000000040008000000000000004"} 1
+# TYPE machineLevelVpdMachineModel gauge
+machineLevelVpdMachineModel{machineLevelVpdMachineModel="CTO1WW"} 1
+# TYPE machineLevelVpdMachineType gauge
+machineLevelVpdMachineType{machineLevelVpdMachineType="7Z71"} 1
+# TYPE memoryConfigSpeed gauge
+memoryConfigSpeed{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 3200
+memoryConfigSpeed{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 3200
+# TYPE memoryHealthStatus gauge
+memoryHealthStatus{memoryHealthStatus="Normal",memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 1
+memoryHealthStatus{memoryHealthStatus="Normal",memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 1
+# TYPE memoryLenovoPartNumber gauge
+memoryLenovoPartNumber{memoryLenovoPartNumber="02JK971",memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 1
+memoryLenovoPartNumber{memoryLenovoPartNumber="02JK971",memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 1
+# TYPE memoryRatedSpeed gauge
+memoryRatedSpeed{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 3200
+memoryRatedSpeed{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 3200
+# TYPE memoryVpdAEPFlag gauge
+memoryVpdAEPFlag{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 0
+memoryVpdAEPFlag{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 0
+# TYPE memoryVpdDescription gauge
+memoryVpdDescription{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 1
+memoryVpdDescription{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 1
+# TYPE memoryVpdFRUSerialNumber gauge
+memoryVpdFRUSerialNumber{memoryVpdDescription="DIMM_19",memoryVpdFRUSerialNumber="DUMMY-SN-0141",memoryVpdIndex="2"} 1
+memoryVpdFRUSerialNumber{memoryVpdDescription="DIMM_3",memoryVpdFRUSerialNumber="DUMMY-SN-0142",memoryVpdIndex="1"} 1
+# TYPE memoryVpdIndex gauge
+memoryVpdIndex{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 2
+memoryVpdIndex{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 1
+# TYPE memoryVpdManufactureDate gauge
+memoryVpdManufactureDate{memoryVpdDescription="DIMM_19",memoryVpdIndex="2",memoryVpdManufactureDate="0522"} 1
+memoryVpdManufactureDate{memoryVpdDescription="DIMM_3",memoryVpdIndex="1",memoryVpdManufactureDate="0522"} 1
+# TYPE memoryVpdPartNumber gauge
+memoryVpdPartNumber{memoryVpdDescription="DIMM_19",memoryVpdIndex="2",memoryVpdPartNumber="HMAA8GR7CJR4N-XN    "} 1
+memoryVpdPartNumber{memoryVpdDescription="DIMM_3",memoryVpdIndex="1",memoryVpdPartNumber="HMAA8GR7CJR4N-XN    "} 1
+# TYPE memoryVpdSize gauge
+memoryVpdSize{memoryVpdDescription="DIMM_19",memoryVpdIndex="2"} 64
+memoryVpdSize{memoryVpdDescription="DIMM_3",memoryVpdIndex="1"} 64
+# TYPE memoryVpdType gauge
+memoryVpdType{memoryVpdDescription="DIMM_19",memoryVpdIndex="2",memoryVpdType="DDR4"} 1
+memoryVpdType{memoryVpdDescription="DIMM_3",memoryVpdIndex="1",memoryVpdType="DDR4"} 1
+# TYPE powerFRUNumber gauge
+powerFRUNumber{powerFRUNumber="03KK305",powerFruName="PSU 1",powerIndex="1"} 1
+powerFRUNumber{powerFRUNumber="03KK305",powerFruName="PSU 2",powerIndex="2"} 1
+# TYPE powerFRUSerialNumber gauge
+powerFRUSerialNumber{powerFRUSerialNumber="DUMMY-SN-0143",powerFruName="PSU 1",powerIndex="1"} 1
+powerFRUSerialNumber{powerFRUSerialNumber="DUMMY-SN-0144",powerFruName="PSU 2",powerIndex="2"} 1
+# TYPE powerFruName gauge
+powerFruName{powerFruName="PSU 1",powerIndex="1"} 1
+powerFruName{powerFruName="PSU 2",powerIndex="2"} 1
+# TYPE powerHealthStatus gauge
+powerHealthStatus{powerFruName="PSU 1",powerHealthStatus="Normal",powerIndex="1"} 1
+powerHealthStatus{powerFruName="PSU 2",powerHealthStatus="Normal",powerIndex="2"} 1
+# TYPE powerIndex gauge
+powerIndex{powerFruName="PSU 1",powerIndex="1"} 1
+powerIndex{powerFruName="PSU 2",powerIndex="2"} 2
+# TYPE powerPartNumber gauge
+powerPartNumber{powerFruName="PSU 1",powerIndex="1",powerPartNumber="SP57B07048"} 1
+powerPartNumber{powerFruName="PSU 2",powerIndex="2",powerPartNumber="SP57B07048"} 1
+# HELP snmp_scrape_duration_seconds Total SNMP time scrape took (walk and processing).
+# TYPE snmp_scrape_duration_seconds gauge
+snmp_scrape_duration_seconds{module="lenovo_inventory"} 0.931466375
+# HELP snmp_scrape_packets_retried Packets retried for get, bulkget, and walk.
+# TYPE snmp_scrape_packets_retried gauge
+snmp_scrape_packets_retried{module="lenovo_inventory"} 0
+# HELP snmp_scrape_packets_sent Packets sent for get, bulkget, and walk; including retries.
+# TYPE snmp_scrape_packets_sent gauge
+snmp_scrape_packets_sent{module="lenovo_inventory"} 20
+# HELP snmp_scrape_pdus_returned PDUs returned from get, bulkget, and walk.
+# TYPE snmp_scrape_pdus_returned gauge
+snmp_scrape_pdus_returned{module="lenovo_inventory"} 386
+# HELP snmp_scrape_walk_duration_seconds Time SNMP walk/bulkwalk took.
+# TYPE snmp_scrape_walk_duration_seconds gauge
+snmp_scrape_walk_duration_seconds{module="lenovo_inventory"} 0.927792668
+# TYPE xccVpdIndex gauge
+xccVpdIndex{xccVpdIndex="1"} 1
+xccVpdIndex{xccVpdIndex="2"} 2
+xccVpdIndex{xccVpdIndex="3"} 3
+xccVpdIndex{xccVpdIndex="4"} 4
+xccVpdIndex{xccVpdIndex="5"} 5
+xccVpdIndex{xccVpdIndex="6"} 6
+xccVpdIndex{xccVpdIndex="7"} 7
+# TYPE xccVpdReleaseDate gauge
+xccVpdReleaseDate{xccVpdIndex="1",xccVpdReleaseDate="2023-03-24"} 1
+xccVpdReleaseDate{xccVpdIndex="2",xccVpdReleaseDate="2023-03-24"} 1
+xccVpdReleaseDate{xccVpdIndex="3",xccVpdReleaseDate="2022-11-21"} 1
+xccVpdReleaseDate{xccVpdIndex="4",xccVpdReleaseDate="2023-02-07"} 1
+xccVpdReleaseDate{xccVpdIndex="5",xccVpdReleaseDate="2022-09-22"} 1
+xccVpdReleaseDate{xccVpdIndex="6",xccVpdReleaseDate="2022-09-20"} 1
+xccVpdReleaseDate{xccVpdIndex="7",xccVpdReleaseDate="2022-09-20"} 1
+# TYPE xccVpdType gauge
+xccVpdType{xccVpdIndex="1",xccVpdType="BMC(Active)"} 1
+xccVpdType{xccVpdIndex="2",xccVpdType="BMC(Primary)"} 1
+xccVpdType{xccVpdIndex="3",xccVpdType="BMC(Backup)"} 1
+xccVpdType{xccVpdIndex="4",xccVpdType="UEFI"} 1
+xccVpdType{xccVpdIndex="5",xccVpdType="LXPM"} 1
+xccVpdType{xccVpdIndex="6",xccVpdType="LXPM Windows Drivers"} 1
+xccVpdType{xccVpdIndex="7",xccVpdType="LXPM Linux Drivers"} 1
+# TYPE xccVpdVersionString gauge
+xccVpdVersionString{xccVpdIndex="1",xccVpdVersionString="AFBT30P 2.93"} 1
+xccVpdVersionString{xccVpdIndex="2",xccVpdVersionString="AFBT30P 2.93"} 1
+xccVpdVersionString{xccVpdIndex="3",xccVpdVersionString="AFBT24X 2.24"} 1
+xccVpdVersionString{xccVpdIndex="4",xccVpdVersionString="AFE122G 1.50"} 1
+xccVpdVersionString{xccVpdIndex="5",xccVpdVersionString="XWL116G 3.19"} 1
+xccVpdVersionString{xccVpdIndex="6",xccVpdVersionString="XWL316C 3.19"} 1
+xccVpdVersionString{xccVpdIndex="7",xccVpdVersionString="XWL216D 3.19"} 1
+# TYPE fuelGaugeTotalPowerAvailable gauge
+fuelGaugeTotalPowerAvailable 2160

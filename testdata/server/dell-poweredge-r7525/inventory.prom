@@ -1,0 +1,159 @@
+# HELP snmp_server_bios_info System BIOS/UEFI firmware inventory. Info metric (value always 1). Labels version, release_date, and manufacturer describe the installed BIOS image.
+# TYPE snmp_server_bios_info gauge
+snmp_server_bios_info{manufacturer="Dell Inc.",release_date="12/17/2023",version="2.14.1"} 1
+# HELP snmp_server_bmc_info Baseboard Management Controller (iDRAC/iLO/XCC) identity. Info metric (value always 1). Label firmware_version is the BMC firmware version string.
+# TYPE snmp_server_bmc_info gauge
+snmp_server_bmc_info{firmware_version="7.10.30.00"} 1
+# HELP snmp_server_chassis_info Physical chassis inventory for the server enclosure. Info metric (value always 1). Labels include name, manufacturer, model, service_tag, and asset_tag when available.
+# TYPE snmp_server_chassis_info gauge
+snmp_server_chassis_info{manufacturer="Dell Inc.",model="PowerEdge R7525",name="Main System Chassis",service_tag="DUMMY-TAG-0003"} 1
+# HELP snmp_server_drive_info Physical storage drive inventory (HDD/SSD/NVMe as exposed by the BMC). Info metric (value always 1). Labels id/name/fqdd identify the drive; capacity_bytes is size as a label string; media_type distinguishes media class when available.
+# TYPE snmp_server_drive_info gauge
+snmp_server_drive_info{capacity_bytes="480103104512",fqdd="Disk.Direct.0-0:AHCI.Slot.5-1",id="1",media_type="3",model="SSDSCKKB480GZR",name="SSD 0",serial_number="DUMMY-SN-0047"} 1
+snmp_server_drive_info{capacity_bytes="480103104512",fqdd="Disk.Direct.1-1:AHCI.Slot.5-1",id="2",media_type="3",model="SSDSCKKB480GZR",name="SSD 1",serial_number="DUMMY-SN-0048"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.0:Enclosure.Internal.0-1",id="3",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 0 in Bay 1",serial_number="DUMMY-SN-0049"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.12:Enclosure.Internal.0-2",id="11",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 12 in Bay 2",serial_number="DUMMY-SN-0050"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.13:Enclosure.Internal.0-2",id="12",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 13 in Bay 2",serial_number="DUMMY-SN-0051"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.14:Enclosure.Internal.0-2",id="13",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 14 in Bay 2",serial_number="DUMMY-SN-0052"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.15:Enclosure.Internal.0-2",id="14",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 15 in Bay 2",serial_number="DUMMY-SN-0053"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.16:Enclosure.Internal.0-2",id="15",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 16 in Bay 2",serial_number="DUMMY-SN-0054"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.17:Enclosure.Internal.0-2",id="16",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 17 in Bay 2",serial_number="DUMMY-SN-0055"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.18:Enclosure.Internal.0-2",id="17",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 18 in Bay 2",serial_number="DUMMY-SN-0056"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.19:Enclosure.Internal.0-2",id="18",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 19 in Bay 2",serial_number="DUMMY-SN-0057"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.1:Enclosure.Internal.0-1",id="4",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 1 in Bay 1",serial_number="DUMMY-SN-0058"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.2:Enclosure.Internal.0-1",id="5",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 2 in Bay 1",serial_number="DUMMY-SN-0059"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.3:Enclosure.Internal.0-1",id="6",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 3 in Bay 1",serial_number="DUMMY-SN-0060"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.4:Enclosure.Internal.0-1",id="7",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 4 in Bay 1",serial_number="DUMMY-SN-0061"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.5:Enclosure.Internal.0-1",id="8",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 5 in Bay 1",serial_number="DUMMY-SN-0062"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.6:Enclosure.Internal.0-1",id="9",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 6 in Bay 1",serial_number="DUMMY-SN-0063"} 1
+snmp_server_drive_info{capacity_bytes="7681500774400",fqdd="Disk.Bay.7:Enclosure.Internal.0-1",id="10",media_type="3",model="WUS5EA176ESP5E3                        ",name="PCIe SSD in Slot 7 in Bay 1",serial_number="DUMMY-SN-0064"} 1
+# HELP snmp_server_enclosure_info Internal storage backplane / drive enclosure inventory (Dell and similar). Info metric (value always 1). Labels id/name identify the backplane; firmware_version and drive_count (label string) when present.
+# TYPE snmp_server_enclosure_info gauge
+snmp_server_enclosure_info{drive_count="0",firmware_version="7.03",id="1",name="PCIe SSD Backplane 1"} 1
+snmp_server_enclosure_info{drive_count="0",firmware_version="7.03",id="2",name="PCIe SSD Backplane 2"} 1
+# HELP snmp_server_firmware_info Installed firmware inventory for BMC-managed components (BIOS, NIC, storage, CPLD, etc.). Info metric (value always 1). Label component names the firmware target; firmware_version is the version string.
+# TYPE snmp_server_firmware_info gauge
+snmp_server_firmware_info{component="Lifecycle Controller 3",firmware_version="7.10.30.00"} 1
+snmp_server_firmware_info{component="iDRAC9",firmware_version="7.10.30.00"} 1
+# HELP snmp_server_memory_info Installed DIMM/memory-module inventory. Info metric (value always 1). Labels id/slot locate the module; capacity_mib is size in mebibytes (label string); manufacturer, part_number, serial_number, speed_mhz, and max_speed_mhz when present.
+# TYPE snmp_server_memory_info gauge
+snmp_server_memory_info{capacity_mib="65536",id="1",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0065",slot="DIMM.Socket.A3",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="2",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0066",slot="DIMM.Socket.B4",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="3",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0067",slot="DIMM.Socket.B3",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="4",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0068",slot="DIMM.Socket.B2",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="5",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0069",slot="DIMM.Socket.A1",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="6",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0070",slot="DIMM.Socket.A2",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="7",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0071",slot="DIMM.Socket.B1",speed_mhz="3200"} 1
+snmp_server_memory_info{capacity_mib="65536",id="8",manufacturer="Hynix Semiconductor",max_speed_mhz="3200",part_number="HMAA8GR7CJR4N-XN",serial_number="DUMMY-SN-0072",slot="DIMM.Socket.A4",speed_mhz="3200"} 1
+# HELP snmp_server_network_adapter_info Network adapter / NIC port inventory from the BMC. Info metric (value always 1). Labels id/fqdd/pci_location identify the port; mac_address is the port MAC when readable; connection_status is link/admin state when mapped. Lenovo PCIe-derived adapters may only appear from the opt-in module=pcie scrape (not schedule-safe on XCC).
+# TYPE snmp_server_network_adapter_info gauge
+snmp_server_network_adapter_info{connection_status="1",fqdd="NIC.Embedded.1-1-1",id="3",mac_address="02:00:00:00:00:0B",manufacturer="Broadcom Corp",model="Broadcom NetXtreme Gigabit Ethernet - 02:00:00:00:00:0B"} 1
+snmp_server_network_adapter_info{connection_status="1",fqdd="NIC.Slot.3-1-1",id="1",mac_address="02:00:00:00:00:0C",manufacturer="Broadcom Corp",model="Broadcom BCM57508 2x100G QSFP PCIE - 02:00:00:00:00:0C"} 1
+snmp_server_network_adapter_info{connection_status="1",fqdd="NIC.Slot.3-2-1",id="2",mac_address="02:00:00:00:00:0D",manufacturer="Broadcom Corp",model="Broadcom BCM57508 2x100G QSFP PCIE - 02:00:00:00:00:0D"} 1
+snmp_server_network_adapter_info{connection_status="2",fqdd="NIC.Embedded.2-1-1",id="4",mac_address="02:00:00:00:00:0E",manufacturer="Broadcom Corp",model="Broadcom NetXtreme Gigabit Ethernet - 02:00:00:00:00:0E"} 1
+# HELP snmp_server_pcie_device_info PCIe device inventory from the BMC (adapters, GPUs, bridges, etc.). Info metric (value always 1). Labels id/fqdd identify the device; name/manufacturer are human-readable when SNMP DisplayString hex is decoded; data_bus_width is the vendor width code as a label string.
+# TYPE snmp_server_pcie_device_info gauge
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="11",fqdd="AHCI.Slot.5-1",id="9",manufacturer="Marvell Technology Group Ltd.",name="BOSS-S1 Adapter"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="NIC.Slot.3-1-1",id="10",manufacturer="Broadcom Inc. and subsidiaries",name="NetXtreme-E P2100D BCM57508 2x100G QSFP PCIE"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="13",fqdd="NIC.Slot.3-2-1",id="11",manufacturer="Broadcom Inc. and subsidiaries",name="NetXtreme-E P2100D BCM57508 2x100G QSFP PCIE"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="AHCI.Embedded.1-1",id="44",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="FCH SATA Controller [AHCI mode]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-1",id="43",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Root Complex"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-2",id="39",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-3",id="33",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-4",id="36",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-5",id="37",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-6",id="42",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.1-7",id="38",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.2-1",id="62",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.2-2",id="58",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.2-3",id="54",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.2-4",id="56",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.2-5",id="57",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.2-6",id="61",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.3-1",id="30",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.3-2",id="26",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.3-3",id="23",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.3-4",id="24",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.3-5",id="25",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.3-6",id="29",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.4-1",id="52",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.4-2",id="49",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.4-3",id="46",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.4-4",id="47",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.4-5",id="48",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.4-6",id="51",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.5-1",id="79",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Root Complex"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.5-2",id="76",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.5-3",id="72",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.5-4",id="73",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.5-5",id="74",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.5-6",id="78",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.5-7",id="75",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.6-1",id="8",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.6-2",id="5",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.6-3",id="2",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.6-4",id="3",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.6-5",id="4",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.6-6",id="7",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.7-1",id="19",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.7-2",id="16",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.7-3",id="13",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.7-4",id="14",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.7-5",id="15",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.7-6",id="18",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.8-1",id="70",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.8-2",id="67",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.8-3",id="64",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.8-4",id="65",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.8-5",id="66",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="HostBridge.Embedded.8-6",id="69",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="ISABridge.Embedded.3-1",id="20",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="FCH LPC Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="NIC.Embedded.1-1-1",id="34",manufacturer="Broadcom Inc. and subsidiaries",name="PowerEdge Rx5xx LOM Board"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="NIC.Embedded.2-1-1",id="55",manufacturer="Broadcom Inc. and subsidiaries",name="PowerEdge Rx5xx LOM Board"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.1-1",id="40",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.1-2",id="32",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.1-4",id="35",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.2-1",id="59",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.2-2",id="53",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.3-1",id="28",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse GPP Bridge"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.3-2",id="21",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.3-3",id="27",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.4-1",id="50",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.4-2",id="45",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.5-1",id="77",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.5-2",id="71",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.6-1",id="6",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.6-2",id="1",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.7-1",id="17",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.7-2",id="12",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.8-1",id="68",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="P2PBridge.Embedded.8-2",id="63",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="SMBus.Embedded.3-1",id="22",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="FCH SMBus Controller"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="USBXHCI.Embedded.1-1",id="41",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship USB 3.0 Host Controller"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="USBXHCI.Embedded.2-1",id="60",manufacturer="Advanced Micro Devices, Inc. [AMD]",name="Starship USB 3.0 Host Controller"} 1
+snmp_server_pcie_device_info{chassis_id="1",data_bus_width="2",fqdd="Video.Embedded.1-1",id="31",manufacturer="Matrox Electronics Systems Ltd.",name="Integrated Matrox G200eW3 Graphics Controller"} 1
+# HELP snmp_server_powersupply_info Power supply unit (PSU) inventory. Info metric (value always 1). Labels id/name/fqdd identify the PSU; capacity_watts is rated capacity; firmware_version and serial_number when present; input_voltage may be a descriptive string (e.g. AC range); part_number and fru_number when the BMC exposes FRU identity.
+# TYPE snmp_server_powersupply_info gauge
+snmp_server_powersupply_info{capacity_watts="1568",fqdd="PSU.Slot.1",id="1",input_voltage="228",name="PSU.Slot.1"} 1
+snmp_server_powersupply_info{capacity_watts="1568",fqdd="PSU.Slot.2",id="2",input_voltage="232",name="PSU.Slot.2"} 1
+# HELP snmp_server_powersupply_power_capacity_watts Rated or available power capacity in watts (per-PSU rated output/input capacity, or chassis available power budget). Redfish parity with redfish_powersupply_power_capacity_watts. Labels name/id identify the supply or meter; chassis_id when present.
+# TYPE snmp_server_powersupply_power_capacity_watts gauge
+snmp_server_powersupply_power_capacity_watts{chassis_id="1",id="1",name="PS1 Status"} 1400
+snmp_server_powersupply_power_capacity_watts{chassis_id="1",id="2",name="PS2 Status"} 1400
+# HELP snmp_server_processor_info Installed CPU/processor inventory. Info metric (value always 1). Labels id/socket identify the CPU; model, total_cores, total_threads, and speed_mhz describe capacity. Numeric capacity fields are encoded as label strings.
+# TYPE snmp_server_processor_info gauge
+snmp_server_processor_info{id="1",model="AMD EPYC 7452 32-Core Processor",socket="CPU.Socket.2",speed_mhz="2350",total_cores="32",total_threads="64"} 1
+snmp_server_processor_info{id="2",model="AMD EPYC 7452 32-Core Processor",socket="CPU.Socket.1",speed_mhz="2350",total_cores="32",total_threads="64"} 1
+# HELP snmp_server_storage_controller_info RAID/HBA storage controller inventory. Info metric (value always 1). Labels id/name identify the controller; firmware_version and driver_version when present.
+# TYPE snmp_server_storage_controller_info gauge
+snmp_server_storage_controller_info{driver_version="Not Available",firmware_version="2.5.13.3024",id="1",name="BOSS-S1 (PCI Slot 5)"} 1
+# HELP snmp_server_storage_enclosure_info Drive enclosure / external storage enclosure inventory when exposed by the BMC. Info metric (value always 1). Labels id/location identify the enclosure; model, serial_number, and firmware_version when present.
+# TYPE snmp_server_storage_enclosure_info gauge
+snmp_server_storage_enclosure_info{firmware_version="7.03",id="1",location="PCIe SSD Backplane 1",model="PCIe SSD Backplane 1"} 1
+snmp_server_storage_enclosure_info{firmware_version="7.03",id="2",location="PCIe SSD Backplane 2",model="PCIe SSD Backplane 2"} 1
+# HELP snmp_server_storage_volume_info Virtual disk / logical volume inventory as exposed by the BMC RAID stack. Info metric (value always 1). Labels id/name/fqdd identify the volume; capacity_bytes and raid_level describe capacity/layout; state is the volume operational state string.
+# TYPE snmp_server_storage_volume_info gauge
+snmp_server_storage_volume_info{capacity_bytes="480035995648",fqdd="Disk.Virtual.0:AHCI.Slot.5-1",id="1",name="OS DISK",raid_level="3",state="2"} 1
+# HELP snmp_server_system_info Server system identity from BMC inventory (one series per managed system). Info metric (value always 1). Labels carry manufacturer, model, serial_number, sku, hostname, and uuid when the vendor MIB exposes them. Primary key for joining other snmp_server_* inventory to a host.
+# TYPE snmp_server_system_info gauge
+snmp_server_system_info{hostname="DUMMY-HOST-0004",manufacturer="Dell",model="PowerEdge R7525",serial_number="DUMMY-TAG-0003",sku="DUMMY-ESC-0003"} 1

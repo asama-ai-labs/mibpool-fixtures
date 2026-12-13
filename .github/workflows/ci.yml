@@ -1,0 +1,62 @@
+# SPDX-License-Identifier: CC0-1.0
+
+# The release check for fixture pull requests. It checks out mibpool at main
+# and runs its tools against the files in this pull request:
+#   1. check-fixture-leaks: no identifier a sanitizer rule would still change
+#   2. gen-testdata -all: the canonical *.prom files match their *.raw.prom
+#   3. the normalizer tests pass against this corpus
+# A pull request that fails 1 holds an unsanitized capture: close it and see
+# docs/FIXTURES.md in mibpool. The check cannot know the real values, so a
+# passing run is not a review: a maintainer still reads the capture.
+
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Release check
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout fixtures
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: fixtures
+          persist-credentials: false
+
+      - name: Checkout mibpool
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: asama-ai-labs/mibpool
+          path: mibpool
+          submodules: true
+          persist-credentials: false
+
+      - name: Set up Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: mibpool/go.mod
+          cache-dependency-path: mibpool/go.sum
+
+      - name: Release check
+        working-directory: mibpool
+        run: go run ./tools/check-fixture-leaks "$GITHUB_WORKSPACE/fixtures/testdata"
+
+      - name: Canonical files are up to date
+        working-directory: mibpool
+        run: |
+          go run ./tools/gen-testdata -all -testdata "$GITHUB_WORKSPACE/fixtures/testdata" > /dev/null
+          git -C "$GITHUB_WORKSPACE/fixtures" diff --exit-code
+
+      - name: Normalizer tests
+        working-directory: mibpool
+        env:
+          MIBPOOL_FIXTURES: ${{ github.workspace }}/fixtures
+        run: go test ./internal/normalize/ ./internal/fixturesan/

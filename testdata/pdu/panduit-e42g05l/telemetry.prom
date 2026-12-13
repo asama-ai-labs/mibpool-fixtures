@@ -1,0 +1,665 @@
+# HELP snmp_pdu_breaker_current_amperes Breaker current in amperes.
+# TYPE snmp_pdu_breaker_current_amperes gauge
+snmp_pdu_breaker_current_amperes{id="1",pdu_id="1"} 1.3800000000000001
+snmp_pdu_breaker_current_amperes{id="2",pdu_id="1"} 0.63
+snmp_pdu_breaker_current_amperes{id="3",pdu_id="1"} 0.92
+snmp_pdu_breaker_current_amperes{id="4",pdu_id="1"} 0.7000000000000001
+snmp_pdu_breaker_current_amperes{id="5",pdu_id="1"} 0.44
+snmp_pdu_breaker_current_amperes{id="6",pdu_id="1"} 0.38
+# HELP snmp_pdu_breaker_energy_kwh Resettable breaker energy in kilowatt-hours.
+# TYPE snmp_pdu_breaker_energy_kwh counter
+snmp_pdu_breaker_energy_kwh{id="1",pdu_id="1"} 1954
+snmp_pdu_breaker_energy_kwh{id="2",pdu_id="1"} 846
+snmp_pdu_breaker_energy_kwh{id="3",pdu_id="1"} 289
+snmp_pdu_breaker_energy_kwh{id="4",pdu_id="1"} 532
+snmp_pdu_breaker_energy_kwh{id="5",pdu_id="1"} 610
+snmp_pdu_breaker_energy_kwh{id="6",pdu_id="1"} 181
+# HELP snmp_pdu_breaker_frequency_hertz Breaker frequency in hertz.
+# TYPE snmp_pdu_breaker_frequency_hertz gauge
+snmp_pdu_breaker_frequency_hertz{id="1",pdu_id="1"} 49.900000000000006
+snmp_pdu_breaker_frequency_hertz{id="2",pdu_id="1"} 50
+snmp_pdu_breaker_frequency_hertz{id="3",pdu_id="1"} 50
+snmp_pdu_breaker_frequency_hertz{id="4",pdu_id="1"} 49.900000000000006
+snmp_pdu_breaker_frequency_hertz{id="5",pdu_id="1"} 49.900000000000006
+snmp_pdu_breaker_frequency_hertz{id="6",pdu_id="1"} 49.900000000000006
+# HELP snmp_pdu_breaker_lifetime_energy_kwh Lifetime breaker energy in kilowatt-hours. Panduit only.
+# TYPE snmp_pdu_breaker_lifetime_energy_kwh counter
+snmp_pdu_breaker_lifetime_energy_kwh{id="1",pdu_id="1"} 1954
+snmp_pdu_breaker_lifetime_energy_kwh{id="2",pdu_id="1"} 846
+snmp_pdu_breaker_lifetime_energy_kwh{id="3",pdu_id="1"} 289
+snmp_pdu_breaker_lifetime_energy_kwh{id="4",pdu_id="1"} 532
+snmp_pdu_breaker_lifetime_energy_kwh{id="5",pdu_id="1"} 610
+snmp_pdu_breaker_lifetime_energy_kwh{id="6",pdu_id="1"} 181
+# HELP snmp_pdu_breaker_load_ratio Breaker load as a fraction of rating, 0 to 1.
+# TYPE snmp_pdu_breaker_load_ratio gauge
+snmp_pdu_breaker_load_ratio{id="1",pdu_id="1"} 0.069
+snmp_pdu_breaker_load_ratio{id="2",pdu_id="1"} 0.031
+snmp_pdu_breaker_load_ratio{id="3",pdu_id="1"} 0.046
+snmp_pdu_breaker_load_ratio{id="4",pdu_id="1"} 0.035
+snmp_pdu_breaker_load_ratio{id="5",pdu_id="1"} 0.022
+snmp_pdu_breaker_load_ratio{id="6",pdu_id="1"} 0.019
+# HELP snmp_pdu_breaker_power_apparent_va Breaker apparent power in volt-amps.
+# TYPE snmp_pdu_breaker_power_apparent_va gauge
+snmp_pdu_breaker_power_apparent_va{id="1",pdu_id="1"} 318.8
+snmp_pdu_breaker_power_apparent_va{id="2",pdu_id="1"} 147.5
+snmp_pdu_breaker_power_apparent_va{id="3",pdu_id="1"} 212.9
+snmp_pdu_breaker_power_apparent_va{id="4",pdu_id="1"} 163.10000000000002
+snmp_pdu_breaker_power_apparent_va{id="5",pdu_id="1"} 101.60000000000001
+snmp_pdu_breaker_power_apparent_va{id="6",pdu_id="1"} 88.9
+# HELP snmp_pdu_breaker_power_factor Breaker power factor, 0 to 1.
+# TYPE snmp_pdu_breaker_power_factor gauge
+snmp_pdu_breaker_power_factor{id="1",pdu_id="1"} 0.9540000000000001
+snmp_pdu_breaker_power_factor{id="2",pdu_id="1"} 0.8
+snmp_pdu_breaker_power_factor{id="3",pdu_id="1"} 0.768
+snmp_pdu_breaker_power_factor{id="4",pdu_id="1"} 0.551
+snmp_pdu_breaker_power_factor{id="5",pdu_id="1"} 0.298
+snmp_pdu_breaker_power_factor{id="6",pdu_id="1"} 0.248
+# HELP snmp_pdu_breaker_power_health_info Agent alarm or sensor state for the breaker. health is OK, Warning, Critical, or Unknown. Info metric (value always 1).
+# TYPE snmp_pdu_breaker_power_health_info gauge
+snmp_pdu_breaker_power_health_info{health="OK",id="1",pdu_id="1"} 1
+snmp_pdu_breaker_power_health_info{health="OK",id="2",pdu_id="1"} 1
+snmp_pdu_breaker_power_health_info{health="OK",id="3",pdu_id="1"} 1
+snmp_pdu_breaker_power_health_info{health="OK",id="4",pdu_id="1"} 1
+snmp_pdu_breaker_power_health_info{health="OK",id="5",pdu_id="1"} 1
+snmp_pdu_breaker_power_health_info{health="OK",id="6",pdu_id="1"} 1
+# HELP snmp_pdu_breaker_power_reactive_var Breaker reactive power in vars.
+# TYPE snmp_pdu_breaker_power_reactive_var gauge
+snmp_pdu_breaker_power_reactive_var{id="1",pdu_id="1"} 95.4
+snmp_pdu_breaker_power_reactive_var{id="2",pdu_id="1"} 88.30000000000001
+snmp_pdu_breaker_power_reactive_var{id="3",pdu_id="1"} 136.20000000000002
+snmp_pdu_breaker_power_reactive_var{id="4",pdu_id="1"} 136
+snmp_pdu_breaker_power_reactive_var{id="5",pdu_id="1"} 97
+snmp_pdu_breaker_power_reactive_var{id="6",pdu_id="1"} 86.10000000000001
+# HELP snmp_pdu_breaker_power_watts Breaker active power in watts.
+# TYPE snmp_pdu_breaker_power_watts gauge
+snmp_pdu_breaker_power_watts{id="1",pdu_id="1"} 304.2
+snmp_pdu_breaker_power_watts{id="2",pdu_id="1"} 118.2
+snmp_pdu_breaker_power_watts{id="3",pdu_id="1"} 163.70000000000002
+snmp_pdu_breaker_power_watts{id="4",pdu_id="1"} 90
+snmp_pdu_breaker_power_watts{id="5",pdu_id="1"} 30.3
+snmp_pdu_breaker_power_watts{id="6",pdu_id="1"} 22.1
+# HELP snmp_pdu_breaker_state_info Breaker contact state. status is closed, open, or unknown. Info metric (value always 1).
+# TYPE snmp_pdu_breaker_state_info gauge
+snmp_pdu_breaker_state_info{id="1",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="2",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="3",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="4",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="5",pdu_id="1",status="closed"} 1
+snmp_pdu_breaker_state_info{id="6",pdu_id="1",status="closed"} 1
+# HELP snmp_pdu_breaker_voltage_volts Breaker voltage in volts.
+# TYPE snmp_pdu_breaker_voltage_volts gauge
+snmp_pdu_breaker_voltage_volts{id="1",pdu_id="1"} 229.8
+snmp_pdu_breaker_voltage_volts{id="2",pdu_id="1"} 230.9
+snmp_pdu_breaker_voltage_volts{id="3",pdu_id="1"} 231.3
+snmp_pdu_breaker_voltage_volts{id="4",pdu_id="1"} 229.8
+snmp_pdu_breaker_voltage_volts{id="5",pdu_id="1"} 230.9
+snmp_pdu_breaker_voltage_volts{id="6",pdu_id="1"} 231.3
+# HELP snmp_pdu_inlet_current_amperes Inlet current in amperes.
+# TYPE snmp_pdu_inlet_current_amperes gauge
+snmp_pdu_inlet_current_amperes{id="1",pdu_id="1"} 4.0600000000000005
+# HELP snmp_pdu_inlet_energy_kwh Resettable inlet energy in kilowatt-hours.
+# TYPE snmp_pdu_inlet_energy_kwh counter
+snmp_pdu_inlet_energy_kwh{id="1",pdu_id="1"} 4412
+# HELP snmp_pdu_inlet_frequency_hertz Inlet frequency in hertz.
+# TYPE snmp_pdu_inlet_frequency_hertz gauge
+snmp_pdu_inlet_frequency_hertz{id="1",pdu_id="1"} 50
+# HELP snmp_pdu_inlet_lifetime_energy_kwh Lifetime inlet energy in kilowatt-hours. Panduit only.
+# TYPE snmp_pdu_inlet_lifetime_energy_kwh counter
+snmp_pdu_inlet_lifetime_energy_kwh{id="1",pdu_id="1"} 4412
+# HELP snmp_pdu_inlet_load_ratio Inlet load as a fraction of rating, 0 to 1.
+# TYPE snmp_pdu_inlet_load_ratio gauge
+snmp_pdu_inlet_load_ratio{id="1",pdu_id="1"} 0.054
+# HELP snmp_pdu_inlet_power_apparent_va Inlet apparent power in volt-amps.
+# TYPE snmp_pdu_inlet_power_apparent_va gauge
+snmp_pdu_inlet_power_apparent_va{id="1",pdu_id="1"} 937.6
+# HELP snmp_pdu_inlet_power_factor Inlet power factor, 0 to 1.
+# TYPE snmp_pdu_inlet_power_factor gauge
+snmp_pdu_inlet_power_factor{id="1",pdu_id="1"} 0.775
+# HELP snmp_pdu_inlet_power_health_info Agent alarm or sensor state for the inlet. health is OK, Warning, Critical, or Unknown. Info metric (value always 1).
+# TYPE snmp_pdu_inlet_power_health_info gauge
+snmp_pdu_inlet_power_health_info{health="OK",id="1",pdu_id="1"} 1
+# HELP snmp_pdu_inlet_power_reactive_var Inlet reactive power in vars.
+# TYPE snmp_pdu_inlet_power_reactive_var gauge
+snmp_pdu_inlet_power_reactive_var{id="1",pdu_id="1"} 570.3000000000001
+# HELP snmp_pdu_inlet_power_watts Inlet active power in watts.
+# TYPE snmp_pdu_inlet_power_watts gauge
+snmp_pdu_inlet_power_watts{id="1",pdu_id="1"} 727.2
+# HELP snmp_pdu_outlet_current_amperes Outlet current in amperes.
+# TYPE snmp_pdu_outlet_current_amperes gauge
+snmp_pdu_outlet_current_amperes{id="10",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="11",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="12",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="13",pdu_id="1"} 0.47000000000000003
+snmp_pdu_outlet_current_amperes{id="14",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="15",pdu_id="1"} 0.08
+snmp_pdu_outlet_current_amperes{id="16",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="17",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="18",pdu_id="1"} 0.16
+snmp_pdu_outlet_current_amperes{id="19",pdu_id="1"} 0.09
+snmp_pdu_outlet_current_amperes{id="1",pdu_id="1"} 0.21
+snmp_pdu_outlet_current_amperes{id="20",pdu_id="1"} 0.08
+snmp_pdu_outlet_current_amperes{id="21",pdu_id="1"} 0.09
+snmp_pdu_outlet_current_amperes{id="22",pdu_id="1"} 0.08
+snmp_pdu_outlet_current_amperes{id="23",pdu_id="1"} 0.75
+snmp_pdu_outlet_current_amperes{id="24",pdu_id="1"} 0.07
+snmp_pdu_outlet_current_amperes{id="25",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="26",pdu_id="1"} 0.1
+snmp_pdu_outlet_current_amperes{id="27",pdu_id="1"} 0.08
+snmp_pdu_outlet_current_amperes{id="28",pdu_id="1"} 0.73
+snmp_pdu_outlet_current_amperes{id="29",pdu_id="1"} 0.76
+snmp_pdu_outlet_current_amperes{id="2",pdu_id="1"} 0.17
+snmp_pdu_outlet_current_amperes{id="30",pdu_id="1"} 0.08
+snmp_pdu_outlet_current_amperes{id="31",pdu_id="1"} 0.9500000000000001
+snmp_pdu_outlet_current_amperes{id="32",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="33",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="34",pdu_id="1"} 0.08
+snmp_pdu_outlet_current_amperes{id="35",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="36",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="37",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="38",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="39",pdu_id="1"} 0.2
+snmp_pdu_outlet_current_amperes{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="40",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="41",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="42",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="6",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="7",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="8",pdu_id="1"} 0
+snmp_pdu_outlet_current_amperes{id="9",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_energy_kwh Resettable outlet energy in kilowatt-hours.
+# TYPE snmp_pdu_outlet_energy_kwh counter
+snmp_pdu_outlet_energy_kwh{id="10",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="11",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="12",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="13",pdu_id="1"} 4745
+snmp_pdu_outlet_energy_kwh{id="14",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="15",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="16",pdu_id="1"} 94
+snmp_pdu_outlet_energy_kwh{id="17",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="18",pdu_id="1"} 536
+snmp_pdu_outlet_energy_kwh{id="19",pdu_id="1"} 103
+snmp_pdu_outlet_energy_kwh{id="1",pdu_id="1"} 1285
+snmp_pdu_outlet_energy_kwh{id="20",pdu_id="1"} 146
+snmp_pdu_outlet_energy_kwh{id="21",pdu_id="1"} 125
+snmp_pdu_outlet_energy_kwh{id="22",pdu_id="1"} 108
+snmp_pdu_outlet_energy_kwh{id="23",pdu_id="1"} 7850
+snmp_pdu_outlet_energy_kwh{id="24",pdu_id="1"} 98
+snmp_pdu_outlet_energy_kwh{id="25",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="26",pdu_id="1"} 113
+snmp_pdu_outlet_energy_kwh{id="27",pdu_id="1"} 95
+snmp_pdu_outlet_energy_kwh{id="28",pdu_id="1"} 7647
+snmp_pdu_outlet_energy_kwh{id="29",pdu_id="1"} 7975
+snmp_pdu_outlet_energy_kwh{id="2",pdu_id="1"} 1170
+snmp_pdu_outlet_energy_kwh{id="30",pdu_id="1"} 119
+snmp_pdu_outlet_energy_kwh{id="31",pdu_id="1"} 9893
+snmp_pdu_outlet_energy_kwh{id="32",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="33",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="34",pdu_id="1"} 113
+snmp_pdu_outlet_energy_kwh{id="35",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="36",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="37",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="38",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="39",pdu_id="1"} 1562
+snmp_pdu_outlet_energy_kwh{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="40",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="41",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="42",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="6",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="7",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="8",pdu_id="1"} 0
+snmp_pdu_outlet_energy_kwh{id="9",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_frequency_hertz Outlet frequency in hertz.
+# TYPE snmp_pdu_outlet_frequency_hertz gauge
+snmp_pdu_outlet_frequency_hertz{id="10",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="11",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="12",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="13",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="14",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="15",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="16",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="17",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="18",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="19",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="1",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="20",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="21",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="22",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="23",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="24",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="25",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="26",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="27",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="28",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="29",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="2",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="30",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="31",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="32",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="33",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="34",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="35",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="36",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="37",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="38",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="39",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="3",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="40",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="41",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="42",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="4",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="5",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="6",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="7",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="8",pdu_id="1"} 49.900000000000006
+snmp_pdu_outlet_frequency_hertz{id="9",pdu_id="1"} 49.900000000000006
+# HELP snmp_pdu_outlet_lifetime_energy_kwh Lifetime outlet energy in kilowatt-hours. Panduit only.
+# TYPE snmp_pdu_outlet_lifetime_energy_kwh counter
+snmp_pdu_outlet_lifetime_energy_kwh{id="10",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="11",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="12",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="13",pdu_id="1"} 4745
+snmp_pdu_outlet_lifetime_energy_kwh{id="14",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="15",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="16",pdu_id="1"} 94
+snmp_pdu_outlet_lifetime_energy_kwh{id="17",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="18",pdu_id="1"} 536
+snmp_pdu_outlet_lifetime_energy_kwh{id="19",pdu_id="1"} 103
+snmp_pdu_outlet_lifetime_energy_kwh{id="1",pdu_id="1"} 1285
+snmp_pdu_outlet_lifetime_energy_kwh{id="20",pdu_id="1"} 146
+snmp_pdu_outlet_lifetime_energy_kwh{id="21",pdu_id="1"} 125
+snmp_pdu_outlet_lifetime_energy_kwh{id="22",pdu_id="1"} 108
+snmp_pdu_outlet_lifetime_energy_kwh{id="23",pdu_id="1"} 7850
+snmp_pdu_outlet_lifetime_energy_kwh{id="24",pdu_id="1"} 98
+snmp_pdu_outlet_lifetime_energy_kwh{id="25",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="26",pdu_id="1"} 113
+snmp_pdu_outlet_lifetime_energy_kwh{id="27",pdu_id="1"} 95
+snmp_pdu_outlet_lifetime_energy_kwh{id="28",pdu_id="1"} 7647
+snmp_pdu_outlet_lifetime_energy_kwh{id="29",pdu_id="1"} 7975
+snmp_pdu_outlet_lifetime_energy_kwh{id="2",pdu_id="1"} 1170
+snmp_pdu_outlet_lifetime_energy_kwh{id="30",pdu_id="1"} 119
+snmp_pdu_outlet_lifetime_energy_kwh{id="31",pdu_id="1"} 9893
+snmp_pdu_outlet_lifetime_energy_kwh{id="32",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="33",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="34",pdu_id="1"} 113
+snmp_pdu_outlet_lifetime_energy_kwh{id="35",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="36",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="37",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="38",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="39",pdu_id="1"} 1562
+snmp_pdu_outlet_lifetime_energy_kwh{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="40",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="41",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="42",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="6",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="7",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="8",pdu_id="1"} 0
+snmp_pdu_outlet_lifetime_energy_kwh{id="9",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_power_apparent_va Outlet apparent power in volt-amps.
+# TYPE snmp_pdu_outlet_power_apparent_va gauge
+snmp_pdu_outlet_power_apparent_va{id="10",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="11",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="12",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="13",pdu_id="1"} 110.10000000000001
+snmp_pdu_outlet_power_apparent_va{id="14",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="15",pdu_id="1"} 19.1
+snmp_pdu_outlet_power_apparent_va{id="16",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="17",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="18",pdu_id="1"} 38.6
+snmp_pdu_outlet_power_apparent_va{id="19",pdu_id="1"} 20.700000000000003
+snmp_pdu_outlet_power_apparent_va{id="1",pdu_id="1"} 50.1
+snmp_pdu_outlet_power_apparent_va{id="20",pdu_id="1"} 19.200000000000003
+snmp_pdu_outlet_power_apparent_va{id="21",pdu_id="1"} 20.700000000000003
+snmp_pdu_outlet_power_apparent_va{id="22",pdu_id="1"} 18.6
+snmp_pdu_outlet_power_apparent_va{id="23",pdu_id="1"} 174.4
+snmp_pdu_outlet_power_apparent_va{id="24",pdu_id="1"} 17.900000000000002
+snmp_pdu_outlet_power_apparent_va{id="25",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="26",pdu_id="1"} 23.5
+snmp_pdu_outlet_power_apparent_va{id="27",pdu_id="1"} 18.6
+snmp_pdu_outlet_power_apparent_va{id="28",pdu_id="1"} 169.9
+snmp_pdu_outlet_power_apparent_va{id="29",pdu_id="1"} 177.20000000000002
+snmp_pdu_outlet_power_apparent_va{id="2",pdu_id="1"} 39.800000000000004
+snmp_pdu_outlet_power_apparent_va{id="30",pdu_id="1"} 18.900000000000002
+snmp_pdu_outlet_power_apparent_va{id="31",pdu_id="1"} 218.5
+snmp_pdu_outlet_power_apparent_va{id="32",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="33",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="34",pdu_id="1"} 20.1
+snmp_pdu_outlet_power_apparent_va{id="35",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="36",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="37",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="38",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="39",pdu_id="1"} 48.1
+snmp_pdu_outlet_power_apparent_va{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="40",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="41",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="42",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="6",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="7",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="8",pdu_id="1"} 0
+snmp_pdu_outlet_power_apparent_va{id="9",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_power_factor Outlet power factor, 0 to 1.
+# TYPE snmp_pdu_outlet_power_factor gauge
+snmp_pdu_outlet_power_factor{id="10",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="11",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="12",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="13",pdu_id="1"} 0.972
+snmp_pdu_outlet_power_factor{id="14",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="15",pdu_id="1"} 0.092
+snmp_pdu_outlet_power_factor{id="16",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="17",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="18",pdu_id="1"} 0.304
+snmp_pdu_outlet_power_factor{id="19",pdu_id="1"} 0.192
+snmp_pdu_outlet_power_factor{id="1",pdu_id="1"} 0.5680000000000001
+snmp_pdu_outlet_power_factor{id="20",pdu_id="1"} 0.298
+snmp_pdu_outlet_power_factor{id="21",pdu_id="1"} 0.23700000000000002
+snmp_pdu_outlet_power_factor{id="22",pdu_id="1"} 0.221
+snmp_pdu_outlet_power_factor{id="23",pdu_id="1"} 0.993
+snmp_pdu_outlet_power_factor{id="24",pdu_id="1"} 0.20600000000000002
+snmp_pdu_outlet_power_factor{id="25",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="26",pdu_id="1"} 0.185
+snmp_pdu_outlet_power_factor{id="27",pdu_id="1"} 0.186
+snmp_pdu_outlet_power_factor{id="28",pdu_id="1"} 0.995
+snmp_pdu_outlet_power_factor{id="29",pdu_id="1"} 0.993
+snmp_pdu_outlet_power_factor{id="2",pdu_id="1"} 0.704
+snmp_pdu_outlet_power_factor{id="30",pdu_id="1"} 0.254
+snmp_pdu_outlet_power_factor{id="31",pdu_id="1"} 0.997
+snmp_pdu_outlet_power_factor{id="32",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="33",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="34",pdu_id="1"} 0.217
+snmp_pdu_outlet_power_factor{id="35",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="36",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="37",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="38",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="39",pdu_id="1"} 0.735
+snmp_pdu_outlet_power_factor{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="40",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="41",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="42",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="6",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="7",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="8",pdu_id="1"} 0
+snmp_pdu_outlet_power_factor{id="9",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_power_health_info Agent alarm or sensor state for the outlet. health is OK, Warning, Critical, or Unknown. Info metric (value always 1).
+# TYPE snmp_pdu_outlet_power_health_info gauge
+snmp_pdu_outlet_power_health_info{health="OK",id="10",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="11",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="12",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="13",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="14",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="15",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="16",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="17",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="18",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="19",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="1",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="20",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="21",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="22",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="23",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="24",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="25",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="26",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="27",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="28",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="29",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="2",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="30",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="31",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="32",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="33",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="34",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="35",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="36",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="37",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="38",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="39",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="3",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="40",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="41",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="42",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="4",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="5",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="6",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="7",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="8",pdu_id="1"} 1
+snmp_pdu_outlet_power_health_info{health="OK",id="9",pdu_id="1"} 1
+# HELP snmp_pdu_outlet_power_info Outlet switch state. status is on, off, pending, or unknown. Info metric (value always 1).
+# TYPE snmp_pdu_outlet_power_info gauge
+snmp_pdu_outlet_power_info{id="10",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="11",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="12",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="13",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="14",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="15",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="16",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="17",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="18",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="19",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="1",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="20",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="21",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="22",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="23",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="24",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="25",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="26",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="27",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="28",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="29",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="2",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="30",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="31",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="32",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="33",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="34",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="35",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="36",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="37",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="38",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="39",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="3",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="40",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="41",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="42",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="4",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="5",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="6",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="7",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="8",pdu_id="1",status="on"} 1
+snmp_pdu_outlet_power_info{id="9",pdu_id="1",status="on"} 1
+# HELP snmp_pdu_outlet_power_reactive_var Outlet reactive power in vars.
+# TYPE snmp_pdu_outlet_power_reactive_var gauge
+snmp_pdu_outlet_power_reactive_var{id="10",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="11",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="12",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="13",pdu_id="1"} 25.6
+snmp_pdu_outlet_power_reactive_var{id="14",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="15",pdu_id="1"} 19
+snmp_pdu_outlet_power_reactive_var{id="16",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="17",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="18",pdu_id="1"} 36.800000000000004
+snmp_pdu_outlet_power_reactive_var{id="19",pdu_id="1"} 20.3
+snmp_pdu_outlet_power_reactive_var{id="1",pdu_id="1"} 41.2
+snmp_pdu_outlet_power_reactive_var{id="20",pdu_id="1"} 18.3
+snmp_pdu_outlet_power_reactive_var{id="21",pdu_id="1"} 20.1
+snmp_pdu_outlet_power_reactive_var{id="22",pdu_id="1"} 18.2
+snmp_pdu_outlet_power_reactive_var{id="23",pdu_id="1"} 19.6
+snmp_pdu_outlet_power_reactive_var{id="24",pdu_id="1"} 17.5
+snmp_pdu_outlet_power_reactive_var{id="25",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="26",pdu_id="1"} 23
+snmp_pdu_outlet_power_reactive_var{id="27",pdu_id="1"} 18.3
+snmp_pdu_outlet_power_reactive_var{id="28",pdu_id="1"} 15.600000000000001
+snmp_pdu_outlet_power_reactive_var{id="29",pdu_id="1"} 19.400000000000002
+snmp_pdu_outlet_power_reactive_var{id="2",pdu_id="1"} 28.200000000000003
+snmp_pdu_outlet_power_reactive_var{id="30",pdu_id="1"} 18.2
+snmp_pdu_outlet_power_reactive_var{id="31",pdu_id="1"} 15.9
+snmp_pdu_outlet_power_reactive_var{id="32",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="33",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="34",pdu_id="1"} 19.6
+snmp_pdu_outlet_power_reactive_var{id="35",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="36",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="37",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="38",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="39",pdu_id="1"} 32.6
+snmp_pdu_outlet_power_reactive_var{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="40",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="41",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="42",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="6",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="7",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="8",pdu_id="1"} 0
+snmp_pdu_outlet_power_reactive_var{id="9",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_power_watts Outlet active power in watts.
+# TYPE snmp_pdu_outlet_power_watts gauge
+snmp_pdu_outlet_power_watts{id="10",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="11",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="12",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="13",pdu_id="1"} 107.10000000000001
+snmp_pdu_outlet_power_watts{id="14",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="15",pdu_id="1"} 1.7000000000000002
+snmp_pdu_outlet_power_watts{id="16",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="17",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="18",pdu_id="1"} 11.700000000000001
+snmp_pdu_outlet_power_watts{id="19",pdu_id="1"} 3.9000000000000004
+snmp_pdu_outlet_power_watts{id="1",pdu_id="1"} 28.5
+snmp_pdu_outlet_power_watts{id="20",pdu_id="1"} 5.7
+snmp_pdu_outlet_power_watts{id="21",pdu_id="1"} 4.9
+snmp_pdu_outlet_power_watts{id="22",pdu_id="1"} 4.1000000000000005
+snmp_pdu_outlet_power_watts{id="23",pdu_id="1"} 173.3
+snmp_pdu_outlet_power_watts{id="24",pdu_id="1"} 3.7
+snmp_pdu_outlet_power_watts{id="25",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="26",pdu_id="1"} 4.3
+snmp_pdu_outlet_power_watts{id="27",pdu_id="1"} 3.4000000000000004
+snmp_pdu_outlet_power_watts{id="28",pdu_id="1"} 169.20000000000002
+snmp_pdu_outlet_power_watts{id="29",pdu_id="1"} 176.10000000000002
+snmp_pdu_outlet_power_watts{id="2",pdu_id="1"} 28
+snmp_pdu_outlet_power_watts{id="30",pdu_id="1"} 4.800000000000001
+snmp_pdu_outlet_power_watts{id="31",pdu_id="1"} 217.9
+snmp_pdu_outlet_power_watts{id="32",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="33",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="34",pdu_id="1"} 4.3
+snmp_pdu_outlet_power_watts{id="35",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="36",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="37",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="38",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="39",pdu_id="1"} 35.300000000000004
+snmp_pdu_outlet_power_watts{id="3",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="40",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="41",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="42",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="4",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="5",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="6",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="7",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="8",pdu_id="1"} 0
+snmp_pdu_outlet_power_watts{id="9",pdu_id="1"} 0
+# HELP snmp_pdu_outlet_voltage_volts Outlet voltage in volts.
+# TYPE snmp_pdu_outlet_voltage_volts gauge
+snmp_pdu_outlet_voltage_volts{id="10",pdu_id="1"} 230.5
+snmp_pdu_outlet_voltage_volts{id="11",pdu_id="1"} 230.5
+snmp_pdu_outlet_voltage_volts{id="12",pdu_id="1"} 230.5
+snmp_pdu_outlet_voltage_volts{id="13",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="14",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="15",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="16",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="17",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="18",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="19",pdu_id="1"} 230
+snmp_pdu_outlet_voltage_volts{id="1",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="20",pdu_id="1"} 230
+snmp_pdu_outlet_voltage_volts{id="21",pdu_id="1"} 230
+snmp_pdu_outlet_voltage_volts{id="22",pdu_id="1"} 230
+snmp_pdu_outlet_voltage_volts{id="23",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="24",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="25",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="26",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="27",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="28",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="29",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="2",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="30",pdu_id="1"} 231.20000000000002
+snmp_pdu_outlet_voltage_volts{id="31",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="32",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="33",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="34",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="35",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="36",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="37",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="38",pdu_id="1"} 230.8
+snmp_pdu_outlet_voltage_volts{id="39",pdu_id="1"} 231.10000000000002
+snmp_pdu_outlet_voltage_volts{id="3",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="40",pdu_id="1"} 231.10000000000002
+snmp_pdu_outlet_voltage_volts{id="41",pdu_id="1"} 231.10000000000002
+snmp_pdu_outlet_voltage_volts{id="42",pdu_id="1"} 231.10000000000002
+snmp_pdu_outlet_voltage_volts{id="4",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="5",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="6",pdu_id="1"} 229.9
+snmp_pdu_outlet_voltage_volts{id="7",pdu_id="1"} 230.5
+snmp_pdu_outlet_voltage_volts{id="8",pdu_id="1"} 230.5
+snmp_pdu_outlet_voltage_volts{id="9",pdu_id="1"} 230.5
+# HELP snmp_pdu_phase_current_amperes Phase current in amperes.
+# TYPE snmp_pdu_phase_current_amperes gauge
+snmp_pdu_phase_current_amperes{id="1",inlet_id="1",pdu_id="1"} 1.94
+snmp_pdu_phase_current_amperes{id="2",inlet_id="1",pdu_id="1"} 1
+snmp_pdu_phase_current_amperes{id="3",inlet_id="1",pdu_id="1"} 1.12
+# HELP snmp_pdu_phase_energy_kwh Resettable phase energy in kilowatt-hours.
+# TYPE snmp_pdu_phase_energy_kwh counter
+snmp_pdu_phase_energy_kwh{id="1",inlet_id="1",pdu_id="1"} 2486
+snmp_pdu_phase_energy_kwh{id="2",inlet_id="1",pdu_id="1"} 1456
+snmp_pdu_phase_energy_kwh{id="3",inlet_id="1",pdu_id="1"} 470
+# HELP snmp_pdu_phase_frequency_hertz Phase frequency in hertz.
+# TYPE snmp_pdu_phase_frequency_hertz gauge
+snmp_pdu_phase_frequency_hertz{id="1",inlet_id="1",pdu_id="1"} 49.900000000000006
+snmp_pdu_phase_frequency_hertz{id="2",inlet_id="1",pdu_id="1"} 50
+snmp_pdu_phase_frequency_hertz{id="3",inlet_id="1",pdu_id="1"} 50
+# HELP snmp_pdu_phase_lifetime_energy_kwh Lifetime phase energy in kilowatt-hours. Panduit only.
+# TYPE snmp_pdu_phase_lifetime_energy_kwh counter
+snmp_pdu_phase_lifetime_energy_kwh{id="1",inlet_id="1",pdu_id="1"} 2486
+snmp_pdu_phase_lifetime_energy_kwh{id="2",inlet_id="1",pdu_id="1"} 1456
+snmp_pdu_phase_lifetime_energy_kwh{id="3",inlet_id="1",pdu_id="1"} 470
+# HELP snmp_pdu_phase_load_ratio Phase load as a fraction of rating, 0 to 1.
+# TYPE snmp_pdu_phase_load_ratio gauge
+snmp_pdu_phase_load_ratio{id="1",inlet_id="1",pdu_id="1"} 0.08
+snmp_pdu_phase_load_ratio{id="2",inlet_id="1",pdu_id="1"} 0.041
+snmp_pdu_phase_load_ratio{id="3",inlet_id="1",pdu_id="1"} 0.046
+# HELP snmp_pdu_phase_power_apparent_va Phase apparent power in volt-amps.
+# TYPE snmp_pdu_phase_power_apparent_va gauge
+snmp_pdu_phase_power_apparent_va{id="1",inlet_id="1",pdu_id="1"} 446.1
+snmp_pdu_phase_power_apparent_va{id="2",inlet_id="1",pdu_id="1"} 232
+snmp_pdu_phase_power_apparent_va{id="3",inlet_id="1",pdu_id="1"} 259.40000000000003
+# HELP snmp_pdu_phase_power_factor Phase power factor, 0 to 1.
+# TYPE snmp_pdu_phase_power_factor gauge
+snmp_pdu_phase_power_factor{id="1",inlet_id="1",pdu_id="1"} 0.881
+snmp_pdu_phase_power_factor{id="2",inlet_id="1",pdu_id="1"} 0.64
+snmp_pdu_phase_power_factor{id="3",inlet_id="1",pdu_id="1"} 0.713
+# HELP snmp_pdu_phase_power_health_info Agent alarm or sensor state for the phase. health is OK, Warning, Critical, or Unknown. Info metric (value always 1).
+# TYPE snmp_pdu_phase_power_health_info gauge
+snmp_pdu_phase_power_health_info{health="OK",id="1",inlet_id="1",pdu_id="1"} 1
+snmp_pdu_phase_power_health_info{health="OK",id="2",inlet_id="1",pdu_id="1"} 1
+snmp_pdu_phase_power_health_info{health="OK",id="3",inlet_id="1",pdu_id="1"} 1
+# HELP snmp_pdu_phase_power_reactive_var Phase reactive power in vars.
+# TYPE snmp_pdu_phase_power_reactive_var gauge
+snmp_pdu_phase_power_reactive_var{id="1",inlet_id="1",pdu_id="1"} 210.20000000000002
+snmp_pdu_phase_power_reactive_var{id="2",inlet_id="1",pdu_id="1"} 178.3
+snmp_pdu_phase_power_reactive_var{id="3",inlet_id="1",pdu_id="1"} 181.70000000000002
+# HELP snmp_pdu_phase_power_watts Phase active power in watts.
+# TYPE snmp_pdu_phase_power_watts gauge
+snmp_pdu_phase_power_watts{id="1",inlet_id="1",pdu_id="1"} 393.5
+snmp_pdu_phase_power_watts{id="2",inlet_id="1",pdu_id="1"} 148.5
+snmp_pdu_phase_power_watts{id="3",inlet_id="1",pdu_id="1"} 185.10000000000002
+# HELP snmp_pdu_phase_voltage_volts Phase voltage in volts.
+# TYPE snmp_pdu_phase_voltage_volts gauge
+snmp_pdu_phase_voltage_volts{id="1",inlet_id="1",pdu_id="1"} 229.8
+snmp_pdu_phase_voltage_volts{id="2",inlet_id="1",pdu_id="1"} 230.9
+snmp_pdu_phase_voltage_volts{id="3",inlet_id="1",pdu_id="1"} 231.3

@@ -1,0 +1,11 @@
+# HELP snmp_server_network_adapter_info Network adapter / NIC port inventory from the BMC. Info metric (value always 1). Labels id/fqdd/pci_location identify the port; mac_address is the port MAC when readable; connection_status is link/admin state when mapped. Lenovo PCIe-derived adapters may only appear from the opt-in module=pcie scrape (not schedule-safe on XCC).
+# TYPE snmp_server_network_adapter_info gauge
+snmp_server_network_adapter_info{id="1",model="Adapter 02:00:00 #1"} 1
+snmp_server_network_adapter_info{id="2",model="Onboard SATA Controller #2"} 1
+snmp_server_network_adapter_info{id="3",model="Onboard SSATA Controller #3"} 1
+snmp_server_network_adapter_info{id="4",model="Adapter 64:00:05 #4"} 1
+snmp_server_network_adapter_info{id="5",model="Adapter C9:00:05 #5"} 1
+snmp_server_network_adapter_info{id="6",model="Adapter E2:00:05 #6"} 1
+snmp_server_network_adapter_info{id="7",model="Broadcom 57508 100GbE QSFP56 2-port PCIe 4 Ethernet Adapter (PCI Slot 1)"} 1
+snmp_server_network_adapter_info{id="8",model="NetworkAdapter (PCI Slot 3)"} 1
+snmp_server_network_adapter_info{id="9",model="ThinkSystem M.2 SATA 2-Bay RAID Enablement Kit (PCI Slot 7)"} 1

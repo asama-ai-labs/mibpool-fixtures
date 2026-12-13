@@ -1,0 +1,431 @@
+# HELP snmp_server_chassis_health_info Overall BMC chassis health rollup for the server. Info metric (value always 1). Label health is a normalized status string (Allowed health values: OK, Warning, Critical, Unknown. Vendor SNMP codes are mapped via shared/class enums.) Use this as the top-level hardware health signal before drilling into component health_* metrics.
+# TYPE snmp_server_chassis_health_info gauge
+snmp_server_chassis_health_info{health="Critical"} 1
+# HELP snmp_server_drive_failure_predicted Drive SMART / failure-predicted flag from the BMC (1 = failure predicted / alert asserted, 0 = clear). Redfish parity with redfish_storage_drive_failure_predicted. Labels id/name identify the drive.
+# TYPE snmp_server_drive_failure_predicted gauge
+snmp_server_drive_failure_predicted{id="10",name="PCIe SSD in Slot 7 in Bay 1"} 0
+snmp_server_drive_failure_predicted{id="11",name="PCIe SSD in Slot 12 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="12",name="PCIe SSD in Slot 13 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="13",name="PCIe SSD in Slot 14 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="14",name="PCIe SSD in Slot 15 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="15",name="PCIe SSD in Slot 16 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="16",name="PCIe SSD in Slot 17 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="17",name="PCIe SSD in Slot 18 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="18",name="PCIe SSD in Slot 19 in Bay 2"} 0
+snmp_server_drive_failure_predicted{id="1",name="SSD 0"} 0
+snmp_server_drive_failure_predicted{id="2",name="SSD 1"} 0
+snmp_server_drive_failure_predicted{id="3",name="PCIe SSD in Slot 0 in Bay 1"} 0
+snmp_server_drive_failure_predicted{id="4",name="PCIe SSD in Slot 1 in Bay 1"} 0
+snmp_server_drive_failure_predicted{id="5",name="PCIe SSD in Slot 2 in Bay 1"} 0
+snmp_server_drive_failure_predicted{id="6",name="PCIe SSD in Slot 3 in Bay 1"} 0
+snmp_server_drive_failure_predicted{id="7",name="PCIe SSD in Slot 4 in Bay 1"} 0
+snmp_server_drive_failure_predicted{id="8",name="PCIe SSD in Slot 5 in Bay 1"} 0
+snmp_server_drive_failure_predicted{id="9",name="PCIe SSD in Slot 6 in Bay 1"} 0
+# HELP snmp_server_drive_health_info Per-drive health status. Info metric (value always 1). Labels id/name identify the drive; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_drive_health_info gauge
+snmp_server_drive_health_info{health="OK",id="10",name="PCIe SSD in Slot 7 in Bay 1"} 1
+snmp_server_drive_health_info{health="OK",id="11",name="PCIe SSD in Slot 12 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="12",name="PCIe SSD in Slot 13 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="13",name="PCIe SSD in Slot 14 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="14",name="PCIe SSD in Slot 15 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="15",name="PCIe SSD in Slot 16 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="16",name="PCIe SSD in Slot 17 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="17",name="PCIe SSD in Slot 18 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="18",name="PCIe SSD in Slot 19 in Bay 2"} 1
+snmp_server_drive_health_info{health="OK",id="1",name="SSD 0"} 1
+snmp_server_drive_health_info{health="OK",id="2",name="SSD 1"} 1
+snmp_server_drive_health_info{health="OK",id="3",name="PCIe SSD in Slot 0 in Bay 1"} 1
+snmp_server_drive_health_info{health="OK",id="4",name="PCIe SSD in Slot 1 in Bay 1"} 1
+snmp_server_drive_health_info{health="OK",id="5",name="PCIe SSD in Slot 2 in Bay 1"} 1
+snmp_server_drive_health_info{health="OK",id="6",name="PCIe SSD in Slot 3 in Bay 1"} 1
+snmp_server_drive_health_info{health="OK",id="7",name="PCIe SSD in Slot 4 in Bay 1"} 1
+snmp_server_drive_health_info{health="OK",id="8",name="PCIe SSD in Slot 5 in Bay 1"} 1
+snmp_server_drive_health_info{health="OK",id="9",name="PCIe SSD in Slot 6 in Bay 1"} 1
+# HELP snmp_server_drive_predicted_media_life_percent Remaining SSD/NVMe rated write endurance as a percentage (100 = unused, 0 = exhausted). Redfish parity with redfish_storage_drive_predicted_media_life_percent. HPE sources that report endurance *used* are inverted to remaining. Labels id/name identify the drive.
+# TYPE snmp_server_drive_predicted_media_life_percent gauge
+snmp_server_drive_predicted_media_life_percent{id="10",name="PCIe SSD in Slot 7 in Bay 1"} 99
+snmp_server_drive_predicted_media_life_percent{id="11",name="PCIe SSD in Slot 12 in Bay 2"} 99
+snmp_server_drive_predicted_media_life_percent{id="12",name="PCIe SSD in Slot 13 in Bay 2"} 99
+snmp_server_drive_predicted_media_life_percent{id="13",name="PCIe SSD in Slot 14 in Bay 2"} 99
+snmp_server_drive_predicted_media_life_percent{id="14",name="PCIe SSD in Slot 15 in Bay 2"} 99
+snmp_server_drive_predicted_media_life_percent{id="15",name="PCIe SSD in Slot 16 in Bay 2"} 99
+snmp_server_drive_predicted_media_life_percent{id="16",name="PCIe SSD in Slot 17 in Bay 2"} 99
+snmp_server_drive_predicted_media_life_percent{id="17",name="PCIe SSD in Slot 18 in Bay 2"} 99
+snmp_server_drive_predicted_media_life_percent{id="18",name="PCIe SSD in Slot 19 in Bay 2"} 98
+snmp_server_drive_predicted_media_life_percent{id="1",name="SSD 0"} 100
+snmp_server_drive_predicted_media_life_percent{id="2",name="SSD 1"} 100
+snmp_server_drive_predicted_media_life_percent{id="3",name="PCIe SSD in Slot 0 in Bay 1"} 99
+snmp_server_drive_predicted_media_life_percent{id="4",name="PCIe SSD in Slot 1 in Bay 1"} 99
+snmp_server_drive_predicted_media_life_percent{id="5",name="PCIe SSD in Slot 2 in Bay 1"} 99
+snmp_server_drive_predicted_media_life_percent{id="6",name="PCIe SSD in Slot 3 in Bay 1"} 99
+snmp_server_drive_predicted_media_life_percent{id="7",name="PCIe SSD in Slot 4 in Bay 1"} 98
+snmp_server_drive_predicted_media_life_percent{id="8",name="PCIe SSD in Slot 5 in Bay 1"} 98
+snmp_server_drive_predicted_media_life_percent{id="9",name="PCIe SSD in Slot 6 in Bay 1"} 99
+# HELP snmp_server_drive_state_info Operational state of a physical drive (ready/online/etc. as normalized). Info metric (value always 1). Labels id/name identify the drive; state is normalized when an enum mapping exists.
+# TYPE snmp_server_drive_state_info gauge
+snmp_server_drive_state_info{id="10",name="PCIe SSD in Slot 7 in Bay 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="11",name="PCIe SSD in Slot 12 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="12",name="PCIe SSD in Slot 13 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="13",name="PCIe SSD in Slot 14 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="14",name="PCIe SSD in Slot 15 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="15",name="PCIe SSD in Slot 16 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="16",name="PCIe SSD in Slot 17 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="17",name="PCIe SSD in Slot 18 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="18",name="PCIe SSD in Slot 19 in Bay 2",state="Enabled"} 1
+snmp_server_drive_state_info{id="1",name="SSD 0",state="Enabled"} 1
+snmp_server_drive_state_info{id="2",name="SSD 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="3",name="PCIe SSD in Slot 0 in Bay 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="4",name="PCIe SSD in Slot 1 in Bay 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="5",name="PCIe SSD in Slot 2 in Bay 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="6",name="PCIe SSD in Slot 3 in Bay 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="7",name="PCIe SSD in Slot 4 in Bay 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="8",name="PCIe SSD in Slot 5 in Bay 1",state="Enabled"} 1
+snmp_server_drive_state_info{id="9",name="PCIe SSD in Slot 6 in Bay 1",state="Enabled"} 1
+# HELP snmp_server_intrusion_info Chassis intrusion / physical security sensor state from the BMC. Info metric (value always 1). Labels id and location identify the sensor; status is the vendor-reported intrusion state (may be numeric or string depending on mapping).
+# TYPE snmp_server_intrusion_info gauge
+snmp_server_intrusion_info{id="1",location="System Board Intrusion",status="3"} 1
+# HELP snmp_server_memory_health_info Per-DIMM health status. Info metric (value always 1). Labels id/slot identify the module; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_memory_health_info gauge
+snmp_server_memory_health_info{health="OK",id="1",slot="DIMM.Socket.A3"} 1
+snmp_server_memory_health_info{health="OK",id="2",slot="DIMM.Socket.B4"} 1
+snmp_server_memory_health_info{health="OK",id="3",slot="DIMM.Socket.B3"} 1
+snmp_server_memory_health_info{health="OK",id="4",slot="DIMM.Socket.B2"} 1
+snmp_server_memory_health_info{health="OK",id="5",slot="DIMM.Socket.A1"} 1
+snmp_server_memory_health_info{health="OK",id="6",slot="DIMM.Socket.A2"} 1
+snmp_server_memory_health_info{health="OK",id="7",slot="DIMM.Socket.B1"} 1
+snmp_server_memory_health_info{health="OK",id="8",slot="DIMM.Socket.A4"} 1
+# HELP snmp_server_network_adapter_health_info Network adapter / NIC port health. Info metric (value always 1). Labels id/name/fqdd identify the port; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_network_adapter_health_info gauge
+snmp_server_network_adapter_health_info{fqdd="NIC.Embedded.1-1-1",health="OK",id="3",name="NIC.Embedded.1-1-1"} 1
+snmp_server_network_adapter_health_info{fqdd="NIC.Embedded.2-1-1",health="OK",id="4",name="NIC.Embedded.2-1-1"} 1
+snmp_server_network_adapter_health_info{fqdd="NIC.Slot.3-1-1",health="OK",id="1",name="NIC.Slot.3-1-1"} 1
+snmp_server_network_adapter_health_info{fqdd="NIC.Slot.3-2-1",health="OK",id="2",name="NIC.Slot.3-2-1"} 1
+# HELP snmp_server_pcie_device_health_info Health of a PCIe device from the BMC inventory table. Info metric (value always 1). Labels id/name identify the device; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_pcie_device_health_info gauge
+snmp_server_pcie_device_health_info{health="OK",id="10",name="NetXtreme-E P2100D BCM57508 2x100G QSFP PCIE"} 1
+snmp_server_pcie_device_health_info{health="OK",id="11",name="NetXtreme-E P2100D BCM57508 2x100G QSFP PCIE"} 1
+snmp_server_pcie_device_health_info{health="OK",id="12",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="13",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="14",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="15",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="16",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="17",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="18",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="19",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="1",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="20",name="FCH LPC Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="21",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="22",name="FCH SMBus Controller"} 1
+snmp_server_pcie_device_health_info{health="OK",id="23",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="24",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="25",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="26",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="27",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="28",name="Starship/Matisse GPP Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="29",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="2",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="30",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="31",name="Integrated Matrox G200eW3 Graphics Controller"} 1
+snmp_server_pcie_device_health_info{health="OK",id="32",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="33",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="34",name="PowerEdge Rx5xx LOM Board"} 1
+snmp_server_pcie_device_health_info{health="OK",id="35",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="36",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="37",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="38",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="39",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="3",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="40",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="41",name="Starship USB 3.0 Host Controller"} 1
+snmp_server_pcie_device_health_info{health="OK",id="42",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="43",name="Starship/Matisse Root Complex"} 1
+snmp_server_pcie_device_health_info{health="OK",id="44",name="FCH SATA Controller [AHCI mode]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="45",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="46",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="47",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="48",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="49",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="4",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="50",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="51",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="52",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="53",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="54",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="55",name="PowerEdge Rx5xx LOM Board"} 1
+snmp_server_pcie_device_health_info{health="OK",id="56",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="57",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="58",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="59",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="5",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="60",name="Starship USB 3.0 Host Controller"} 1
+snmp_server_pcie_device_health_info{health="OK",id="61",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="62",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="63",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="64",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="65",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="66",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="67",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="68",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="69",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="6",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="70",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="71",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="72",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="73",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="74",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="75",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="76",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="77",name="Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B]"} 1
+snmp_server_pcie_device_health_info{health="OK",id="78",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="79",name="Starship/Matisse Root Complex"} 1
+snmp_server_pcie_device_health_info{health="OK",id="7",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="8",name="Starship/Matisse PCIe Dummy Host Bridge"} 1
+snmp_server_pcie_device_health_info{health="OK",id="9",name="BOSS-S1 Adapter"} 1
+# HELP snmp_server_power_voltage_health_info Health of a monitored voltage rail. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_power_voltage_health_info gauge
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="10",name="CPU1 MEMEFGH VDD PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="11",name="CPU1 MEMEFGH VPP PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="12",name="CPU1 MEMEFGH VTT PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="13",name="CPU1 VCORE PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="14",name="CPU1 SOC RUN"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="15",name="CPU1 SOC S5 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="16",name="CPU2 MEMABCD VDD PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="17",name="CPU2 MEMABCD VPP PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="18",name="CPU2 MEMABCD VTT PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="19",name="CPU2 MEMEFGH VDD PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="1",name="PS1 Voltage 1"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="20",name="CPU2 MEMEFGH VPP PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="21",name="CPU2 MEMEFGH VTT PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="22",name="CPU2 VCORE PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="23",name="CPU2 SOC RUN"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="24",name="CPU2 SOC S5 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="25",name="System Board BP0 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="26",name="System Board BP1 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="27",name="System Board BP2 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="28",name="System Board BP3 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="29",name="System Board BP4 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="2",name="PS2 Voltage 2"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="30",name="System Board V18 P1 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="31",name="System Board V18 P2 PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="32",name="System Board 3.3V A PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="33",name="System Board 3.3V B PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="34",name="System Board 5V SW PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="35",name="System Board BMC SW PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="36",name="OCP PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="37",name="System Board OCP1 HP SW PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="38",name="System Board BATT PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="39",name="CPU1 VCORE VR"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="3",name="System Board Pfault Fail Safe"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="40",name="CPU2 VCORE VR"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="41",name="CPU1 MEMABCD VR"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="42",name="CPU1 MEMEFGH VR"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="43",name="CPU2 MEMABCD VR"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="44",name="CPU2 MEMEFGH VR"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="4",name="System Board DIMM VSHORT"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="5",name="System Board PS1 PG FAIL"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="6",name="System Board PS2 PG FAIL"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="7",name="CPU1 MEMABCD VDD PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="8",name="CPU1 MEMABCD VPP PG"} 1
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="9",name="CPU1 MEMABCD VTT PG"} 1
+# HELP snmp_server_power_voltage_info Identity/presence of a monitored voltage rail. Info metric (value always 1). Use with snmp_server_power_voltage_output and *_health_info / *_state_info on the same name/id.
+# TYPE snmp_server_power_voltage_info gauge
+snmp_server_power_voltage_info{chassis_id="1",id="10",name="CPU1 MEMEFGH VDD PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="11",name="CPU1 MEMEFGH VPP PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="12",name="CPU1 MEMEFGH VTT PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="13",name="CPU1 VCORE PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="14",name="CPU1 SOC RUN"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="15",name="CPU1 SOC S5 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="16",name="CPU2 MEMABCD VDD PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="17",name="CPU2 MEMABCD VPP PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="18",name="CPU2 MEMABCD VTT PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="19",name="CPU2 MEMEFGH VDD PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="1",name="PS1 Voltage 1"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="20",name="CPU2 MEMEFGH VPP PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="21",name="CPU2 MEMEFGH VTT PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="22",name="CPU2 VCORE PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="23",name="CPU2 SOC RUN"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="24",name="CPU2 SOC S5 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="25",name="System Board BP0 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="26",name="System Board BP1 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="27",name="System Board BP2 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="28",name="System Board BP3 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="29",name="System Board BP4 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="2",name="PS2 Voltage 2"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="30",name="System Board V18 P1 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="31",name="System Board V18 P2 PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="32",name="System Board 3.3V A PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="33",name="System Board 3.3V B PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="34",name="System Board 5V SW PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="35",name="System Board BMC SW PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="36",name="OCP PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="37",name="System Board OCP1 HP SW PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="38",name="System Board BATT PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="39",name="CPU1 VCORE VR"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="3",name="System Board Pfault Fail Safe"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="40",name="CPU2 VCORE VR"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="41",name="CPU1 MEMABCD VR"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="42",name="CPU1 MEMEFGH VR"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="43",name="CPU2 MEMABCD VR"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="44",name="CPU2 MEMEFGH VR"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="4",name="System Board DIMM VSHORT"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="5",name="System Board PS1 PG FAIL"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="6",name="System Board PS2 PG FAIL"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="7",name="CPU1 MEMABCD VDD PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="8",name="CPU1 MEMABCD VPP PG"} 1
+snmp_server_power_voltage_info{chassis_id="1",id="9",name="CPU1 MEMABCD VTT PG"} 1
+# HELP snmp_server_power_voltage_output Voltage rail output reading in volts (system board / CPU / DIMM rails, etc.). Redfish Power.Voltages parity. Labels name and id identify the rail.
+# TYPE snmp_server_power_voltage_output gauge
+snmp_server_power_voltage_output{chassis_id="1",id="1",name="PS1 Voltage 1"} 228
+snmp_server_power_voltage_output{chassis_id="1",id="2",name="PS2 Voltage 2"} 232
+snmp_server_power_voltage_output{chassis_id="1",id="39",name="CPU1 VCORE VR"} 1.1300000000000001
+snmp_server_power_voltage_output{chassis_id="1",id="40",name="CPU2 VCORE VR"} 1.1500000000000001
+snmp_server_power_voltage_output{chassis_id="1",id="41",name="CPU1 MEMABCD VR"} 1.22
+snmp_server_power_voltage_output{chassis_id="1",id="42",name="CPU1 MEMEFGH VR"} 1.22
+snmp_server_power_voltage_output{chassis_id="1",id="43",name="CPU2 MEMABCD VR"} 1.22
+snmp_server_power_voltage_output{chassis_id="1",id="44",name="CPU2 MEMEFGH VR"} 1.22
+# HELP snmp_server_power_voltage_state_info Operational state of a monitored voltage rail. Info metric (value always 1). Label state is normalized. Allowed state values: Enabled, Disabled, StandbyOffline. Distinct from health: state describes enablement/presence; health describes fault severity.
+# TYPE snmp_server_power_voltage_state_info gauge
+snmp_server_power_voltage_state_info{chassis_id="1",id="10",name="CPU1 MEMEFGH VDD PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="11",name="CPU1 MEMEFGH VPP PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="12",name="CPU1 MEMEFGH VTT PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="13",name="CPU1 VCORE PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="14",name="CPU1 SOC RUN",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="15",name="CPU1 SOC S5 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="16",name="CPU2 MEMABCD VDD PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="17",name="CPU2 MEMABCD VPP PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="18",name="CPU2 MEMABCD VTT PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="19",name="CPU2 MEMEFGH VDD PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="1",name="PS1 Voltage 1",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="20",name="CPU2 MEMEFGH VPP PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="21",name="CPU2 MEMEFGH VTT PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="22",name="CPU2 VCORE PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="23",name="CPU2 SOC RUN",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="24",name="CPU2 SOC S5 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="25",name="System Board BP0 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="26",name="System Board BP1 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="27",name="System Board BP2 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="28",name="System Board BP3 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="29",name="System Board BP4 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="2",name="PS2 Voltage 2",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="30",name="System Board V18 P1 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="31",name="System Board V18 P2 PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="32",name="System Board 3.3V A PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="33",name="System Board 3.3V B PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="34",name="System Board 5V SW PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="35",name="System Board BMC SW PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="36",name="OCP PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="37",name="System Board OCP1 HP SW PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="38",name="System Board BATT PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="39",name="CPU1 VCORE VR",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="3",name="System Board Pfault Fail Safe",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="40",name="CPU2 VCORE VR",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="41",name="CPU1 MEMABCD VR",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="42",name="CPU1 MEMEFGH VR",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="43",name="CPU2 MEMABCD VR",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="44",name="CPU2 MEMEFGH VR",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="4",name="System Board DIMM VSHORT",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="5",name="System Board PS1 PG FAIL",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="6",name="System Board PS2 PG FAIL",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="7",name="CPU1 MEMABCD VDD PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="8",name="CPU1 MEMABCD VPP PG",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="1",id="9",name="CPU1 MEMABCD VTT PG",state="Enabled"} 1
+# HELP snmp_server_powersupply_health_info Per-PSU health status. Info metric (value always 1). Labels id/name/fqdd identify the supply; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_powersupply_health_info gauge
+snmp_server_powersupply_health_info{fqdd="PSU.Slot.1",health="OK",id="1",name="PSU.Slot.1"} 1
+snmp_server_powersupply_health_info{fqdd="PSU.Slot.2",health="OK",id="2",name="PSU.Slot.2"} 1
+# HELP snmp_server_powersupply_input_volts Per-PSU AC/DC input voltage in volts. Intended for Redfish parity with redfish_powersupply_input_volts. Labels name/id identify the power supply; chassis_id when present.
+# TYPE snmp_server_powersupply_input_volts gauge
+snmp_server_powersupply_input_volts{chassis_id="1",id="1",name="PSU1"} 228
+snmp_server_powersupply_input_volts{chassis_id="1",id="2",name="PSU2"} 232
+# HELP snmp_server_powersupply_redundancy_info Chassis power-supply redundancy status from the BMC. Info metric (value always 1). Label status is the redundancy state (full/degraded/lost/etc. when mapped); chassis_id when present.
+# TYPE snmp_server_powersupply_redundancy_info gauge
+snmp_server_powersupply_redundancy_info{chassis_id="1",status="Degraded"} 1
+# HELP snmp_server_powersupply_state_info Per-PSU operational / sensor state. Info metric (value always 1). Labels id/name/fqdd identify the supply; state is normalized when an enum mapping exists.
+# TYPE snmp_server_powersupply_state_info gauge
+snmp_server_powersupply_state_info{id="1",name="PS1 Status",state="Enabled"} 1
+snmp_server_powersupply_state_info{id="2",name="PS2 Status",state="Enabled"} 1
+# HELP snmp_server_powersupply_total_consumed_watts Total instantaneous electrical power consumed by the server chassis in watts (system-level power meter, not per-PSU). Label name identifies the power reading context when the BMC exposes more than one aggregate meter.
+# TYPE snmp_server_powersupply_total_consumed_watts gauge
+snmp_server_powersupply_total_consumed_watts{name="System Board Pwr Consumption"} 396
+# HELP snmp_server_processor_health_info Per-CPU health status. Info metric (value always 1). Labels id/socket identify the processor; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_processor_health_info gauge
+snmp_server_processor_health_info{health="OK",id="1",socket="CPU.Socket.2"} 1
+snmp_server_processor_health_info{health="OK",id="2",socket="CPU.Socket.1"} 1
+# HELP snmp_server_storage_controller_health_info Storage controller health status. Info metric (value always 1). Labels id/name identify the controller; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_storage_controller_health_info gauge
+snmp_server_storage_controller_health_info{health="OK",id="1",name="BOSS-S1 (PCI Slot 5)"} 1
+# HELP snmp_server_storage_volume_health_info Virtual disk / volume health status. Info metric (value always 1). Labels id/name/fqdd identify the volume; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_storage_volume_health_info gauge
+snmp_server_storage_volume_health_info{fqdd="Disk.Virtual.0:AHCI.Slot.5-1",health="OK",id="1",name="OS DISK"} 1
+# HELP snmp_server_thermal_fan_health_info Health of a BMC-managed cooling fan. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown. Pair with snmp_server_thermal_fan_speed_rpm for the same fan_name/id.
+# TYPE snmp_server_thermal_fan_health_info gauge
+snmp_server_thermal_fan_health_info{chassis_id="1",fan_name="System Board Fan1A",health="OK",id="1"} 1
+snmp_server_thermal_fan_health_info{chassis_id="1",fan_name="System Board Fan2A",health="OK",id="2"} 1
+snmp_server_thermal_fan_health_info{chassis_id="1",fan_name="System Board Fan3A",health="OK",id="3"} 1
+snmp_server_thermal_fan_health_info{chassis_id="1",fan_name="System Board Fan4A",health="OK",id="4"} 1
+snmp_server_thermal_fan_health_info{chassis_id="1",fan_name="System Board Fan5A",health="OK",id="5"} 1
+snmp_server_thermal_fan_health_info{chassis_id="1",fan_name="System Board Fan6A",health="OK",id="6"} 1
+# HELP snmp_server_thermal_fan_lower_threshold_critical Lower critical threshold the BMC applies to a cooling fan, in the same unit as snmp_server_thermal_fan_speed_rpm. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_fan_lower_threshold_critical.
+# TYPE snmp_server_thermal_fan_lower_threshold_critical gauge
+snmp_server_thermal_fan_lower_threshold_critical{chassis_id="1",fan_name="System Board Fan1A",id="1"} 480
+snmp_server_thermal_fan_lower_threshold_critical{chassis_id="1",fan_name="System Board Fan2A",id="2"} 480
+snmp_server_thermal_fan_lower_threshold_critical{chassis_id="1",fan_name="System Board Fan3A",id="3"} 480
+snmp_server_thermal_fan_lower_threshold_critical{chassis_id="1",fan_name="System Board Fan4A",id="4"} 480
+snmp_server_thermal_fan_lower_threshold_critical{chassis_id="1",fan_name="System Board Fan5A",id="5"} 480
+snmp_server_thermal_fan_lower_threshold_critical{chassis_id="1",fan_name="System Board Fan6A",id="6"} 480
+# HELP snmp_server_thermal_fan_lower_threshold_noncritical Lower non-critical (warning) threshold the BMC applies to a cooling fan, in the same unit as snmp_server_thermal_fan_speed_rpm. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_fan_lower_threshold_noncritical.
+# TYPE snmp_server_thermal_fan_lower_threshold_noncritical gauge
+snmp_server_thermal_fan_lower_threshold_noncritical{chassis_id="1",fan_name="System Board Fan1A",id="1"} 840
+snmp_server_thermal_fan_lower_threshold_noncritical{chassis_id="1",fan_name="System Board Fan2A",id="2"} 840
+snmp_server_thermal_fan_lower_threshold_noncritical{chassis_id="1",fan_name="System Board Fan3A",id="3"} 840
+snmp_server_thermal_fan_lower_threshold_noncritical{chassis_id="1",fan_name="System Board Fan4A",id="4"} 840
+snmp_server_thermal_fan_lower_threshold_noncritical{chassis_id="1",fan_name="System Board Fan5A",id="5"} 840
+snmp_server_thermal_fan_lower_threshold_noncritical{chassis_id="1",fan_name="System Board Fan6A",id="6"} 840
+# HELP snmp_server_thermal_fan_speed_rpm Cooling fan rotational speed in revolutions per minute (RPM) as reported by the BMC. Labels fan_name and id identify the fan; chassis_id is set when present.
+# TYPE snmp_server_thermal_fan_speed_rpm gauge
+snmp_server_thermal_fan_speed_rpm{chassis_id="1",fan_name="System Board Fan1A",id="1"} 6240
+snmp_server_thermal_fan_speed_rpm{chassis_id="1",fan_name="System Board Fan2A",id="2"} 6240
+snmp_server_thermal_fan_speed_rpm{chassis_id="1",fan_name="System Board Fan3A",id="3"} 6240
+snmp_server_thermal_fan_speed_rpm{chassis_id="1",fan_name="System Board Fan4A",id="4"} 6240
+snmp_server_thermal_fan_speed_rpm{chassis_id="1",fan_name="System Board Fan5A",id="5"} 6240
+snmp_server_thermal_fan_speed_rpm{chassis_id="1",fan_name="System Board Fan6A",id="6"} 6240
+# HELP snmp_server_thermal_fan_state_info Operational state of a cooling fan (enabled/disabled/etc.). Info metric (value always 1). Labels fan_name/id identify the fan; state is normalized. Allowed state values: Enabled, Disabled, StandbyOffline.
+# TYPE snmp_server_thermal_fan_state_info gauge
+snmp_server_thermal_fan_state_info{chassis_id="1",fan_name="System Board Fan1A",id="1",state="Enabled"} 1
+snmp_server_thermal_fan_state_info{chassis_id="1",fan_name="System Board Fan2A",id="2",state="Enabled"} 1
+snmp_server_thermal_fan_state_info{chassis_id="1",fan_name="System Board Fan3A",id="3",state="Enabled"} 1
+snmp_server_thermal_fan_state_info{chassis_id="1",fan_name="System Board Fan4A",id="4",state="Enabled"} 1
+snmp_server_thermal_fan_state_info{chassis_id="1",fan_name="System Board Fan5A",id="5",state="Enabled"} 1
+snmp_server_thermal_fan_state_info{chassis_id="1",fan_name="System Board Fan6A",id="6",state="Enabled"} 1
+# HELP snmp_server_thermal_sensor_health_info Health of a BMC thermal/temperature sensor. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown. Correlate with snmp_server_thermal_sensor_temperature on the same sensor_name/id.
+# TYPE snmp_server_thermal_sensor_health_info gauge
+snmp_server_thermal_sensor_health_info{chassis_id="1",health="OK",id="1",sensor_name="CPU1 Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="1",health="OK",id="2",sensor_name="CPU2 Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="1",health="OK",id="3",sensor_name="System Board Inlet Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="1",health="OK",id="4",sensor_name="System Board Exhaust Temp"} 1
+# HELP snmp_server_thermal_sensor_lower_threshold_critical Lower critical threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_lower_threshold_critical.
+# TYPE snmp_server_thermal_sensor_lower_threshold_critical gauge
+snmp_server_thermal_sensor_lower_threshold_critical{chassis_id="1",id="1",sensor_name="CPU1 Temp"} 3
+snmp_server_thermal_sensor_lower_threshold_critical{chassis_id="1",id="2",sensor_name="CPU2 Temp"} 3
+snmp_server_thermal_sensor_lower_threshold_critical{chassis_id="1",id="3",sensor_name="System Board Inlet Temp"} -7
+snmp_server_thermal_sensor_lower_threshold_critical{chassis_id="1",id="4",sensor_name="System Board Exhaust Temp"} 3
+# HELP snmp_server_thermal_sensor_lower_threshold_noncritical Lower non-critical (warning) threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_lower_threshold_noncritical.
+# TYPE snmp_server_thermal_sensor_lower_threshold_noncritical gauge
+snmp_server_thermal_sensor_lower_threshold_noncritical{chassis_id="1",id="3",sensor_name="System Board Inlet Temp"} 3
+snmp_server_thermal_sensor_lower_threshold_noncritical{chassis_id="1",id="4",sensor_name="System Board Exhaust Temp"} 8
+# HELP snmp_server_thermal_sensor_temperature Instantaneous temperature reading from a BMC thermal sensor, in degrees Celsius. Labels identify the sensor (sensor_name, id) and chassis_id when the BMC exposes multi-chassis indexing. Typical sources include inlet, CPU, and system-board sensors.
+# TYPE snmp_server_thermal_sensor_temperature gauge
+snmp_server_thermal_sensor_temperature{chassis_id="1",id="1",sensor_name="CPU1 Temp"} 53
+snmp_server_thermal_sensor_temperature{chassis_id="1",id="2",sensor_name="CPU2 Temp"} 51
+snmp_server_thermal_sensor_temperature{chassis_id="1",id="3",sensor_name="System Board Inlet Temp"} 24
+snmp_server_thermal_sensor_temperature{chassis_id="1",id="4",sensor_name="System Board Exhaust Temp"} 39
+# HELP snmp_server_thermal_sensor_upper_threshold_critical Upper critical threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_upper_threshold_critical.
+# TYPE snmp_server_thermal_sensor_upper_threshold_critical gauge
+snmp_server_thermal_sensor_upper_threshold_critical{chassis_id="1",id="1",sensor_name="CPU1 Temp"} 100
+snmp_server_thermal_sensor_upper_threshold_critical{chassis_id="1",id="2",sensor_name="CPU2 Temp"} 100
+snmp_server_thermal_sensor_upper_threshold_critical{chassis_id="1",id="3",sensor_name="System Board Inlet Temp"} 42
+snmp_server_thermal_sensor_upper_threshold_critical{chassis_id="1",id="4",sensor_name="System Board Exhaust Temp"} 80
+# HELP snmp_server_thermal_sensor_upper_threshold_noncritical Upper non-critical (warning) threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_upper_threshold_noncritical.
+# TYPE snmp_server_thermal_sensor_upper_threshold_noncritical gauge
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="1",id="3",sensor_name="System Board Inlet Temp"} 38
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="1",id="4",sensor_name="System Board Exhaust Temp"} 75

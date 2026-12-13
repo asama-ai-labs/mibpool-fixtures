@@ -1,0 +1,77 @@
+# HELP snmp_server_bios_info System BIOS/UEFI firmware inventory. Info metric (value always 1). Labels version, release_date, and manufacturer describe the installed BIOS image.
+# TYPE snmp_server_bios_info gauge
+snmp_server_bios_info{version="U30 v3.34 (09/30/2024)"} 1
+# HELP snmp_server_bmc_info Baseboard Management Controller (iDRAC/iLO/XCC) identity. Info metric (value always 1). Label firmware_version is the BMC firmware version string.
+# TYPE snmp_server_bmc_info gauge
+snmp_server_bmc_info{firmware_version="3.10 Dec 12 2024"} 1
+# HELP snmp_server_drive_info Physical storage drive inventory (HDD/SSD/NVMe as exposed by the BMC). Info metric (value always 1). Labels id/name/fqdd identify the drive; capacity_bytes is size as a label string; media_type distinguishes media class when available.
+# TYPE snmp_server_drive_info gauge
+snmp_server_drive_info{capacity_bytes="120033640448",id="2",media_type="3",model="LITEON IT ECE-120NAS",serial_number="DUMMY-SN-0107"} 1
+snmp_server_drive_info{capacity_bytes="120033640448",id="3",media_type="3",model="LITEON IT ECE-120NAS",serial_number="DUMMY-SN-0108"} 1
+# HELP snmp_server_firmware_info Installed firmware inventory for BMC-managed components (BIOS, NIC, storage, CPLD, etc.). Info metric (value always 1). Label component names the firmware target; firmware_version is the version string.
+# TYPE snmp_server_firmware_info gauge
+snmp_server_firmware_info{component="Embedded Video Controller",firmware_version="2.5"} 1
+snmp_server_firmware_info{component="HP Ethernet 10Gb 2-port 561FLR-T Adapter",firmware_version="1.2836.0"} 1
+snmp_server_firmware_info{component="HPE Smart Array P408i-a SR Gen10",firmware_version="6.22"} 1
+snmp_server_firmware_info{component="HPE Smart Storage Energy Pack 1 Firmware",firmware_version="0.70"} 1
+snmp_server_firmware_info{component="Innovation Engine (IE) Firmware",firmware_version="0.2.3.0"} 1
+snmp_server_firmware_info{component="Intel(R) Gigabit 2P I350-t Adapter",firmware_version="18.0.17"} 1
+snmp_server_firmware_info{component="Intelligent Platform Abstraction Data",firmware_version="16.5.0 Build 53"} 1
+snmp_server_firmware_info{component="Intelligent Provisioning",firmware_version="3.31.63"} 1
+snmp_server_firmware_info{component="Power Management Controller FW Bootloader",firmware_version="1.1"} 1
+snmp_server_firmware_info{component="Power Management Controller Firmware",firmware_version="1.0.8"} 1
+snmp_server_firmware_info{component="Redundant System ROM",firmware_version="U30 v3.00 (10/19/2023)"} 1
+snmp_server_firmware_info{component="Server Platform Services (SPS) Firmware",firmware_version="4.1.5.2"} 1
+snmp_server_firmware_info{component="System Programmable Logic Device",firmware_version="0x31"} 1
+snmp_server_firmware_info{component="System ROM",firmware_version="U30 v3.34 (09/30/2024)"} 1
+snmp_server_firmware_info{component="iLO",firmware_version="3.10 Dec 12 2024"} 1
+# HELP snmp_server_memory_info Installed DIMM/memory-module inventory. Info metric (value always 1). Labels id/slot locate the module; capacity_mib is size in mebibytes (label string); manufacturer, part_number, serial_number, speed_mhz, and max_speed_mhz when present.
+# TYPE snmp_server_memory_info gauge
+snmp_server_memory_info{capacity_mib="32768",id="0",manufacturer="HPE",max_speed_mhz="2666",part_number="440758-091",slot="PROC 1 DIMM 1",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="10",manufacturer="HPE",max_speed_mhz="2666",part_number="840758-091",slot="PROC 1 DIMM 11",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="11",manufacturer="HPE",max_speed_mhz="2400",part_number="809083-091",slot="PROC 1 DIMM 12",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="12",manufacturer="HPE",max_speed_mhz="2666",part_number="340758-091",slot="PROC 2 DIMM 1",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="13",manufacturer="HPE",max_speed_mhz="2666",part_number="440758-091",slot="PROC 2 DIMM 2",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="14",manufacturer="HPE",max_speed_mhz="2666",part_number="440758-091",slot="PROC 2 DIMM 3",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="15",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 2 DIMM 4",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="16",manufacturer="HPE",max_speed_mhz="2666",part_number="840758-091",slot="PROC 2 DIMM 5",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="17",manufacturer="HPE",max_speed_mhz="2666",part_number="840758-091",slot="PROC 2 DIMM 6",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="18",manufacturer="HPE",max_speed_mhz="2666",part_number="840758-091",slot="PROC 2 DIMM 7",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="19",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 2 DIMM 8",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="1",manufacturer="HPE",max_speed_mhz="2666",part_number="440758-091",slot="PROC 1 DIMM 2",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="20",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 2 DIMM 9",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="21",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 2 DIMM 10",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="22",manufacturer="HPE",max_speed_mhz="2400",part_number="809083-091",slot="PROC 2 DIMM 11",speed_mhz="2400"} 1
+snmp_server_memory_info{capacity_mib="32768",id="23",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 2 DIMM 12",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="2",manufacturer="HPE",max_speed_mhz="2666",part_number="340758-091",slot="PROC 1 DIMM 3",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="3",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 1 DIMM 4",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="4",manufacturer="HPE",max_speed_mhz="2666",part_number="840758-091",slot="PROC 1 DIMM 5",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="5",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 1 DIMM 6",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="6",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 1 DIMM 7",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="7",manufacturer="HPE",max_speed_mhz="2666",part_number="840758-091",slot="PROC 1 DIMM 8",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="8",manufacturer="UNKNOWN",max_speed_mhz="2666",part_number="NOT AVAILABLE",slot="PROC 1 DIMM 9",speed_mhz="2666"} 1
+snmp_server_memory_info{capacity_mib="32768",id="9",manufacturer="HPE",max_speed_mhz="2666",part_number="840758-091",slot="PROC 1 DIMM 10",speed_mhz="2666"} 1
+# HELP snmp_server_powersupply_info Power supply unit (PSU) inventory. Info metric (value always 1). Labels id/name/fqdd identify the PSU; capacity_watts is rated capacity; firmware_version and serial_number when present; input_voltage may be a descriptive string (e.g. AC range); part_number and fru_number when the BMC exposes FRU identity.
+# TYPE snmp_server_powersupply_info gauge
+snmp_server_powersupply_info{capacity_watts="800",firmware_version="1.01",id="1",name="PSU1",serial_number="DUMMY-SN-0109"} 1
+snmp_server_powersupply_info{capacity_watts="800",firmware_version="1.01",id="2",name="PSU2",serial_number="DUMMY-SN-0110"} 1
+# HELP snmp_server_powersupply_power_capacity_watts Rated or available power capacity in watts (per-PSU rated output/input capacity, or chassis available power budget). Redfish parity with redfish_powersupply_power_capacity_watts. Labels name/id identify the supply or meter; chassis_id when present.
+# TYPE snmp_server_powersupply_power_capacity_watts gauge
+snmp_server_powersupply_power_capacity_watts{chassis_id="0",id="1",name="DUMMY-SN-0109"} 800
+snmp_server_powersupply_power_capacity_watts{chassis_id="0",id="2",name="DUMMY-SN-0110"} 800
+# HELP snmp_server_processor_info Installed CPU/processor inventory. Info metric (value always 1). Labels id/socket identify the CPU; model, total_cores, total_threads, and speed_mhz describe capacity. Numeric capacity fields are encoded as label strings.
+# TYPE snmp_server_processor_info gauge
+snmp_server_processor_info{id="0",model="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",socket="1",speed_mhz="4000",total_cores="8",total_threads="16"} 1
+snmp_server_processor_info{id="1",model="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",socket="2",speed_mhz="4000",total_cores="8",total_threads="16"} 1
+# HELP snmp_server_storage_controller_info RAID/HBA storage controller inventory. Info metric (value always 1). Labels id/name identify the controller; firmware_version and driver_version when present.
+# TYPE snmp_server_storage_controller_info gauge
+snmp_server_storage_controller_info{id="0",name="               "} 1
+# HELP snmp_server_storage_enclosure_info Drive enclosure / external storage enclosure inventory when exposed by the BMC. Info metric (value always 1). Labels id/location identify the enclosure; model, serial_number, and firmware_version when present.
+# TYPE snmp_server_storage_enclosure_info gauge
+snmp_server_storage_enclosure_info{firmware_version="1",id="1",location="Port 2I Box 0"} 1
+# HELP snmp_server_storage_volume_info Virtual disk / logical volume inventory as exposed by the BMC RAID stack. Info metric (value always 1). Labels id/name/fqdd identify the volume; capacity_bytes and raid_level describe capacity/layout; state is the volume operational state string.
+# TYPE snmp_server_storage_volume_info gauge
+snmp_server_storage_volume_info{capacity_bytes="119997988864",id="1",name="00FAEA73DUMMY-SN-0112 2B14",raid_level="3"} 1
+# HELP snmp_server_system_info Server system identity from BMC inventory (one series per managed system). Info metric (value always 1). Labels carry manufacturer, model, serial_number, sku, hostname, and uuid when the vendor MIB exposes them. Primary key for joining other snmp_server_* inventory to a host.
+# TYPE snmp_server_system_info gauge
+snmp_server_system_info{manufacturer="HPE",model="ProLiant DL380 Gen10",serial_number="DUMMY-SN-0111",sku="P23465-B21"} 1

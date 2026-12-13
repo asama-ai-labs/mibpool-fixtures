@@ -1,0 +1,1607 @@
+# TYPE cpqDaAccelBackupPowerSource gauge
+cpqDaAccelBackupPowerSource{cpqDaAccelCntlrIndex="0"} 1
+# TYPE cpqDaAccelBadData gauge
+cpqDaAccelBadData{cpqDaAccelCntlrIndex="0"} 2
+# TYPE cpqDaAccelBattery gauge
+cpqDaAccelBattery{cpqDaAccelCntlrIndex="0"} 2
+# TYPE cpqDaAccelBoardCurrentTemp gauge
+cpqDaAccelBoardCurrentTemp{cpqDaAccelCntlrIndex="0"} -1
+# TYPE cpqDaAccelCapacitorCurrentTemp gauge
+cpqDaAccelCapacitorCurrentTemp{cpqDaAccelCntlrIndex="0"} -1
+# TYPE cpqDaAccelCntlrIndex gauge
+cpqDaAccelCntlrIndex{cpqDaAccelCntlrIndex="0"} 0
+# TYPE cpqDaAccelCondition gauge
+cpqDaAccelCondition{cpqDaAccelCntlrIndex="0"} 1
+# TYPE cpqDaAccelErrCode gauge
+cpqDaAccelErrCode{cpqDaAccelCntlrIndex="0"} 2
+# TYPE cpqDaAccelFailedBatteries gauge
+cpqDaAccelFailedBatteries{cpqDaAccelCntlrIndex="0",cpqDaAccelFailedBatteries=""} 1
+# TYPE cpqDaAccelMemory gauge
+cpqDaAccelMemory{cpqDaAccelCntlrIndex="0"} 0
+# TYPE cpqDaAccelMemoryDataWidth gauge
+cpqDaAccelMemoryDataWidth{cpqDaAccelCntlrIndex="0"} -1
+# TYPE cpqDaAccelMemoryTransferRate gauge
+cpqDaAccelMemoryTransferRate{cpqDaAccelCntlrIndex="0"} -1
+# TYPE cpqDaAccelReadCachePercent gauge
+cpqDaAccelReadCachePercent{cpqDaAccelCntlrIndex="0"} 0
+# TYPE cpqDaAccelReadErrs gauge
+cpqDaAccelReadErrs{cpqDaAccelCntlrIndex="0"} 0
+# TYPE cpqDaAccelReadMemory gauge
+cpqDaAccelReadMemory{cpqDaAccelCntlrIndex="0"} 0
+# TYPE cpqDaAccelSerialNumber gauge
+cpqDaAccelSerialNumber{cpqDaAccelCntlrIndex="0",cpqDaAccelSerialNumber="               "} 1
+# TYPE cpqDaAccelStatus gauge
+cpqDaAccelStatus{cpqDaAccelCntlrIndex="0"} 2
+# TYPE cpqDaAccelTotalMemory gauge
+cpqDaAccelTotalMemory{cpqDaAccelCntlrIndex="0"} 2.097152e+06
+# TYPE cpqDaAccelWriteCachePercent gauge
+cpqDaAccelWriteCachePercent{cpqDaAccelCntlrIndex="0"} 0
+# TYPE cpqDaAccelWriteErrs gauge
+cpqDaAccelWriteErrs{cpqDaAccelCntlrIndex="0"} 0
+# TYPE cpqDaCntlrASICEncptSelfTestStatus gauge
+cpqDaCntlrASICEncptSelfTestStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrAccessModuleStatus gauge
+cpqDaCntlrAccessModuleStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrBlinkTime gauge
+cpqDaCntlrBlinkTime{cpqDaCntlrIndex="0"} 4.294967295e+09
+# TYPE cpqDaCntlrBoardCondition gauge
+cpqDaCntlrBoardCondition{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrBoardStatus gauge
+cpqDaCntlrBoardStatus{cpqDaCntlrIndex="0"} 8
+# TYPE cpqDaCntlrCondition gauge
+cpqDaCntlrCondition{cpqDaCntlrIndex="0"} 2
+# TYPE cpqDaCntlrCurrentRole gauge
+cpqDaCntlrCurrentRole{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrCurrentTemp gauge
+cpqDaCntlrCurrentTemp{cpqDaCntlrIndex="0"} -1
+# TYPE cpqDaCntlrDaughterBoardType gauge
+cpqDaCntlrDaughterBoardType{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrDriveOwnership gauge
+cpqDaCntlrDriveOwnership{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrDriveWriteCacheState gauge
+cpqDaCntlrDriveWriteCacheState{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrEncryptCntlrPwdAvailStatus gauge
+cpqDaCntlrEncryptCntlrPwdAvailStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrEncryptCntlrPwdSetStatus gauge
+cpqDaCntlrEncryptCntlrPwdSetStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrEncryptCryptoOfficerPwdSetStatus gauge
+cpqDaCntlrEncryptCryptoOfficerPwdSetStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrEncryptCspNvramStatus gauge
+cpqDaCntlrEncryptCspNvramStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrEncryptFWLockStatus gauge
+cpqDaCntlrEncryptFWLockStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrEncryptedLogDrvCreationPolicy gauge
+cpqDaCntlrEncryptedLogDrvCreationPolicy{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrEncryptionStatus gauge
+cpqDaCntlrEncryptionStatus{cpqDaCntlrIndex="0"} 2
+# TYPE cpqDaCntlrExpandPriority gauge
+cpqDaCntlrExpandPriority{cpqDaCntlrIndex="0"} 54
+# TYPE cpqDaCntlrFWRev gauge
+cpqDaCntlrFWRev{cpqDaCntlrFWRev="6.22",cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrHBAModeOptionRomRev gauge
+cpqDaCntlrHBAModeOptionRomRev{cpqDaCntlrHBAModeOptionRomRev="",cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrHbaFWRev gauge
+cpqDaCntlrHbaFWRev{cpqDaCntlrHbaFWRev="",cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrHwLocation gauge
+cpqDaCntlrHwLocation{cpqDaCntlrHwLocation="Slot=0",cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrIndex gauge
+cpqDaCntlrIndex{cpqDaCntlrIndex="0"} 0
+# TYPE cpqDaCntlrLastLockupCode gauge
+cpqDaCntlrLastLockupCode{cpqDaCntlrIndex="0"} 0
+# TYPE cpqDaCntlrModel gauge
+cpqDaCntlrModel{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrNumberOfBuses gauge
+cpqDaCntlrNumberOfBuses{cpqDaCntlrIndex="0"} 0
+# TYPE cpqDaCntlrNumberOfExternalPorts gauge
+cpqDaCntlrNumberOfExternalPorts{cpqDaCntlrIndex="0"} 0
+# TYPE cpqDaCntlrNumberOfInternalPorts gauge
+cpqDaCntlrNumberOfInternalPorts{cpqDaCntlrIndex="0"} 2
+# TYPE cpqDaCntlrOperatingMode gauge
+cpqDaCntlrOperatingMode{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrOptionRomRev gauge
+cpqDaCntlrOptionRomRev{cpqDaCntlrIndex="0",cpqDaCntlrOptionRomRev=""} 1
+# TYPE cpqDaCntlrPartnerBoardCondition gauge
+cpqDaCntlrPartnerBoardCondition{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrPartnerBoardStatus gauge
+cpqDaCntlrPartnerBoardStatus{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrPartnerSerialNumber gauge
+cpqDaCntlrPartnerSerialNumber{cpqDaCntlrIndex="0",cpqDaCntlrPartnerSerialNumber=""} 1
+# TYPE cpqDaCntlrPartnerSlot gauge
+cpqDaCntlrPartnerSlot{cpqDaCntlrIndex="0"} -1
+# TYPE cpqDaCntlrProductRev gauge
+cpqDaCntlrProductRev{cpqDaCntlrIndex="0",cpqDaCntlrProductRev=""} 1
+# TYPE cpqDaCntlrRebuildPriority gauge
+cpqDaCntlrRebuildPriority{cpqDaCntlrIndex="0"} 100
+# TYPE cpqDaCntlrRedundancyError gauge
+cpqDaCntlrRedundancyError{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrRedundancyType gauge
+cpqDaCntlrRedundancyType{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrSerialNumber gauge
+cpqDaCntlrSerialNumber{cpqDaCntlrIndex="0",cpqDaCntlrSerialNumber="DUMMY-SN-0112 "} 1
+# TYPE cpqDaCntlrSlot gauge
+cpqDaCntlrSlot{cpqDaCntlrIndex="0"} 0
+# TYPE cpqDaCntlrStndIntr gauge
+cpqDaCntlrStndIntr{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaCntlrUnencryptedLogDrvCreationPolicy gauge
+cpqDaCntlrUnencryptedLogDrvCreationPolicy{cpqDaCntlrIndex="0"} 1
+# TYPE cpqDaLogDrvAutoRel gauge
+cpqDaLogDrvAutoRel{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 0
+# TYPE cpqDaLogDrvAvailSpares gauge
+cpqDaLogDrvAvailSpares{cpqDaLogDrvAvailSpares="",cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 1
+# TYPE cpqDaLogDrvBlinkTime gauge
+cpqDaLogDrvBlinkTime{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 4.294967295e+09
+# TYPE cpqDaLogDrvCacheVolAccelAssocType gauge
+cpqDaLogDrvCacheVolAccelAssocType{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 5
+# TYPE cpqDaLogDrvCacheVolIndex gauge
+cpqDaLogDrvCacheVolIndex{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} -1
+# TYPE cpqDaLogDrvCntlrIndex gauge
+cpqDaLogDrvCntlrIndex{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 0
+# TYPE cpqDaLogDrvCondition gauge
+cpqDaLogDrvCondition{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 2
+# TYPE cpqDaLogDrvEncryptionStatus gauge
+cpqDaLogDrvEncryptionStatus{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 3
+# TYPE cpqDaLogDrvFaultTol gauge
+cpqDaLogDrvFaultTol{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 3
+# TYPE cpqDaLogDrvHasAccel gauge
+cpqDaLogDrvHasAccel{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 1
+# TYPE cpqDaLogDrvIndex gauge
+cpqDaLogDrvIndex{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 1
+# TYPE cpqDaLogDrvMultipathAccess gauge
+cpqDaLogDrvMultipathAccess{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 2
+# TYPE cpqDaLogDrvNmbrOfParityGroups gauge
+cpqDaLogDrvNmbrOfParityGroups{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 1
+# TYPE cpqDaLogDrvOsName gauge
+cpqDaLogDrvOsName{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1",cpqDaLogDrvOsName="00FAEA73DUMMY-SN-0112 2B14"} 1
+# TYPE cpqDaLogDrvPercentRebuild gauge
+cpqDaLogDrvPercentRebuild{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 4.294967295e+09
+# TYPE cpqDaLogDrvPhyDrvIDs gauge
+cpqDaLogDrvPhyDrvIDs{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1",cpqDaLogDrvPhyDrvIDs="0x00"} 1
+# TYPE cpqDaLogDrvRPIPercentComplete gauge
+cpqDaLogDrvRPIPercentComplete{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} -1
+# TYPE cpqDaLogDrvRebuildBlks gauge
+cpqDaLogDrvRebuildBlks{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 0
+# TYPE cpqDaLogDrvRebuildingPhyDrv gauge
+cpqDaLogDrvRebuildingPhyDrv{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} -1
+# TYPE cpqDaLogDrvSSDSmartPathStatus gauge
+cpqDaLogDrvSSDSmartPathStatus{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 4
+# TYPE cpqDaLogDrvSize gauge
+cpqDaLogDrvSize{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 114439
+# TYPE cpqDaLogDrvSpareReplaceMap gauge
+cpqDaLogDrvSpareReplaceMap{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1",cpqDaLogDrvSpareReplaceMap=""} 1
+# TYPE cpqDaLogDrvSplitMirrorBackupLogDrv gauge
+cpqDaLogDrvSplitMirrorBackupLogDrv{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 1
+# TYPE cpqDaLogDrvStatus gauge
+cpqDaLogDrvStatus{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 2
+# TYPE cpqDaLogDrvStripeSize gauge
+cpqDaLogDrvStripeSize{cpqDaLogDrvCntlrIndex="0",cpqDaLogDrvIndex="1"} 256
+# TYPE cpqDaMibCondition gauge
+cpqDaMibCondition 2
+# TYPE cpqDaMibRevMajor gauge
+cpqDaMibRevMajor 1
+# TYPE cpqDaMibRevMinor gauge
+cpqDaMibRevMinor 90
+# TYPE cpqDaPhyDrvAbortedCmds gauge
+cpqDaPhyDrvAbortedCmds{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvAbortedCmds{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvAuthenticationStatus gauge
+cpqDaPhyDrvAuthenticationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvAuthenticationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvBadRecvReads gauge
+cpqDaPhyDrvBadRecvReads{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvBadRecvReads{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvBadRecvWrites gauge
+cpqDaPhyDrvBadRecvWrites{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvBadRecvWrites{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvBadTargetErrs gauge
+cpqDaPhyDrvBadTargetErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvBadTargetErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvBay gauge
+cpqDaPhyDrvBay{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 3
+cpqDaPhyDrvBay{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 4
+# TYPE cpqDaPhyDrvBlinkTime gauge
+cpqDaPhyDrvBlinkTime{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 4.294967295e+09
+cpqDaPhyDrvBlinkTime{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 4.294967295e+09
+# TYPE cpqDaPhyDrvBoxOnConnector gauge
+cpqDaPhyDrvBoxOnConnector{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvBoxOnConnector{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvBusFaults gauge
+cpqDaPhyDrvBusFaults{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvBusFaults{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvBusNumber gauge
+cpqDaPhyDrvBusNumber{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvBusNumber{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+# TYPE cpqDaPhyDrvCntlrIndex gauge
+cpqDaPhyDrvCntlrIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvCntlrIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvCondition gauge
+cpqDaPhyDrvCondition{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvCondition{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvConfigurationStatus gauge
+cpqDaPhyDrvConfigurationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvConfigurationStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvCurrentSpeed gauge
+cpqDaPhyDrvCurrentSpeed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvCurrentSpeed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvCurrentTemperature gauge
+cpqDaPhyDrvCurrentTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvCurrentTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+# TYPE cpqDaPhyDrvCurrentWidth gauge
+cpqDaPhyDrvCurrentWidth{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvCurrentWidth{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvDrqTimeouts gauge
+cpqDaPhyDrvDrqTimeouts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvDrqTimeouts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvEncryptionStatus gauge
+cpqDaPhyDrvEncryptionStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 3
+cpqDaPhyDrvEncryptionStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 3
+# TYPE cpqDaPhyDrvFWRev gauge
+cpqDaPhyDrvFWRev{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvFWRev="LKCJ11DV",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvFWRev{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvFWRev="LKCJ11DV",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvFactReallocs gauge
+cpqDaPhyDrvFactReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFactReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvFailureCode gauge
+cpqDaPhyDrvFailureCode{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFailureCode{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvFormatErrs gauge
+cpqDaPhyDrvFormatErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFormatErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvFunctTest1 gauge
+cpqDaPhyDrvFunctTest1{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFunctTest1{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvFunctTest2 gauge
+cpqDaPhyDrvFunctTest2{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFunctTest2{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvFunctTest3 gauge
+cpqDaPhyDrvFunctTest3{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvFunctTest3{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHReads gauge
+cpqDaPhyDrvHReads{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHReads{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHSeekErrs gauge
+cpqDaPhyDrvHSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHSeeks gauge
+cpqDaPhyDrvHSeeks{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHSeeks{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHWrites gauge
+cpqDaPhyDrvHWrites{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHWrites{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHardReadErrs gauge
+cpqDaPhyDrvHardReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHardReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHardWriteErrs gauge
+cpqDaPhyDrvHardWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHardWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHardwareErrs gauge
+cpqDaPhyDrvHardwareErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHardwareErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHasMonInfo gauge
+cpqDaPhyDrvHasMonInfo{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvHasMonInfo{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvHostConnector gauge
+cpqDaPhyDrvHostConnector{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvHostConnector="1I",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvHostConnector{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvHostConnector="1I",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvHotPlug gauge
+cpqDaPhyDrvHotPlug{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHotPlug{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvHotPlugs gauge
+cpqDaPhyDrvHotPlugs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvHotPlugs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvIndex gauge
+cpqDaPhyDrvIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvIndex{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 3
+# TYPE cpqDaPhyDrvIrqDeglitches gauge
+cpqDaPhyDrvIrqDeglitches{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvIrqDeglitches{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvLocation gauge
+cpqDaPhyDrvLocation{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvLocation{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvLocationString gauge
+cpqDaPhyDrvLocationString{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2",cpqDaPhyDrvLocationString="Port=1I:Box=0:Bay=3"} 1
+cpqDaPhyDrvLocationString{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3",cpqDaPhyDrvLocationString="Port=1I:Box=0:Bay=4"} 1
+# TYPE cpqDaPhyDrvMaximumTemperature gauge
+cpqDaPhyDrvMaximumTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvMaximumTemperature{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+# TYPE cpqDaPhyDrvMediaErrs gauge
+cpqDaPhyDrvMediaErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvMediaErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvMediaType gauge
+cpqDaPhyDrvMediaType{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 3
+cpqDaPhyDrvMediaType{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 3
+# TYPE cpqDaPhyDrvModel gauge
+cpqDaPhyDrvModel{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2",cpqDaPhyDrvModel="LITEON IT ECE-120NAS"} 1
+cpqDaPhyDrvModel{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3",cpqDaPhyDrvModel="LITEON IT ECE-120NAS"} 1
+# TYPE cpqDaPhyDrvMultipathAccess gauge
+cpqDaPhyDrvMultipathAccess{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvMultipathAccess{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvNcqSupport gauge
+cpqDaPhyDrvNcqSupport{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvNcqSupport{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvNegotiatedLinkRate gauge
+cpqDaPhyDrvNegotiatedLinkRate{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 4
+cpqDaPhyDrvNegotiatedLinkRate{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 4
+# TYPE cpqDaPhyDrvNotReadyErrs gauge
+cpqDaPhyDrvNotReadyErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvNotReadyErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvOtherTimeouts gauge
+cpqDaPhyDrvOtherTimeouts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvOtherTimeouts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvPhyCount gauge
+cpqDaPhyDrvPhyCount{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvPhyCount{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvPlacement gauge
+cpqDaPhyDrvPlacement{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvPlacement{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvPostErrs gauge
+cpqDaPhyDrvPostErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvPostErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvPowerOnHours gauge
+cpqDaPhyDrvPowerOnHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2.411597e+06
+cpqDaPhyDrvPowerOnHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2.411597e+06
+# TYPE cpqDaPhyDrvPreFailMonitoring gauge
+cpqDaPhyDrvPreFailMonitoring{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvPreFailMonitoring{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvReads gauge
+cpqDaPhyDrvReads{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvReads{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvReallocAborts gauge
+cpqDaPhyDrvReallocAborts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvReallocAborts{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvRecvReadErrs gauge
+cpqDaPhyDrvRecvReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvRecvReadErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvRecvWriteErrs gauge
+cpqDaPhyDrvRecvWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvRecvWriteErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvRefHours gauge
+cpqDaPhyDrvRefHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvRefHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvRotationalSpeed gauge
+cpqDaPhyDrvRotationalSpeed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 5
+cpqDaPhyDrvRotationalSpeed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 5
+# TYPE cpqDaPhyDrvSSDEstTimeRemainingHours gauge
+cpqDaPhyDrvSSDEstTimeRemainingHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 4.292555699e+09
+cpqDaPhyDrvSSDEstTimeRemainingHours{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 4.292555699e+09
+# TYPE cpqDaPhyDrvSSDPercntEndrnceUsed gauge
+cpqDaPhyDrvSSDPercntEndrnceUsed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 4.294967295e+09
+cpqDaPhyDrvSSDPercntEndrnceUsed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 4.294967295e+09
+# TYPE cpqDaPhyDrvSSDWearStatus gauge
+cpqDaPhyDrvSSDWearStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvSSDWearStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvSataVersion gauge
+cpqDaPhyDrvSataVersion{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 1
+cpqDaPhyDrvSataVersion{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 1
+# TYPE cpqDaPhyDrvSeekErrs gauge
+cpqDaPhyDrvSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvSeekErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvSeeks gauge
+cpqDaPhyDrvSeeks{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvSeeks{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvSerialNum gauge
+cpqDaPhyDrvSerialNum{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2",cpqDaPhyDrvSerialNum="DUMMY-SN-0107"} 1
+cpqDaPhyDrvSerialNum{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3",cpqDaPhyDrvSerialNum="DUMMY-SN-0108"} 1
+# TYPE cpqDaPhyDrvSize gauge
+cpqDaPhyDrvSize{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 114473
+cpqDaPhyDrvSize{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 114473
+# TYPE cpqDaPhyDrvSmartCarrierAppFWRev gauge
+cpqDaPhyDrvSmartCarrierAppFWRev{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvSmartCarrierAppFWRev{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+# TYPE cpqDaPhyDrvSmartCarrierBootldrFWRev gauge
+cpqDaPhyDrvSmartCarrierBootldrFWRev{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvSmartCarrierBootldrFWRev{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+# TYPE cpqDaPhyDrvSmartStatus gauge
+cpqDaPhyDrvSmartStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvSmartStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvSpinUpErrs gauge
+cpqDaPhyDrvSpinUpErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvSpinUpErrs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvSpinupRetries gauge
+cpqDaPhyDrvSpinupRetries{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvSpinupRetries{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvSpinupTime gauge
+cpqDaPhyDrvSpinupTime{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvSpinupTime{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvStatus gauge
+cpqDaPhyDrvStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 2
+cpqDaPhyDrvStatus{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 2
+# TYPE cpqDaPhyDrvTemperatureThreshold gauge
+cpqDaPhyDrvTemperatureThreshold{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} -1
+cpqDaPhyDrvTemperatureThreshold{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} -1
+# TYPE cpqDaPhyDrvThreshPassed gauge
+cpqDaPhyDrvThreshPassed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvThreshPassed{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvType gauge
+cpqDaPhyDrvType{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 3
+cpqDaPhyDrvType{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 3
+# TYPE cpqDaPhyDrvUsedReallocs gauge
+cpqDaPhyDrvUsedReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvUsedReallocs{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqDaPhyDrvWrites gauge
+cpqDaPhyDrvWrites{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="2"} 0
+cpqDaPhyDrvWrites{cpqDaPhyDrvCntlrIndex="0",cpqDaPhyDrvIndex="3"} 0
+# TYPE cpqHeFltTolPowerSupplyAutoRev gauge
+cpqHeFltTolPowerSupplyAutoRev{cpqHeFltTolPowerSupplyAutoRev="0x00000000",cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyAutoRev{cpqHeFltTolPowerSupplyAutoRev="0x00000000",cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPowerSupplyBay gauge
+cpqHeFltTolPowerSupplyBay{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyBay{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 2
+# TYPE cpqHeFltTolPowerSupplyCapacityMaximum gauge
+cpqHeFltTolPowerSupplyCapacityMaximum{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 800
+cpqHeFltTolPowerSupplyCapacityMaximum{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 800
+# TYPE cpqHeFltTolPowerSupplyCapacityUsed gauge
+cpqHeFltTolPowerSupplyCapacityUsed{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 139
+cpqHeFltTolPowerSupplyCapacityUsed{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 150
+# TYPE cpqHeFltTolPowerSupplyChassis gauge
+cpqHeFltTolPowerSupplyChassis{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 0
+cpqHeFltTolPowerSupplyChassis{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 0
+# TYPE cpqHeFltTolPowerSupplyCondition_info gauge
+cpqHeFltTolPowerSupplyCondition_info{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyCondition="ok",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyCondition_info{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyCondition="ok",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPowerSupplyErrorCondition gauge
+cpqHeFltTolPowerSupplyErrorCondition{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyErrorCondition{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPowerSupplyFirmwareRev gauge
+cpqHeFltTolPowerSupplyFirmwareRev{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyFirmwareRev="1.01",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyFirmwareRev{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyFirmwareRev="1.01",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPowerSupplyHotPlug gauge
+cpqHeFltTolPowerSupplyHotPlug{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 3
+cpqHeFltTolPowerSupplyHotPlug{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 3
+# TYPE cpqHeFltTolPowerSupplyHwLocation gauge
+cpqHeFltTolPowerSupplyHwLocation{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyHwLocation="",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyHwLocation{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyHwLocation="",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPowerSupplyMainVoltage gauge
+cpqHeFltTolPowerSupplyMainVoltage{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 230
+cpqHeFltTolPowerSupplyMainVoltage{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 230
+# TYPE cpqHeFltTolPowerSupplyModel gauge
+cpqHeFltTolPowerSupplyModel{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyModel="865414-B21",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyModel{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplyModel="865414-B21",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPowerSupplyPresent gauge
+cpqHeFltTolPowerSupplyPresent{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 3
+cpqHeFltTolPowerSupplyPresent{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 3
+# TYPE cpqHeFltTolPowerSupplyRedundant gauge
+cpqHeFltTolPowerSupplyRedundant{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 3
+cpqHeFltTolPowerSupplyRedundant{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 3
+# TYPE cpqHeFltTolPowerSupplyRedundantPartner gauge
+cpqHeFltTolPowerSupplyRedundantPartner{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 0
+cpqHeFltTolPowerSupplyRedundantPartner{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 0
+# TYPE cpqHeFltTolPowerSupplySerialNumber gauge
+cpqHeFltTolPowerSupplySerialNumber{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplySerialNumber{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPowerSupplySparePartNum gauge
+cpqHeFltTolPowerSupplySparePartNum{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109",cpqHeFltTolPowerSupplySparePartNum="866730-001"} 1
+cpqHeFltTolPowerSupplySparePartNum{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110",cpqHeFltTolPowerSupplySparePartNum="866730-001"} 1
+# TYPE cpqHeFltTolPowerSupplyStatus gauge
+cpqHeFltTolPowerSupplyStatus{cpqHeFltTolPowerSupplyBay="1",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0109"} 1
+cpqHeFltTolPowerSupplyStatus{cpqHeFltTolPowerSupplyBay="2",cpqHeFltTolPowerSupplyChassis="0",cpqHeFltTolPowerSupplySerialNumber="DUMMY-SN-0110"} 1
+# TYPE cpqHeFltTolPwrSupplyCondition gauge
+cpqHeFltTolPwrSupplyCondition 2
+# TYPE cpqHeFltTolPwrSupplyStatus gauge
+cpqHeFltTolPwrSupplyStatus 1
+# TYPE cpqHeResMem2BoardCondition gauge
+cpqHeResMem2BoardCondition{cpqHeResMem2BoardIndex="0"} 2
+cpqHeResMem2BoardCondition{cpqHeResMem2BoardIndex="1"} 2
+# TYPE cpqHeResMem2BoardCpuNum gauge
+cpqHeResMem2BoardCpuNum{cpqHeResMem2BoardIndex="0"} 1
+cpqHeResMem2BoardCpuNum{cpqHeResMem2BoardIndex="1"} 2
+# TYPE cpqHeResMem2BoardErrorStatus gauge
+cpqHeResMem2BoardErrorStatus{cpqHeResMem2BoardIndex="0"} 16
+cpqHeResMem2BoardErrorStatus{cpqHeResMem2BoardIndex="1"} 16
+# TYPE cpqHeResMem2BoardHotPlug gauge
+cpqHeResMem2BoardHotPlug{cpqHeResMem2BoardIndex="0"} 3
+cpqHeResMem2BoardHotPlug{cpqHeResMem2BoardIndex="1"} 3
+# TYPE cpqHeResMem2BoardIndex gauge
+cpqHeResMem2BoardIndex{cpqHeResMem2BoardIndex="0"} 0
+cpqHeResMem2BoardIndex{cpqHeResMem2BoardIndex="1"} 1
+# TYPE cpqHeResMem2BoardLocked gauge
+cpqHeResMem2BoardLocked{cpqHeResMem2BoardIndex="0"} 3
+cpqHeResMem2BoardLocked{cpqHeResMem2BoardIndex="1"} 3
+# TYPE cpqHeResMem2BoardNum gauge
+cpqHeResMem2BoardNum{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 0
+cpqHeResMem2BoardNum{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 0
+# TYPE cpqHeResMem2BoardNumSockets gauge
+cpqHeResMem2BoardNumSockets{cpqHeResMem2BoardIndex="0"} 12
+cpqHeResMem2BoardNumSockets{cpqHeResMem2BoardIndex="1"} 12
+# TYPE cpqHeResMem2BoardOnlineStatus gauge
+cpqHeResMem2BoardOnlineStatus{cpqHeResMem2BoardIndex="0"} 2
+cpqHeResMem2BoardOnlineStatus{cpqHeResMem2BoardIndex="1"} 2
+# TYPE cpqHeResMem2BoardOperatingFrequency gauge
+cpqHeResMem2BoardOperatingFrequency{cpqHeResMem2BoardIndex="0"} 2400
+cpqHeResMem2BoardOperatingFrequency{cpqHeResMem2BoardIndex="1"} 2400
+# TYPE cpqHeResMem2BoardOperatingVoltage gauge
+cpqHeResMem2BoardOperatingVoltage{cpqHeResMem2BoardIndex="0"} 1200
+cpqHeResMem2BoardOperatingVoltage{cpqHeResMem2BoardIndex="1"} 1200
+# TYPE cpqHeResMem2BoardOsMemSize gauge
+cpqHeResMem2BoardOsMemSize{cpqHeResMem2BoardIndex="0"} 0
+cpqHeResMem2BoardOsMemSize{cpqHeResMem2BoardIndex="1"} 0
+# TYPE cpqHeResMem2BoardRiserNum gauge
+cpqHeResMem2BoardRiserNum{cpqHeResMem2BoardIndex="0"} 0
+cpqHeResMem2BoardRiserNum{cpqHeResMem2BoardIndex="1"} 0
+# TYPE cpqHeResMem2BoardSlotNum gauge
+cpqHeResMem2BoardSlotNum{cpqHeResMem2BoardIndex="0"} 1
+cpqHeResMem2BoardSlotNum{cpqHeResMem2BoardIndex="1"} 2
+# TYPE cpqHeResMem2BoardTotalMemSize gauge
+cpqHeResMem2BoardTotalMemSize{cpqHeResMem2BoardIndex="0"} 393216
+cpqHeResMem2BoardTotalMemSize{cpqHeResMem2BoardIndex="1"} 393216
+# TYPE cpqHeResMem2CpuNum gauge
+cpqHeResMem2CpuNum{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 2
+cpqHeResMem2CpuNum{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 1
+cpqHeResMem2CpuNum{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 1
+# TYPE cpqHeResMem2Module gauge
+cpqHeResMem2Module{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 0
+cpqHeResMem2Module{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1
+cpqHeResMem2Module{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 10
+cpqHeResMem2Module{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 11
+cpqHeResMem2Module{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 12
+cpqHeResMem2Module{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 13
+cpqHeResMem2Module{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 14
+cpqHeResMem2Module{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 15
+cpqHeResMem2Module{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 16
+cpqHeResMem2Module{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 17
+cpqHeResMem2Module{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 18
+cpqHeResMem2Module{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 19
+cpqHeResMem2Module{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 2
+cpqHeResMem2Module{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 20
+cpqHeResMem2Module{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 21
+cpqHeResMem2Module{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 22
+cpqHeResMem2Module{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 23
+cpqHeResMem2Module{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 3
+cpqHeResMem2Module{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 4
+cpqHeResMem2Module{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 5
+cpqHeResMem2Module{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 6
+cpqHeResMem2Module{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 7
+cpqHeResMem2Module{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 8
+cpqHeResMem2Module{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 9
+# TYPE cpqHeResMem2ModuleCellStatus gauge
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 1
+cpqHeResMem2ModuleCellStatus{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 1
+# TYPE cpqHeResMem2ModuleCellTablePtr gauge
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 0
+cpqHeResMem2ModuleCellTablePtr{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 0
+# TYPE cpqHeResMem2ModuleCondition gauge
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 2
+cpqHeResMem2ModuleCondition{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 2
+# TYPE cpqHeResMem2ModuleDate gauge
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="0",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="1",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="10",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="11",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="12",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="13",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="14",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="15",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="16",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="17",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="18",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="19",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="2",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="20",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="21",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="22",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="23",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="3",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="4",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="5",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="6",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="7",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="8",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 1
+cpqHeResMem2ModuleDate{cpqHeResMem2Module="9",cpqHeResMem2ModuleDate="0x00000000000000",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 1
+# TYPE cpqHeResMem2ModuleFrequency gauge
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 2400
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 2400
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 2666
+cpqHeResMem2ModuleFrequency{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 2666
+# TYPE cpqHeResMem2ModuleHwLocation gauge
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 1
+cpqHeResMem2ModuleHwLocation{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 1
+# TYPE cpqHeResMem2ModuleManufacturer gauge
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModuleManufacturer="HPE"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModuleManufacturer="UNKNOWN"} 1
+cpqHeResMem2ModuleManufacturer{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModuleManufacturer="HPE"} 1
+# TYPE cpqHeResMem2ModuleMinVoltage gauge
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 1200
+cpqHeResMem2ModuleMinVoltage{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 1200
+# TYPE cpqHeResMem2ModuleNum gauge
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 1
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 2
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 11
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 12
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 1
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 2
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 3
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 4
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 5
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 6
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 7
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 8
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 3
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 9
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 10
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 11
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 12
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 4
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 5
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 6
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 7
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 8
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 9
+cpqHeResMem2ModuleNum{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 10
+# TYPE cpqHeResMem2ModulePartNo gauge
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModulePartNo="440758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModulePartNo="440758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModulePartNo="840758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModulePartNo="809083-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModulePartNo="340758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModulePartNo="440758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModulePartNo="440758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModulePartNo="840758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModulePartNo="840758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModulePartNo="840758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModulePartNo="340758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModulePartNo="809083-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModulePartNo="840758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModulePartNo="840758-091"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModulePartNo="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNo{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModulePartNo="840758-091"} 1
+# TYPE cpqHeResMem2ModulePartNoMfgr gauge
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModulePartNoMfgr="440758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModulePartNoMfgr="440758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModulePartNoMfgr="840758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModulePartNoMfgr="809083-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModulePartNoMfgr="340758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModulePartNoMfgr="440758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModulePartNoMfgr="440758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModulePartNoMfgr="840758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModulePartNoMfgr="840758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModulePartNoMfgr="840758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModulePartNoMfgr="340758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModulePartNoMfgr="809083-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModulePartNoMfgr="840758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModulePartNoMfgr="840758-091"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModulePartNoMfgr="NOT AVAILABLE"} 1
+cpqHeResMem2ModulePartNoMfgr{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModulePartNoMfgr="840758-091"} 1
+# TYPE cpqHeResMem2ModuleRanks gauge
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 2
+cpqHeResMem2ModuleRanks{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 2
+# TYPE cpqHeResMem2ModuleSerialNo gauge
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModuleSerialNo=""} 1
+cpqHeResMem2ModuleSerialNo{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModuleSerialNo=""} 1
+# TYPE cpqHeResMem2ModuleSerialNoMfgr gauge
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+cpqHeResMem2ModuleSerialNoMfgr{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModuleSerialNoMfgr=""} 1
+# TYPE cpqHeResMem2ModuleSize gauge
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 3.3554432e+07
+cpqHeResMem2ModuleSize{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 3.3554432e+07
+# TYPE cpqHeResMem2ModuleSmartMemory gauge
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 4
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 4
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 3
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 2
+cpqHeResMem2ModuleSmartMemory{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 3
+# TYPE cpqHeResMem2ModuleSpd gauge
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModuleSpd=""} 1
+cpqHeResMem2ModuleSpd{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModuleSpd=""} 1
+# TYPE cpqHeResMem2ModuleStatus_info gauge
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9",cpqHeResMem2ModuleStatus="good"} 1
+cpqHeResMem2ModuleStatus_info{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10",cpqHeResMem2ModuleStatus="good"} 1
+# TYPE cpqHeResMem2ModuleTechnology gauge
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 7
+cpqHeResMem2ModuleTechnology{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 7
+# TYPE cpqHeResMem2ModuleType gauge
+cpqHeResMem2ModuleType{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 19
+cpqHeResMem2ModuleType{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 19
+# TYPE cpqHeResMem2RiserNum gauge
+cpqHeResMem2RiserNum{cpqHeResMem2Module="0",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 1"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="1",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 2"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="10",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 11"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="11",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 12"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="12",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 1"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="13",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 2"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="14",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 3"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="15",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 4"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="16",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 5"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="17",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 6"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="18",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 7"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="19",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 8"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="2",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 3"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="20",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 9"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="21",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 10"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="22",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 11"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="23",cpqHeResMem2ModuleHwLocation="PROC 2 DIMM 12"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="3",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 4"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="4",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 5"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="5",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 6"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="6",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 7"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="7",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 8"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="8",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 9"} 0
+cpqHeResMem2RiserNum{cpqHeResMem2Module="9",cpqHeResMem2ModuleHwLocation="PROC 1 DIMM 10"} 0
+# TYPE cpqHeResilientMemCondition gauge
+cpqHeResilientMemCondition 2
+# TYPE cpqHeResilientMemHotPlug gauge
+cpqHeResilientMemHotPlug 1
+# TYPE cpqHeResilientMemOperatingSpeed gauge
+cpqHeResilientMemOperatingSpeed 2400
+# TYPE cpqHeResilientMemOsMemSize gauge
+cpqHeResilientMemOsMemSize 0
+# TYPE cpqHeResilientMemRivState gauge
+cpqHeResilientMemRivState 2
+# TYPE cpqHeResilientMemStatus gauge
+cpqHeResilientMemStatus 16
+# TYPE cpqHeResilientMemTotalMemSize gauge
+cpqHeResilientMemTotalMemSize 786432
+# TYPE cpqHeResilientMemTypeActive gauge
+cpqHeResilientMemTypeActive 14
+# TYPE cpqHeResilientMemTypeAvailable gauge
+cpqHeResilientMemTypeAvailable 2820
+# TYPE cpqHoFwVerCategory gauge
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13"} 3
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12"} 2
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14"} 3
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3"} 4
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1"} 5
+cpqHoFwVerCategory{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0"} 4
+# TYPE cpqHoFwVerDeviceType gauge
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13"} 24
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12"} 2
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14"} 24
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3"} 23
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2"} 23
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6"} 1
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1"} 23
+cpqHoFwVerDeviceType{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0"} 25
+# TYPE cpqHoFwVerDisplayName gauge
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1"} 1
+cpqHoFwVerDisplayName{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0"} 1
+# TYPE cpqHoFwVerIndex gauge
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11"} 11
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13"} 13
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12"} 12
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8"} 8
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10"} 10
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14"} 14
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3"} 3
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9"} 9
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5"} 5
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4"} 4
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2"} 2
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7"} 7
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6"} 6
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1"} 1
+cpqHoFwVerIndex{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0"} 0
+# TYPE cpqHoFwVerKeyString gauge
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12",cpqHoFwVerKeyString="0602103C"} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7",cpqHoFwVerKeyString=""} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6",cpqHoFwVerKeyString="CPLD-U30"} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1",cpqHoFwVerKeyString="U30"} 1
+cpqHoFwVerKeyString{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0",cpqHoFwVerKeyString="RI11"} 1
+# TYPE cpqHoFwVerLocation gauge
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13",cpqHoFwVerLocation="Embedded"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12",cpqHoFwVerLocation="Embedded"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8",cpqHoFwVerLocation="Energy Pack 1"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14",cpqHoFwVerLocation="Slot 3"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1",cpqHoFwVerLocation="System Board"} 1
+cpqHoFwVerLocation{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0",cpqHoFwVerLocation="System Board"} 1
+# TYPE cpqHoFwVerUpdateMethod gauge
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8"} 1
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5"} 2
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2"} 2
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1"} 3
+cpqHoFwVerUpdateMethod{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0"} 3
+# TYPE cpqHoFwVerVersion gauge
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11",cpqHoFwVerVersion="2.5"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13",cpqHoFwVerVersion="1.2836.0"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12",cpqHoFwVerVersion="6.22"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8",cpqHoFwVerVersion="0.70"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10",cpqHoFwVerVersion="0.2.3.0"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14",cpqHoFwVerVersion="18.0.17"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3",cpqHoFwVerVersion="16.5.0 Build 53"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9",cpqHoFwVerVersion="3.31.63"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5",cpqHoFwVerVersion="1.1"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4",cpqHoFwVerVersion="1.0.8"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2",cpqHoFwVerVersion="U30 v3.00 (10/19/2023)"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7",cpqHoFwVerVersion="4.1.5.2"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6",cpqHoFwVerVersion="0x31"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1",cpqHoFwVerVersion="U30 v3.34 (09/30/2024)"} 1
+cpqHoFwVerVersion{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0",cpqHoFwVerVersion="3.10 Dec 12 2024"} 1
+# TYPE cpqHoFwVerXmlString gauge
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Embedded Video Controller",cpqHoFwVerIndex="11",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="HP Ethernet 10Gb 2-port 561FLR-T Adapter",cpqHoFwVerIndex="13",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="HPE Smart Array P408i-a SR Gen10",cpqHoFwVerIndex="12",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="HPE Smart Storage Energy Pack 1 Firmware",cpqHoFwVerIndex="8",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Innovation Engine (IE) Firmware",cpqHoFwVerIndex="10",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Intel(R) Gigabit 2P I350-t Adapter",cpqHoFwVerIndex="14",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Intelligent Platform Abstraction Data",cpqHoFwVerIndex="3",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Intelligent Provisioning",cpqHoFwVerIndex="9",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Power Management Controller FW Bootloader",cpqHoFwVerIndex="5",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Power Management Controller Firmware",cpqHoFwVerIndex="4",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Redundant System ROM",cpqHoFwVerIndex="2",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="Server Platform Services (SPS) Firmware",cpqHoFwVerIndex="7",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="System Programmable Logic Device",cpqHoFwVerIndex="6",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="System ROM",cpqHoFwVerIndex="1",cpqHoFwVerXmlString=""} 1
+cpqHoFwVerXmlString{cpqHoFwVerDisplayName="iLO",cpqHoFwVerIndex="0",cpqHoFwVerXmlString=""} 1
+# TYPE cpqNicMibCondition gauge
+cpqNicMibCondition 1
+# TYPE cpqNicMibRevMajor gauge
+cpqNicMibRevMajor 1
+# TYPE cpqNicMibRevMinor gauge
+cpqNicMibRevMinor 46
+# TYPE cpqSeBaseMem gauge
+cpqSeBaseMem 1024
+# TYPE cpqSeCPUChipGenerationName gauge
+cpqSeCPUChipGenerationName{cpqSeCPUChipGenerationName="Xeon",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCPUChipGenerationName{cpqSeCPUChipGenerationName="Xeon",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCPUCoreIndex gauge
+cpqSeCPUCoreIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 0
+cpqSeCPUCoreIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 0
+# TYPE cpqSeCPUCoreMaxThreads gauge
+cpqSeCPUCoreMaxThreads{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 16
+cpqSeCPUCoreMaxThreads{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 16
+# TYPE cpqSeCPUCoreThreadIndex gauge
+cpqSeCPUCoreThreadIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 0
+cpqSeCPUCoreThreadIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 0
+# TYPE cpqSeCPUMaxSpeed gauge
+cpqSeCPUMaxSpeed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 4000
+cpqSeCPUMaxSpeed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 4000
+# TYPE cpqSeCPUMultiThreadStatus gauge
+cpqSeCPUMultiThreadStatus{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 2
+cpqSeCPUMultiThreadStatus{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 2
+# TYPE cpqSeCPUPartNumber gauge
+cpqSeCPUPartNumber{cpqSeCPUPartNumber="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCPUPartNumber{cpqSeCPUPartNumber="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCPUPartNumberMfgr gauge
+cpqSeCPUPartNumberMfgr{cpqSeCPUPartNumberMfgr="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCPUPartNumberMfgr{cpqSeCPUPartNumberMfgr="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCPUSerialNumber gauge
+cpqSeCPUSerialNumber{cpqSeCPUSerialNumber="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCPUSerialNumber{cpqSeCPUSerialNumber="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCPUSerialNumberMfgr gauge
+cpqSeCPUSerialNumberMfgr{cpqSeCPUSerialNumberMfgr="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCPUSerialNumberMfgr{cpqSeCPUSerialNumberMfgr="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCpuArchitectureRevision gauge
+cpqSeCpuArchitectureRevision{cpqSeCpuArchitectureRevision="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuArchitectureRevision{cpqSeCpuArchitectureRevision="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCpuCacheLevelIndex gauge
+cpqSeCpuCacheLevelIndex{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="0"} 1
+cpqSeCpuCacheLevelIndex{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="1"} 1
+cpqSeCpuCacheLevelIndex{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="0"} 2
+cpqSeCpuCacheLevelIndex{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="1"} 2
+cpqSeCpuCacheLevelIndex{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="0"} 3
+cpqSeCpuCacheLevelIndex{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="1"} 3
+# TYPE cpqSeCpuCacheSize gauge
+cpqSeCpuCacheSize{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="0"} 512
+cpqSeCpuCacheSize{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="1"} 512
+cpqSeCpuCacheSize{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="0"} 8192
+cpqSeCpuCacheSize{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="1"} 8192
+cpqSeCpuCacheSize{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="0"} 11264
+cpqSeCpuCacheSize{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="1"} 11264
+# TYPE cpqSeCpuCacheSpeed gauge
+cpqSeCpuCacheSpeed{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="0"} 0
+cpqSeCpuCacheSpeed{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="1"} 0
+cpqSeCpuCacheSpeed{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="0"} 0
+cpqSeCpuCacheSpeed{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="1"} 0
+cpqSeCpuCacheSpeed{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="0"} 0
+cpqSeCpuCacheSpeed{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="1"} 0
+# TYPE cpqSeCpuCacheStatus gauge
+cpqSeCpuCacheStatus{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="0"} 1
+cpqSeCpuCacheStatus{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="1"} 1
+cpqSeCpuCacheStatus{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="0"} 1
+cpqSeCpuCacheStatus{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="1"} 1
+cpqSeCpuCacheStatus{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="0"} 1
+cpqSeCpuCacheStatus{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="1"} 1
+# TYPE cpqSeCpuCacheUnitIndex gauge
+cpqSeCpuCacheUnitIndex{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="0"} 0
+cpqSeCpuCacheUnitIndex{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="1"} 1
+cpqSeCpuCacheUnitIndex{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="0"} 0
+cpqSeCpuCacheUnitIndex{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="1"} 1
+cpqSeCpuCacheUnitIndex{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="0"} 0
+cpqSeCpuCacheUnitIndex{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="1"} 1
+# TYPE cpqSeCpuCacheWritePolicy gauge
+cpqSeCpuCacheWritePolicy{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="0"} 2
+cpqSeCpuCacheWritePolicy{cpqSeCpuCacheLevelIndex="1",cpqSeCpuCacheUnitIndex="1"} 2
+cpqSeCpuCacheWritePolicy{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="0"} 4
+cpqSeCpuCacheWritePolicy{cpqSeCpuCacheLevelIndex="2",cpqSeCpuCacheUnitIndex="1"} 4
+cpqSeCpuCacheWritePolicy{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="0"} 4
+cpqSeCpuCacheWritePolicy{cpqSeCpuCacheLevelIndex="3",cpqSeCpuCacheUnitIndex="1"} 4
+# TYPE cpqSeCpuCellTablePtr gauge
+cpqSeCpuCellTablePtr{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 0
+cpqSeCpuCellTablePtr{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 0
+# TYPE cpqSeCpuCondition gauge
+cpqSeCpuCondition 2
+# TYPE cpqSeCpuCore gauge
+cpqSeCpuCore{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 8
+cpqSeCpuCore{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 8
+# TYPE cpqSeCpuDesigner gauge
+cpqSeCpuDesigner{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 2
+cpqSeCpuDesigner{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 2
+# TYPE cpqSeCpuExtSpeed gauge
+cpqSeCpuExtSpeed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 100
+cpqSeCpuExtSpeed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 100
+# TYPE cpqSeCpuHwLocation gauge
+cpqSeCpuHwLocation{cpqSeCpuHwLocation="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuHwLocation{cpqSeCpuHwLocation="0x0000000000000000",cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCpuLowPowerStatus gauge
+cpqSeCpuLowPowerStatus{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 4
+cpqSeCpuLowPowerStatus{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 4
+# TYPE cpqSeCpuName gauge
+cpqSeCpuName{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuName{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCpuPowerpodStatus gauge
+cpqSeCpuPowerpodStatus{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 0
+cpqSeCpuPowerpodStatus{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 0
+# TYPE cpqSeCpuPrimary gauge
+cpqSeCpuPrimary{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 3
+cpqSeCpuPrimary{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 2
+# TYPE cpqSeCpuSlot gauge
+cpqSeCpuSlot{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 0
+cpqSeCpuSlot{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 0
+# TYPE cpqSeCpuSocketNumber gauge
+cpqSeCpuSocketNumber{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuSocketNumber{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 2
+# TYPE cpqSeCpuSpeed gauge
+cpqSeCpuSpeed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 2100
+cpqSeCpuSpeed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 2100
+# TYPE cpqSeCpuStatus_info gauge
+cpqSeCpuStatus_info{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuStatus="ok",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuStatus_info{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuStatus="ok",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCpuStep gauge
+cpqSeCpuStep{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 7
+cpqSeCpuStep{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 7
+# TYPE cpqSeCpuThreshPassed gauge
+cpqSeCpuThreshPassed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 1
+cpqSeCpuThreshPassed{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeCpuUnitIndex gauge
+cpqSeCpuUnitIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="0"} 0
+cpqSeCpuUnitIndex{cpqSeCpuName="Intel(R) Xeon(R) Silver 4208 CPU @ 2.10GHz",cpqSeCpuUnitIndex="1"} 1
+# TYPE cpqSeMibCondition gauge
+cpqSeMibCondition 2
+# TYPE cpqSeMibRevMajor gauge
+cpqSeMibRevMajor 1
+# TYPE cpqSeMibRevMinor gauge
+cpqSeMibRevMinor 31
+# TYPE cpqSeRedundantSysRomVer gauge
+cpqSeRedundantSysRomVer{cpqSeRedundantSysRomVer="U30 v3.00 (10/19/2023)"} 1
+# TYPE cpqSeSysRomVer gauge
+cpqSeSysRomVer{cpqSeSysRomVer="U30 v3.34 (09/30/2024)"} 1
+# TYPE cpqSeTotalMem gauge
+cpqSeTotalMem 8.05306368e+08
+# TYPE cpqSeTotalMemMB gauge
+cpqSeTotalMemMB 786432
+# TYPE cpqSiAssetTag gauge
+cpqSiAssetTag{cpqSiAssetTag="                                "} 1
+# TYPE cpqSiChassisHoodStatus gauge
+cpqSiChassisHoodStatus 2
+# TYPE cpqSiFormFactor gauge
+cpqSiFormFactor 7
+# TYPE cpqSiMibCondition gauge
+cpqSiMibCondition 2
+# TYPE cpqSiMibRevMajor gauge
+cpqSiMibRevMajor 1
+# TYPE cpqSiMibRevMinor gauge
+cpqSiMibRevMinor 40
+# TYPE cpqSiPowerMgmtStatus gauge
+cpqSiPowerMgmtStatus 2
+# TYPE cpqSiProductId gauge
+cpqSiProductId 0
+# TYPE cpqSiProductName gauge
+cpqSiProductName{cpqSiProductName="ProLiant DL380 Gen10"} 1
+# TYPE cpqSiRackName gauge
+cpqSiRackName{cpqSiRackName=""} 1
+# TYPE cpqSiRackUUID gauge
+cpqSiRackUUID{cpqSiRackUUID=""} 1
+# TYPE cpqSiServerBladeEnclosureBayNumber gauge
+cpqSiServerBladeEnclosureBayNumber 0
+# TYPE cpqSiServerBladeHeight gauge
+cpqSiServerBladeHeight 1
+# TYPE cpqSiServerBladeWidth gauge
+cpqSiServerBladeWidth 1
+# TYPE cpqSiSysProductId gauge
+cpqSiSysProductId{cpqSiSysProductId="P23465-B21"} 1
+# TYPE cpqSiSysSerialNum gauge
+cpqSiSysSerialNum{cpqSiSysSerialNum="DUMMY-SN-0111"} 1
+# TYPE cpqSiSysServiceNum gauge
+cpqSiSysServiceNum{cpqSiSysServiceNum=""} 1
+# TYPE cpqSiTPMmodule gauge
+cpqSiTPMmodule 2
+# TYPE cpqSiTrustedModuleType gauge
+cpqSiTrustedModuleType 1
+# TYPE cpqSiVirtualSystemIndex gauge
+cpqSiVirtualSystemIndex{cpqSiVirtualSystemIndex="1"} 1
+# TYPE cpqSiVirtualSystemSerialNumber gauge
+cpqSiVirtualSystemSerialNumber{cpqSiVirtualSystemIndex="1",cpqSiVirtualSystemSerialNumber=""} 1
+# TYPE cpqSiVirtualSystemUUID gauge
+cpqSiVirtualSystemUUID{cpqSiVirtualSystemIndex="1",cpqSiVirtualSystemUUID=""} 1
+# TYPE cpqSm2CntlrAction gauge
+cpqSm2CntlrAction 19
+# TYPE cpqSm2CntlrAgentLocation gauge
+cpqSm2CntlrAgentLocation 2
+# TYPE cpqSm2CntlrAlertStatus gauge
+cpqSm2CntlrAlertStatus 2
+# TYPE cpqSm2CntlrBadLoginAttemptsThresh gauge
+cpqSm2CntlrBadLoginAttemptsThresh 3
+# TYPE cpqSm2CntlrBatteryEnabled gauge
+cpqSm2CntlrBatteryEnabled 4
+# TYPE cpqSm2CntlrBatteryPercentCharged gauge
+cpqSm2CntlrBatteryPercentCharged 0
+# TYPE cpqSm2CntlrBatteryStatus gauge
+cpqSm2CntlrBatteryStatus 1
+# TYPE cpqSm2CntlrBoardSerialNumber gauge
+cpqSm2CntlrBoardSerialNumber{cpqSm2CntlrBoardSerialNumber="DUMMY-SN-0113"} 1
+# TYPE cpqSm2CntlrColdReboot gauge
+cpqSm2CntlrColdReboot 1
+# TYPE cpqSm2CntlrDataStatus gauge
+cpqSm2CntlrDataStatus 3
+# TYPE cpqSm2CntlrExternalPowerCableStatus gauge
+cpqSm2CntlrExternalPowerCableStatus 4
+# TYPE cpqSm2CntlrHardwareVer gauge
+cpqSm2CntlrHardwareVer 6
+# TYPE cpqSm2CntlrHostGUID gauge
+cpqSm2CntlrHostGUID{cpqSm2CntlrHostGUID="0x00000000000040008000000000000002"} 1
+# TYPE cpqSm2CntlrInterfaceStatus gauge
+cpqSm2CntlrInterfaceStatus 2
+# TYPE cpqSm2CntlrKeyboardCableStatus gauge
+cpqSm2CntlrKeyboardCableStatus 1
+# TYPE cpqSm2CntlrLastDataUpdate gauge
+cpqSm2CntlrLastDataUpdate{cpqSm2CntlrLastDataUpdate="0x00000000000000"} 1
+# TYPE cpqSm2CntlrLicenseActive gauge
+cpqSm2CntlrLicenseActive 2
+# TYPE cpqSm2CntlrLicenseKey gauge
+cpqSm2CntlrLicenseKey{cpqSm2CntlrLicenseKey="DUMMY-LIC-0002"} 1
+# TYPE cpqSm2CntlrModel gauge
+cpqSm2CntlrModel 11
+# TYPE cpqSm2CntlrMouseCableStatus gauge
+cpqSm2CntlrMouseCableStatus 1
+# TYPE cpqSm2CntlrPendingAlerts gauge
+cpqSm2CntlrPendingAlerts 2
+# TYPE cpqSm2CntlrRemoteSessionStatus gauge
+cpqSm2CntlrRemoteSessionStatus 3
+# TYPE cpqSm2CntlrRomDate gauge
+cpqSm2CntlrRomDate{cpqSm2CntlrRomDate="12/12/2024"} 1
+# TYPE cpqSm2CntlrRomRevision gauge
+cpqSm2CntlrRomRevision{cpqSm2CntlrRomRevision="3.10"} 1
+# TYPE cpqSm2CntlrSelfTestErrorMask gauge
+cpqSm2CntlrSelfTestErrorMask 1.076928768e+09
+# TYPE cpqSm2CntlrSelfTestErrors gauge
+cpqSm2CntlrSelfTestErrors{cpqSm2CntlrSelfTestErrors="0"} 1
+# TYPE cpqSm2CntlrServerPowerState gauge
+cpqSm2CntlrServerPowerState 3
+# TYPE cpqSm2CntlrSystemId gauge
+cpqSm2CntlrSystemId{cpqSm2CntlrSystemId="0x00000000000000000000"} 1
+# TYPE cpqSm2CntlrVideoStatus gauge
+cpqSm2CntlrVideoStatus 1
+# TYPE cpqSm2CntlrVirtualPowerCableStatus gauge
+cpqSm2CntlrVirtualPowerCableStatus 4
+# TYPE cpqSm2CntlriLOSecurityOverrideSwitchState gauge
+cpqSm2CntlriLOSecurityOverrideSwitchState 3
+# TYPE cpqSm2ServerIpAddress gauge
+cpqSm2ServerIpAddress{cpqSm2ServerIpAddress="0.0.0.0"} 1
+# TYPE cpqSsBoxBackPlaneVersion gauge
+cpqSsBoxBackPlaneVersion{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxBackplaneSpeed gauge
+cpqSsBoxBackplaneSpeed{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxBoardRevision gauge
+cpqSsBoxBoardRevision{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} -1
+# TYPE cpqSsBoxBoxOnConnector gauge
+cpqSsBoxBoxOnConnector{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 0
+# TYPE cpqSsBoxBusIndex gauge
+cpqSsBoxBusIndex{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxCntlrHwLocation gauge
+cpqSsBoxCntlrHwLocation{cpqSsBoxBusIndex="1",cpqSsBoxCntlrHwLocation="Slot 0",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxCntlrIndex gauge
+cpqSsBoxCntlrIndex{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 0
+# TYPE cpqSsBoxCondition gauge
+cpqSsBoxCondition{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 2
+# TYPE cpqSsBoxConnectionStatus gauge
+cpqSsBoxConnectionStatus{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 3
+# TYPE cpqSsBoxConnectionType gauge
+cpqSsBoxConnectionType{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 3
+# TYPE cpqSsBoxDuplexOption gauge
+cpqSsBoxDuplexOption{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxFWRev gauge
+cpqSsBoxFWRev{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxFWRev="",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxFanStatus gauge
+cpqSsBoxFanStatus{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 4
+# TYPE cpqSsBoxFltTolPwrSupplyStatus gauge
+cpqSsBoxFltTolPwrSupplyStatus{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 5
+# TYPE cpqSsBoxHostConnector gauge
+cpqSsBoxHostConnector{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxHostConnector="2I",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxInitiatorSasAddress gauge
+cpqSsBoxInitiatorSasAddress{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxInitiatorSasAddress="",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxLocalManageIpAddress gauge
+cpqSsBoxLocalManageIpAddress{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocalManageIpAddress="",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxLocationString gauge
+cpqSsBoxLocationString{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 1
+# TYPE cpqSsBoxModel gauge
+cpqSsBoxModel{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0",cpqSsBoxModel=""} 1
+# TYPE cpqSsBoxPartnerManageIpAddress gauge
+cpqSsBoxPartnerManageIpAddress{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0",cpqSsBoxPartnerManageIpAddress=""} 1
+# TYPE cpqSsBoxPlacement gauge
+cpqSsBoxPlacement{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 2
+# TYPE cpqSsBoxSerialNumber gauge
+cpqSsBoxSerialNumber{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0",cpqSsBoxSerialNumber=""} 1
+# TYPE cpqSsBoxSidePanelStatus gauge
+cpqSsBoxSidePanelStatus{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 4
+# TYPE cpqSsBoxTargetBasedManagement gauge
+cpqSsBoxTargetBasedManagement{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 2
+# TYPE cpqSsBoxTargetSasAddress gauge
+cpqSsBoxTargetSasAddress{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0",cpqSsBoxTargetSasAddress=""} 1
+# TYPE cpqSsBoxTempStatus gauge
+cpqSsBoxTempStatus{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 5
+# TYPE cpqSsBoxTotalBays gauge
+cpqSsBoxTotalBays{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 4
+# TYPE cpqSsBoxType gauge
+cpqSsBoxType{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0"} 3
+# TYPE cpqSsBoxVendor gauge
+cpqSsBoxVendor{cpqSsBoxBusIndex="1",cpqSsBoxCntlrIndex="0",cpqSsBoxLocationString="Port 2I Box 0",cpqSsBoxVendor=""} 1
+# TYPE snmp_scrape_duration_seconds gauge
+snmp_scrape_duration_seconds{module="hp_inventory"} 0.47517109
+# TYPE snmp_scrape_packets_retried gauge
+snmp_scrape_packets_retried{module="hp_inventory"} 0
+# TYPE snmp_scrape_packets_sent gauge
+snmp_scrape_packets_sent{module="hp_inventory"} 249
+# TYPE snmp_scrape_pdus_returned gauge
+snmp_scrape_pdus_returned{module="hp_inventory"} 1222
+# TYPE snmp_scrape_walk_duration_seconds gauge
+snmp_scrape_walk_duration_seconds{module="hp_inventory"} 0.453387673

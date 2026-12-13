@@ -1,0 +1,154 @@
+# HELP snmp_server_drive_health_info Per-drive health status. Info metric (value always 1). Labels id/name identify the drive; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_drive_health_info gauge
+snmp_server_drive_health_info{health="OK",id="0",name="Drive 0"} 1
+snmp_server_drive_health_info{health="OK",id="14",name="M2 Drive 0"} 1
+snmp_server_drive_health_info{health="OK",id="15",name="M2 Drive 1"} 1
+snmp_server_drive_health_info{health="OK",id="1",name="Drive 1"} 1
+snmp_server_drive_health_info{health="OK",id="2",name="Drive 2"} 1
+snmp_server_drive_health_info{health="OK",id="3",name="Drive 3"} 1
+# HELP snmp_server_memory_health_info Per-DIMM health status. Info metric (value always 1). Labels id/slot identify the module; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_memory_health_info gauge
+snmp_server_memory_health_info{health="OK",id="1",slot="DIMM_3"} 1
+snmp_server_memory_health_info{health="OK",id="2",slot="DIMM_19"} 1
+# HELP snmp_server_power_domain_consumed_watts Instantaneous power consumption attributed to a subsystem domain (cpu, memory, other) in watts. Label domain identifies the subsystem. Complements chassis-total powersupply_total_consumed_watts.
+# TYPE snmp_server_power_domain_consumed_watts gauge
+snmp_server_power_domain_consumed_watts{domain="cpu"} 72
+snmp_server_power_domain_consumed_watts{domain="memory"} 2
+snmp_server_power_domain_consumed_watts{domain="other"} 95
+# HELP snmp_server_power_voltage_health_info Health of a monitored voltage rail. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_power_voltage_health_info gauge
+snmp_server_power_voltage_health_info{chassis_id="1",health="OK",id="1",name="SysBrd 12V"} 1
+snmp_server_power_voltage_health_info{chassis_id="2",health="OK",id="2",name="SysBrd 5V"} 1
+snmp_server_power_voltage_health_info{chassis_id="3",health="OK",id="3",name="SysBrd 3.3V"} 1
+snmp_server_power_voltage_health_info{chassis_id="4",health="OK",id="4",name="CMOS Battery"} 1
+# HELP snmp_server_power_voltage_info Identity/presence of a monitored voltage rail. Info metric (value always 1). Use with snmp_server_power_voltage_output and *_health_info / *_state_info on the same name/id.
+# TYPE snmp_server_power_voltage_info gauge
+snmp_server_power_voltage_info{chassis_id="1",id="1",name="SysBrd 12V"} 1
+snmp_server_power_voltage_info{chassis_id="2",id="2",name="SysBrd 5V"} 1
+snmp_server_power_voltage_info{chassis_id="3",id="3",name="SysBrd 3.3V"} 1
+snmp_server_power_voltage_info{chassis_id="4",id="4",name="CMOS Battery"} 1
+# HELP snmp_server_power_voltage_lower_threshold_critical Lower critical threshold the BMC applies to a voltage sensor, in the same unit as snmp_server_power_voltage_output. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_power_voltage_lower_threshold_critical.
+# TYPE snmp_server_power_voltage_lower_threshold_critical gauge
+snmp_server_power_voltage_lower_threshold_critical{chassis_id="1",id="1",name="SysBrd 12V"} 10.808
+snmp_server_power_voltage_lower_threshold_critical{chassis_id="2",id="2",name="SysBrd 5V"} 4.4928
+snmp_server_power_voltage_lower_threshold_critical{chassis_id="3",id="3",name="SysBrd 3.3V"} 2.976
+snmp_server_power_voltage_lower_threshold_critical{chassis_id="4",id="4",name="CMOS Battery"} 2.249
+# HELP snmp_server_power_voltage_lower_threshold_noncritical Lower non-critical (warning) threshold the BMC applies to a voltage sensor, in the same unit as snmp_server_power_voltage_output. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_power_voltage_lower_threshold_noncritical.
+# TYPE snmp_server_power_voltage_lower_threshold_noncritical gauge
+snmp_server_power_voltage_lower_threshold_noncritical{chassis_id="4",id="4",name="CMOS Battery"} 2.392
+# HELP snmp_server_power_voltage_output Voltage rail output reading in volts (system board / CPU / DIMM rails, etc.). Redfish Power.Voltages parity. Labels name and id identify the rail.
+# TYPE snmp_server_power_voltage_output gauge
+snmp_server_power_voltage_output{chassis_id="1",id="1",name="SysBrd 12V"} 12.096
+snmp_server_power_voltage_output{chassis_id="2",id="2",name="SysBrd 5V"} 4.9374
+snmp_server_power_voltage_output{chassis_id="3",id="3",name="SysBrd 3.3V"} 3.2705
+snmp_server_power_voltage_output{chassis_id="4",id="4",name="CMOS Battery"} 2.782
+# HELP snmp_server_power_voltage_state_info Operational state of a monitored voltage rail. Info metric (value always 1). Label state is normalized. Allowed state values: Enabled, Disabled, StandbyOffline. Distinct from health: state describes enablement/presence; health describes fault severity.
+# TYPE snmp_server_power_voltage_state_info gauge
+snmp_server_power_voltage_state_info{chassis_id="1",id="1",name="SysBrd 12V",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="2",id="2",name="SysBrd 5V",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="3",id="3",name="SysBrd 3.3V",state="Enabled"} 1
+snmp_server_power_voltage_state_info{chassis_id="4",id="4",name="CMOS Battery",state="Enabled"} 1
+# HELP snmp_server_power_voltage_upper_threshold_critical Upper critical threshold the BMC applies to a voltage sensor, in the same unit as snmp_server_power_voltage_output. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_power_voltage_upper_threshold_critical.
+# TYPE snmp_server_power_voltage_upper_threshold_critical gauge
+snmp_server_power_voltage_upper_threshold_critical{chassis_id="1",id="1",name="SysBrd 12V"} 13.216
+snmp_server_power_voltage_upper_threshold_critical{chassis_id="2",id="2",name="SysBrd 5V"} 5.499
+snmp_server_power_voltage_upper_threshold_critical{chassis_id="3",id="3",name="SysBrd 3.3V"} 3.627
+# HELP snmp_server_powersupply_health_info Per-PSU health status. Info metric (value always 1). Labels id/name/fqdd identify the supply; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_powersupply_health_info gauge
+snmp_server_powersupply_health_info{health="OK",id="1",name="PSU 1"} 1
+snmp_server_powersupply_health_info{health="OK",id="2",name="PSU 2"} 1
+# HELP snmp_server_powersupply_power_limit_watts Observed or configured chassis power limit / peak in watts (e.g. Lenovo fuel-gauge system max). Label name identifies the meter context when present.
+# TYPE snmp_server_powersupply_power_limit_watts gauge
+snmp_server_powersupply_power_limit_watts 789
+# HELP snmp_server_powersupply_total_consumed_watts Total instantaneous electrical power consumed by the server chassis in watts (system-level power meter, not per-PSU). Label name identifies the power reading context when the BMC exposes more than one aggregate meter.
+# TYPE snmp_server_powersupply_total_consumed_watts gauge
+snmp_server_powersupply_total_consumed_watts 169
+# HELP snmp_server_processor_health_info Per-CPU health status. Info metric (value always 1). Labels id/socket identify the processor; health is normalized. Allowed health values: OK, Warning, Critical, Unknown.
+# TYPE snmp_server_processor_health_info gauge
+snmp_server_processor_health_info{health="OK",id="1",socket="CPU 1"} 1
+snmp_server_processor_health_info{health="OK",id="2",socket="CPU 2"} 1
+# HELP snmp_server_thermal_fan_health_info Health of a BMC-managed cooling fan. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown. Pair with snmp_server_thermal_fan_speed_rpm for the same fan_name/id.
+# TYPE snmp_server_thermal_fan_health_info gauge
+snmp_server_thermal_fan_health_info{chassis_id="10",fan_name="Fan 2 Rear Tach",health="OK",id="10"} 1
+snmp_server_thermal_fan_health_info{chassis_id="11",fan_name="Fan 3 Rear Tach",health="OK",id="11"} 1
+snmp_server_thermal_fan_health_info{chassis_id="12",fan_name="Fan 4 Rear Tach",health="OK",id="12"} 1
+snmp_server_thermal_fan_health_info{chassis_id="13",fan_name="Fan 5 Rear Tach",health="OK",id="13"} 1
+snmp_server_thermal_fan_health_info{chassis_id="14",fan_name="Fan 6 Rear Tach",health="OK",id="14"} 1
+snmp_server_thermal_fan_health_info{chassis_id="15",fan_name="Fan 7 Rear Tach",health="OK",id="15"} 1
+snmp_server_thermal_fan_health_info{chassis_id="16",fan_name="Fan 8 Rear Tach",health="OK",id="16"} 1
+snmp_server_thermal_fan_health_info{chassis_id="1",fan_name="Fan 1 Front Tach",health="OK",id="1"} 1
+snmp_server_thermal_fan_health_info{chassis_id="2",fan_name="Fan 2 Front Tach",health="OK",id="2"} 1
+snmp_server_thermal_fan_health_info{chassis_id="3",fan_name="Fan 3 Front Tach",health="OK",id="3"} 1
+snmp_server_thermal_fan_health_info{chassis_id="4",fan_name="Fan 4 Front Tach",health="OK",id="4"} 1
+snmp_server_thermal_fan_health_info{chassis_id="5",fan_name="Fan 5 Front Tach",health="OK",id="5"} 1
+snmp_server_thermal_fan_health_info{chassis_id="6",fan_name="Fan 6 Front Tach",health="OK",id="6"} 1
+snmp_server_thermal_fan_health_info{chassis_id="7",fan_name="Fan 7 Front Tach",health="OK",id="7"} 1
+snmp_server_thermal_fan_health_info{chassis_id="8",fan_name="Fan 8 Front Tach",health="OK",id="8"} 1
+snmp_server_thermal_fan_health_info{chassis_id="9",fan_name="Fan 1 Rear Tach",health="OK",id="9"} 1
+# HELP snmp_server_thermal_fan_speed_percent Cooling fan speed as a percentage of maximum (0–100) when the BMC exposes percent rather than RPM. Some HPE platforms report an enum in the same OID — values that are clearly non-percent are omitted. Labels fan_name and id identify the fan; chassis_id when present.
+# TYPE snmp_server_thermal_fan_speed_percent gauge
+snmp_server_thermal_fan_speed_percent{chassis_id="10",fan_name="Fan 2 Rear Tach",id="10"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="11",fan_name="Fan 3 Rear Tach",id="11"} 30
+snmp_server_thermal_fan_speed_percent{chassis_id="12",fan_name="Fan 4 Rear Tach",id="12"} 30
+snmp_server_thermal_fan_speed_percent{chassis_id="13",fan_name="Fan 5 Rear Tach",id="13"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="14",fan_name="Fan 6 Rear Tach",id="14"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="15",fan_name="Fan 7 Rear Tach",id="15"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="16",fan_name="Fan 8 Rear Tach",id="16"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="1",fan_name="Fan 1 Front Tach",id="1"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="2",fan_name="Fan 2 Front Tach",id="2"} 30
+snmp_server_thermal_fan_speed_percent{chassis_id="3",fan_name="Fan 3 Front Tach",id="3"} 30
+snmp_server_thermal_fan_speed_percent{chassis_id="4",fan_name="Fan 4 Front Tach",id="4"} 30
+snmp_server_thermal_fan_speed_percent{chassis_id="5",fan_name="Fan 5 Front Tach",id="5"} 30
+snmp_server_thermal_fan_speed_percent{chassis_id="6",fan_name="Fan 6 Front Tach",id="6"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="7",fan_name="Fan 7 Front Tach",id="7"} 29
+snmp_server_thermal_fan_speed_percent{chassis_id="8",fan_name="Fan 8 Front Tach",id="8"} 30
+snmp_server_thermal_fan_speed_percent{chassis_id="9",fan_name="Fan 1 Rear Tach",id="9"} 29
+# HELP snmp_server_thermal_fan_speed_rpm Cooling fan rotational speed in revolutions per minute (RPM) as reported by the BMC. Labels fan_name and id identify the fan; chassis_id is set when present.
+# TYPE snmp_server_thermal_fan_speed_rpm gauge
+snmp_server_thermal_fan_speed_rpm{chassis_id="10",fan_name="Fan 2 Rear Tach",id="10"} 595.0799999999999
+snmp_server_thermal_fan_speed_rpm{chassis_id="11",fan_name="Fan 3 Rear Tach",id="11"} 615.6
+snmp_server_thermal_fan_speed_rpm{chassis_id="12",fan_name="Fan 4 Rear Tach",id="12"} 615.6
+snmp_server_thermal_fan_speed_rpm{chassis_id="13",fan_name="Fan 5 Rear Tach",id="13"} 595.0799999999999
+snmp_server_thermal_fan_speed_rpm{chassis_id="14",fan_name="Fan 6 Rear Tach",id="14"} 595.0799999999999
+snmp_server_thermal_fan_speed_rpm{chassis_id="15",fan_name="Fan 7 Rear Tach",id="15"} 595.0799999999999
+snmp_server_thermal_fan_speed_rpm{chassis_id="16",fan_name="Fan 8 Rear Tach",id="16"} 595.0799999999999
+snmp_server_thermal_fan_speed_rpm{chassis_id="1",fan_name="Fan 1 Front Tach",id="1"} 705.28
+snmp_server_thermal_fan_speed_rpm{chassis_id="2",fan_name="Fan 2 Front Tach",id="2"} 729.6
+snmp_server_thermal_fan_speed_rpm{chassis_id="3",fan_name="Fan 3 Front Tach",id="3"} 729.6
+snmp_server_thermal_fan_speed_rpm{chassis_id="4",fan_name="Fan 4 Front Tach",id="4"} 729.6
+snmp_server_thermal_fan_speed_rpm{chassis_id="5",fan_name="Fan 5 Front Tach",id="5"} 729.6
+snmp_server_thermal_fan_speed_rpm{chassis_id="6",fan_name="Fan 6 Front Tach",id="6"} 705.28
+snmp_server_thermal_fan_speed_rpm{chassis_id="7",fan_name="Fan 7 Front Tach",id="7"} 705.28
+snmp_server_thermal_fan_speed_rpm{chassis_id="8",fan_name="Fan 8 Front Tach",id="8"} 729.6
+snmp_server_thermal_fan_speed_rpm{chassis_id="9",fan_name="Fan 1 Rear Tach",id="9"} 595.0799999999999
+# HELP snmp_server_thermal_sensor_health_info Health of a BMC thermal/temperature sensor. Info metric (value always 1). Label health is normalized. Allowed health values: OK, Warning, Critical, Unknown. Correlate with snmp_server_thermal_sensor_temperature on the same sensor_name/id.
+# TYPE snmp_server_thermal_sensor_health_info gauge
+snmp_server_thermal_sensor_health_info{chassis_id="1",health="OK",id="1",sensor_name="Ambient Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="2",health="OK",id="2",sensor_name="Exhaust Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="3",health="OK",id="3",sensor_name="CPU 1 Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="4",health="OK",id="4",sensor_name="CPU 1 DTS"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="5",health="OK",id="5",sensor_name="CPU 2 Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="6",health="OK",id="6",sensor_name="CPU 2 DTS"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="7",health="OK",id="7",sensor_name="DIMM 3 Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="8",health="OK",id="8",sensor_name="DIMM 19 Temp"} 1
+snmp_server_thermal_sensor_health_info{chassis_id="9",health="OK",id="9",sensor_name="PCH Temp"} 1
+# HELP snmp_server_thermal_sensor_temperature Instantaneous temperature reading from a BMC thermal sensor, in degrees Celsius. Labels identify the sensor (sensor_name, id) and chassis_id when the BMC exposes multi-chassis indexing. Typical sources include inlet, CPU, and system-board sensors.
+# TYPE snmp_server_thermal_sensor_temperature gauge
+snmp_server_thermal_sensor_temperature{chassis_id="1",id="1",sensor_name="Ambient Temp"} 23
+snmp_server_thermal_sensor_temperature{chassis_id="2",id="2",sensor_name="Exhaust Temp"} 34
+snmp_server_thermal_sensor_temperature{chassis_id="3",id="3",sensor_name="CPU 1 Temp"} 34
+snmp_server_thermal_sensor_temperature{chassis_id="4",id="4",sensor_name="CPU 1 DTS"} -51
+snmp_server_thermal_sensor_temperature{chassis_id="5",id="5",sensor_name="CPU 2 Temp"} 33
+snmp_server_thermal_sensor_temperature{chassis_id="6",id="6",sensor_name="CPU 2 DTS"} -51
+snmp_server_thermal_sensor_temperature{chassis_id="7",id="7",sensor_name="DIMM 3 Temp"} 34
+snmp_server_thermal_sensor_temperature{chassis_id="8",id="8",sensor_name="DIMM 19 Temp"} 0
+snmp_server_thermal_sensor_temperature{chassis_id="9",id="9",sensor_name="PCH Temp"} 37
+# HELP snmp_server_thermal_sensor_upper_threshold_critical Upper critical threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_upper_threshold_critical.
+# TYPE snmp_server_thermal_sensor_upper_threshold_critical gauge
+snmp_server_thermal_sensor_upper_threshold_critical{chassis_id="1",id="1",sensor_name="Ambient Temp"} 47
+# HELP snmp_server_thermal_sensor_upper_threshold_fatal Upper fatal (non-recoverable) threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_upper_threshold_fatal.
+# TYPE snmp_server_thermal_sensor_upper_threshold_fatal gauge
+snmp_server_thermal_sensor_upper_threshold_fatal{chassis_id="1",id="1",sensor_name="Ambient Temp"} 50
+# HELP snmp_server_thermal_sensor_upper_threshold_noncritical Upper non-critical (warning) threshold the BMC applies to a thermal sensor, in the same unit as snmp_server_thermal_sensor_temperature. Read from the BMC, not computed. Absent when the BMC reports no such threshold for the sensor. Matches redfish_thermal_sensor_upper_threshold_noncritical.
+# TYPE snmp_server_thermal_sensor_upper_threshold_noncritical gauge
+snmp_server_thermal_sensor_upper_threshold_noncritical{chassis_id="1",id="1",sensor_name="Ambient Temp"} 43
