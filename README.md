@@ -27,8 +27,7 @@ mibpool-fixtures/
 | `inventory.raw.prom`, `telemetry.raw.prom` | Raw MIB names, as mibpool returns them with `normalize=false` | `scripts/scrape-fixtures.sh`, then `tools/sanitize-fixtures` |
 | `inventory.prom`, `telemetry.prom` | Canonical `snmp_{server,switch,pdu}_*` | `tools/gen-testdata -all` |
 | `pcie.prom` | Lenovo only, canonical. Opt-in: `module=pcie` can hang the XCC SNMP agent | `scripts/scrape-fixtures.sh` |
-
-PDU raw files are exported from the walks that [snmp-replay](https://github.com/asama-ai-labs/snmp-replay) replays (`go run -C snmp-replay . -export ../fixtures/pdu` in mibpool).
+| `snmp.walk` | PDUs only: the device's `snmpwalk -On` output, sanitized. Replay it with [snmp-replay](https://github.com/asama-ai-labs/snmp-replay) (`go run -C snmp-replay . -data ../fixtures/pdu/<model>/snmp.walk`) | `snmpwalk`, then `tools/sanitize-fixtures` |
 
 The canonical files are generated. Do not edit them by hand: `go test ./internal/normalize/` fails when one no longer matches its raw file.
 
