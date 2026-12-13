@@ -47,12 +47,12 @@ jobs:
 
       - name: Release check
         working-directory: mibpool
-        run: go run ./tools/check-fixture-leaks "$GITHUB_WORKSPACE/fixtures/testdata"
+        run: go run ./tools/check-fixture-leaks "$GITHUB_WORKSPACE/fixtures"
 
       - name: Canonical files are up to date
         working-directory: mibpool
         run: |
-          go run ./tools/gen-testdata -all -testdata "$GITHUB_WORKSPACE/fixtures/testdata" > /dev/null
+          go run ./tools/gen-testdata -all -testdata "$GITHUB_WORKSPACE/fixtures" > /dev/null
           git -C "$GITHUB_WORKSPACE/fixtures" diff --exit-code
 
       - name: Normalizer tests

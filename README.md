@@ -8,10 +8,10 @@ This repository is dedicated under [CC0 1.0 Universal](LICENSE), which waives on
 
 ## Layout
 
-One directory per device class and model, `testdata/<class>/<vendor>-<model>/`:
+One directory per device class and model, `<class>/<vendor>-<model>/`:
 
 ```text
-testdata/
+mibpool-fixtures/
   server/
     dell-poweredge-r740/   dell-poweredge-r7525/
     hpe-proliant-dl380-gen10/
@@ -28,7 +28,7 @@ testdata/
 | `inventory.prom`, `telemetry.prom` | Canonical `snmp_{server,switch,pdu}_*` | `tools/gen-testdata -all` |
 | `pcie.prom` | Lenovo only, canonical. Opt-in: `module=pcie` can hang the XCC SNMP agent | `scripts/scrape-fixtures.sh` |
 
-PDU raw files are exported from the walks that [snmp-replay](https://github.com/asama-ai-labs/snmp-replay) replays (`go run -C snmp-replay . -export ../fixtures/testdata/pdu` in mibpool).
+PDU raw files are exported from the walks that [snmp-replay](https://github.com/asama-ai-labs/snmp-replay) replays (`go run -C snmp-replay . -export ../fixtures/pdu` in mibpool).
 
 The canonical files are generated. Do not edit them by hand: `go test ./internal/normalize/` fails when one no longer matches its raw file.
 
